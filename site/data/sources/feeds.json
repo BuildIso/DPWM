@@ -336,6 +336,166 @@
     {
       "name": "G1 Globo Brazil",
       "url": "https://g1.globo.com/rss/g1/"
+    },
+    {
+      "name": "Sky News UK",
+      "url": "https://feeds.skynews.com/feeds/rss/home.xml"
+    },
+    {
+      "name": "The Independent UK",
+      "url": "https://www.independent.co.uk/rss"
+    },
+    {
+      "name": "Politico Europe",
+      "url": "https://www.politico.eu/feed/"
+    },
+    {
+      "name": "RTÉ Ireland",
+      "url": "https://www.rte.ie/feeds/rss/?index=/news/"
+    },
+    {
+      "name": "Yonhap South Korea",
+      "url": "https://en.yna.co.kr/RSS/news.xml"
+    },
+    {
+      "name": "Yonhap Economy",
+      "url": "https://en.yna.co.kr/RSS/economy-finance.xml"
+    },
+    {
+      "name": "Yonhap North Korea",
+      "url": "https://en.yna.co.kr/RSS/nk.xml"
+    },
+    {
+      "name": "Korea Herald",
+      "url": "https://m.koreaherald.com/rss/newsAll"
+    },
+    {
+      "name": "Korea Herald World",
+      "url": "https://m.koreaherald.com/rss/kh_World"
+    },
+    {
+      "name": "Korea.net",
+      "url": "https://www.korea.net/koreanet/rss/news/2"
+    },
+    {
+      "name": "ANTARA Indonesia",
+      "url": "https://en.antaranews.com/rss/latest-news.xml"
+    },
+    {
+      "name": "ANTARA Indonesia World",
+      "url": "https://en.antaranews.com/rss/world.xml"
+    },
+    {
+      "name": "ANTARA Business",
+      "url": "https://en.antaranews.com/rss/business-investment.xml"
+    },
+    {
+      "name": "The Standard Kenya",
+      "url": "https://www.standardmedia.co.ke/rss/headlines.php"
+    },
+    {
+      "name": "The Standard Kenya Politics",
+      "url": "https://www.standardmedia.co.ke/rss/politics.php"
+    },
+    {
+      "name": "The Standard Kenya Business",
+      "url": "https://www.standardmedia.co.ke/rss/business.php"
+    },
+    {
+      "name": "Excelsior Mexico",
+      "url": "https://www.excelsior.com.mx/rss.xml"
+    },
+    {
+      "name": "Reforma Mexico",
+      "url": "https://www.reforma.com/rss/portada.xml"
+    },
+    {
+      "name": "El Financiero Mexico",
+      "url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "name": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/feed/"
+    },
+    {
+      "name": "El Universal Mexico",
+      "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml"
+    },
+    {
+      "name": "Philippine Daily Inquirer",
+      "url": "https://www.inquirer.net/fullfeed"
+    },
+    {
+      "name": "Philippine Star",
+      "url": "https://www.philstar.com/rss/headlines"
+    },
+    {
+      "name": "BusinessWorld Philippines",
+      "url": "https://www.bworldonline.com/feed/"
+    },
+    {
+      "name": "GMA News Philippines",
+      "url": "https://data.gmanews.tv/gno/rss/news/feed.xml"
+    },
+    {
+      "name": "Manila Standard",
+      "url": "https://manilastandard.net/feed/all"
+    },
+    {
+      "name": "Agence Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml"
+    },
+    {
+      "name": "CNN International",
+      "url": "http://rss.cnn.com/rss/edition_world.rss"
+    },
+    {
+      "name": "New York Times World",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+    },
+    {
+      "name": "New York Times Business",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+    },
+    {
+      "name": "New York Times Science",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"
+    },
+    {
+      "name": "New York Times Technology",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    },
+    {
+      "name": "The Hill",
+      "url": "https://thehill.com/news/feed/"
+    },
+    {
+      "name": "Politico US",
+      "url": "https://rss.politico.com/politics-news.xml"
+    },
+    {
+      "name": "Washington Post Politics",
+      "url": "https://feeds.washingtonpost.com/rss/politics"
+    },
+    {
+      "name": "Fox News World",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml"
+    },
+    {
+      "name": "The Japan Times Opinion",
+      "url": "https://www.japantimes.co.jp/opinion/feed/"
+    },
+    {
+      "name": "CNA Singapore Business",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936"
+    },
+    {
+      "name": "CNA Singapore World",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311"
+    },
+    {
+      "name": "CNA Singapore News",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416"
     }
   ]
 }
