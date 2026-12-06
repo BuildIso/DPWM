@@ -36,16 +36,16 @@ jobs:
           git config user.name "DPWM Intelligence"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Setup Python
+      - name: Setup project
         run: |
-          python --version
           mkdir -p scripts site/data/public site/data/reports site/assets
 
-      - name: Build DPWM Intelligence Engine
+      - name: Build intelligence engine
         run: |
           cat > scripts/dpwm_intelligence.py <<'PY'
-          import json
+          import os
           import re
+          import json
           import hashlib
           import urllib.request
           import urllib.parse
@@ -55,9 +55,8 @@ jobs:
           from itertools import combinations
 
           ROOT = "site/data"
-          HEADERS = {"User-Agent": "DPWM-ResearchBot/1.0"}
-          MAX_ARTICLES = 500
           MAX_TEXT = 12000
+          HEADERS = {"User-Agent": "DPWM-ResearchBot/1.0"}
 
           STOP = set("""
           the a an and or but if then than that this these those is are was were
@@ -66,21 +65,21 @@ jobs:
           le la les un une des du de et ou mais donc car que qui quoi dont dans
           sur sous avec pour par est sont était étaient être avoir fait faire
           cette ces ce cet son sa ses leur leurs nous vous ils elles il elle
-          au aux en d l y ne pas plus moins aussi comme selon entre après avant
+          au aux en ne pas plus moins aussi comme selon entre après avant
           """.split())
 
           NEGATIONS = {
               "not", "no", "never", "neither", "without", "denies",
               "denied", "false", "incorrect", "non", "aucun", "aucune",
-              "jamais", "sans", "nie", "n'est", "pas"
+              "jamais", "sans", "nie", "pas"
           }
 
           COUNTRY_COORDS = {
               "france": [46.2, 2.2],
               "united states": [39.8, -98.6],
               "usa": [39.8, -98.6],
-              "uk": [55.3, -3.4],
               "united kingdom": [55.3, -3.4],
+              "uk": [55.3, -3.4],
               "germany": [51.1, 10.4],
               "china": [35.8, 104.1],
               "russia": [61.5, 105.3],
@@ -132,10 +131,8 @@ jobs:
                       self.hidden = max(0, self.hidden - 1)
 
               def handle_data(self, data):
-                  if not self.hidden:
-                      value = data.strip()
-                      if value:
-                          self.parts.append(value)
+                  if not self.hidden and data.strip():
+                      self.parts.append(data.strip())
 
           def clean_html(value):
               parser = TextExtractor()
@@ -193,8 +190,8 @@ jobs:
               return None
 
           def extract_entities(text):
-              results = []
               pattern = r"\b(?:[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+(?:\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+){0,3})\b"
+              results = []
               for match in re.findall(pattern, text):
                   if match.lower() not in STOP and match not in results:
                       results.append(match)
@@ -202,7 +199,7 @@ jobs:
 
           def extract_numbers(text):
               return re.findall(
-                  r"(?<!\w)\d+(?:[.,]\d+)?\s*(?:%|percent|million|billion|thousand|km|kilometers|people|deaths|casualties)?",
+                  r"(?<!\w)\d+(?:[.,]\d+)?\s*(?:%|percent|million|billion|thousand|km|people|deaths|casualties)?",
                   text.lower()
               )
 
@@ -218,28 +215,24 @@ jobs:
               ]
 
           def extract_claims(article):
-              text = article["text"]
-              sentences = split_sentences(text)
-              selected = []
-
               indicators = {
                   "said", "says", "reported", "according", "confirmed",
                   "announced", "claims", "found", "shows", "revealed",
-                  "believe", "denied", "will", "has", "have", "was",
-                  "is", "are", "a déclaré", "selon", "confirme",
-                  "annonce", "indique", "affirme", "a annoncé",
-                  "serait", "sera", "est", "sont", "aurait"
+                  "denied", "will", "has", "have", "was", "is", "are",
+                  "selon", "confirme", "annonce", "indique", "affirme",
+                  "a annoncé", "serait", "sera", "est", "sont", "aurait"
               }
 
+              sentences = split_sentences(article["text"])
+              selected = []
+
               for sentence in sentences:
-                  words = tokens(sentence)
-                  if len(words) < 5:
-                      continue
-                  if not any(term in normalize(sentence).split() for term in indicators):
-                      continue
                   if len(sentence) > 700:
                       continue
-                  selected.append(sentence)
+                  if len(tokens(sentence)) < 5:
+                      continue
+                  if any(term in normalize(sentence).split() for term in indicators):
+                      selected.append(sentence)
 
               if not selected and sentences:
                   selected = sorted(
@@ -251,8 +244,7 @@ jobs:
               return selected[:8]
 
           def similarity(first, second):
-              a = tokens(first)
-              b = tokens(second)
+              a, b = tokens(first), tokens(second)
               if not a or not b:
                   return 0.0
               return len(a & b) / len(a | b)
@@ -261,20 +253,13 @@ jobs:
               words = tokens(sentence)
               numbers = extract_numbers(sentence)
               entities = extract_entities(sentence)
-              negated = polarity(sentence) < 0
 
               score = 0.25
-              if len(words) >= 7:
-                  score += 0.15
-              if numbers:
-                  score += 0.10
-              if entities:
-                  score += 0.10
-              if article["domain"]:
-                  score += 0.10
-              if len(sentence) >= 60:
-                  score += 0.10
-              score = min(score, 0.80)
+              score += 0.15 if len(words) >= 7 else 0
+              score += 0.10 if numbers else 0
+              score += 0.10 if entities else 0
+              score += 0.10 if article["domain"] else 0
+              score += 0.10 if len(sentence) >= 60 else 0
 
               return {
                   "id": stable_id(article["url"] + sentence),
@@ -285,33 +270,65 @@ jobs:
                   "date": article["date"],
                   "entities": entities,
                   "numbers": numbers,
-                  "negated": negated,
+                  "negated": polarity(sentence) < 0,
                   "location": locate(sentence + " " + article["title"]),
-                  "confidence": round(score, 2),
+                  "confidence": round(min(score, 0.80), 2),
                   "decision": "review_required",
                   "reason": "Awaiting comparison with independent sources",
                   "matches": []
               }
 
-          def collect():
+          def load_feeds():
               path = ROOT + "/sources/feeds.json"
+
+              defaults = [
+                  {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+                  {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
+                  {"name": "NASA", "url": "https://www.nasa.gov/feed/"}
+              ]
+
               try:
                   with open(path, encoding="utf-8") as file:
-                      feeds = json.load(file)
-              except Exception:
-                  feeds = [
-                      {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-                      {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
-                      {"name": "NASA", "url": "https://www.nasa.gov/feed/"}
-                  ]
+                      data = json.load(file)
 
+                  if isinstance(data, dict):
+                      data = data.get("feeds", [])
+
+                  if not isinstance(data, list):
+                      raise ValueError("Expected a list of feeds")
+
+                  feeds = []
+                  for item in data:
+                      if isinstance(item, str):
+                          item = {"name": get_domain(item), "url": item}
+
+                      if not isinstance(item, dict):
+                          continue
+
+                      url = item.get("url") or item.get("feed_url")
+                      if not isinstance(url, str) or not url.startswith(("http://", "https://")):
+                          continue
+
+                      feeds.append({
+                          "name": str(item.get("name") or get_domain(url)),
+                          "url": url
+                      })
+
+                  return feeds or defaults
+
+              except (OSError, ValueError, TypeError) as error:
+                  print("Feed configuration warning:", str(error))
+                  return defaults
+
+          def collect():
               articles = []
               errors = []
 
-              for feed in feeds:
+              for feed in load_feeds():
                   try:
                       xml = fetch(feed["url"], 1000000)
                       root = ET.fromstring(xml)
+
                       entries = root.findall(".//item")
                       if not entries:
                           entries = root.findall(".//{http://www.w3.org/2005/Atom}entry")
@@ -319,6 +336,7 @@ jobs:
                       for entry in entries[:100]:
                           title = entry.findtext("title") or ""
                           link = entry.findtext("link") or ""
+
                           if not link:
                               link_element = entry.find("{http://www.w3.org/2005/Atom}link")
                               if link_element is not None:
@@ -329,16 +347,18 @@ jobs:
                               or entry.findtext("{http://www.w3.org/2005/Atom}summary")
                               or ""
                           )
+
                           published = (
                               entry.findtext("pubDate")
                               or entry.findtext("{http://www.w3.org/2005/Atom}published")
                               or ""
                           )
 
-                          if not title or not link.startswith("http"):
+                          if not title or not link.startswith(("http://", "https://")):
                               continue
 
                           text = clean_html(description)
+
                           try:
                               page = clean_html(fetch(link))
                               if len(page) > len(text):
@@ -350,7 +370,7 @@ jobs:
                               "id": stable_id(link),
                               "title": title[:400],
                               "url": link,
-                              "source": feed.get("name", get_domain(link)),
+                              "source": feed["name"],
                               "domain": get_domain(link),
                               "date": extract_date(published),
                               "text": (title + ". " + text)[:MAX_TEXT]
@@ -358,14 +378,11 @@ jobs:
 
                   except Exception as error:
                       errors.append({
-                          "source": feed.get("name", "Unknown"),
+                          "source": feed["name"],
                           "error": str(error)[:250]
                       })
 
-              unique = {}
-              for article in articles:
-                  unique[article["url"]] = article
-
+              unique = {article["url"]: article for article in articles}
               return list(unique.values()), errors
 
           def main():
@@ -378,6 +395,7 @@ jobs:
                       claims.append(analyze_claim(sentence, article))
 
               pairs = []
+
               for first, second in combinations(claims, 2):
                   if first["domain"] == second["domain"]:
                       continue
@@ -402,12 +420,14 @@ jobs:
                           "Opposite polarity detected"
                           if opposite else "Different numerical information detected"
                       )
-                      first["decision"] = "flagged"
-                      second["decision"] = "flagged"
-                      first["reason"] = reason
-                      second["reason"] = reason
-                      first["confidence"] = min(0.95, round(first["confidence"] + score * 0.2, 2))
-                      second["confidence"] = min(0.95, round(second["confidence"] + score * 0.2, 2))
+
+                      for claim in (first, second):
+                          claim["decision"] = "flagged"
+                          claim["reason"] = reason
+                          claim["confidence"] = min(
+                              0.95,
+                              round(claim["confidence"] + score * 0.2, 2)
+                          )
                   else:
                       status = "similar_claim"
                       reason = "Similar statements found in independent domains"
@@ -430,6 +450,7 @@ jobs:
                       "status": status,
                       "reason": reason
                   }
+
                   pairs.append(pair)
                   first["matches"].append(second["id"])
                   second["matches"].append(first["id"])
@@ -437,10 +458,10 @@ jobs:
               for claim in claims:
                   claim["matches"] = claim["matches"][:10]
 
-              os_data = {
+              result = {
                   "generated_at": now,
                   "engine": "DPWM Intelligence",
-                  "engine_version": "1.0.0",
+                  "engine_version": "1.0.1",
                   "external_ai": False,
                   "articles_analyzed": len(articles),
                   "claims_extracted": len(claims),
@@ -462,7 +483,7 @@ jobs:
               os.makedirs(ROOT + "/reports", exist_ok=True)
 
               with open(ROOT + "/public/intelligence.json", "w", encoding="utf-8") as file:
-                  json.dump(os_data, file, ensure_ascii=False, indent=2)
+                  json.dump(result, file, ensure_ascii=False, indent=2)
 
               with open(ROOT + "/reports/latest-collection.json", "w", encoding="utf-8") as file:
                   json.dump({
@@ -477,16 +498,15 @@ jobs:
                   "articles": len(articles),
                   "claims": len(claims),
                   "comparisons": len(pairs),
-                  "contradictions": os_data["potential_contradictions"],
+                  "contradictions": result["potential_contradictions"],
                   "errors": len(errors)
               }, indent=2))
 
-          import os
           if __name__ == "__main__":
               main()
           PY
 
-      - name: Create public intelligence interface
+      - name: Create public website
         run: |
           cat > site/index.html <<'HTML'
           <!DOCTYPE html>
@@ -518,14 +538,14 @@ jobs:
                 <div><span>Comparisons</span><strong id="comparisons">—</strong></div>
                 <div><span>Potential conflicts</span><strong id="conflicts">—</strong></div>
               </section>
-              <section class="map-section">
+              <section class="panel">
                 <div class="section-title">
                   <h2>Global map</h2>
                   <span>Country-level locations are approximate</span>
                 </div>
                 <div id="map"></div>
               </section>
-              <section class="results">
+              <section class="panel">
                 <div class="section-title">
                   <h2>Analyzed claims</h2>
                   <input id="search" type="search" placeholder="Search claims or sources">
@@ -539,8 +559,7 @@ jobs:
                 <div id="claim-list"></div>
               </section>
               <footer>
-                DPWM Intelligence is an automated linguistic analysis system.
-                Its classifications are assessments, not proof of factual truth.
+                DPWM classifications are automated assessments, not proof of factual truth.
                 <span id="updated"></span>
               </footer>
             </main>
@@ -562,10 +581,11 @@ jobs:
           .intro h1{font-size:32px;margin:0 0 10px}
           .intro p{color:#9ba8b9;margin:0 0 28px}
           .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
-          .stats div{background:#171e29;border:1px solid #283241;border-radius:10px;padding:18px}
+          .stats div,.panel{background:#171e29;border:1px solid #283241;border-radius:10px}
+          .stats div{padding:18px}
           .stats span{display:block;color:#9ba8b9;font-size:12px;margin-bottom:9px}
           .stats strong{font-size:25px}
-          .map-section,.results{background:#171e29;border:1px solid #283241;border-radius:12px;padding:20px;margin-bottom:24px}
+          .panel{padding:20px;margin-bottom:24px}
           .section-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
           h2{font-size:17px;margin:0}
           #map{height:440px;border-radius:8px;background:#202a38}
@@ -584,13 +604,13 @@ jobs:
           CSS
 
           cat > site/assets/app.js <<'JS'
-          const map = L.map("map", {worldCopyJump:true}).setView([20, 0], 2);
+          const map = L.map("map", {worldCopyJump:true}).setView([20,0],2);
           L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-            maxZoom: 8,
-            attribution: "&copy; OpenStreetMap contributors"
+            maxZoom:8,
+            attribution:"&copy; OpenStreetMap contributors"
           }).addTo(map);
 
-          let dataset = {claims:[],articles:[],comparisons_data:[]};
+          let dataset = {claims:[],articles:[]};
           let filter = "all";
 
           const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, c => ({
@@ -599,31 +619,31 @@ jobs:
 
           function render() {
             const query = document.getElementById("search").value.toLowerCase();
-            const list = document.getElementById("claim-list");
-            const claims = dataset.claims.filter(claim => {
-              const matchesFilter = filter === "all" || claim.decision === filter;
-              const matchesQuery = (claim.text + " " + claim.source + " " + claim.domain).toLowerCase().includes(query);
-              return matchesFilter && matchesQuery;
-            });
+            const claims = dataset.claims.filter(claim =>
+              (filter === "all" || claim.decision === filter) &&
+              (claim.text + " " + claim.source + " " + claim.domain).toLowerCase().includes(query)
+            );
 
-            list.innerHTML = claims.length ? claims.map(claim => `
-              <article class="claim">
-                <span class="status ${escapeHTML(claim.decision)}">${escapeHTML(claim.decision.replaceAll("_"," "))}</span>
-                <p>${escapeHTML(claim.text)}</p>
-                <div class="meta">
-                  <span>${escapeHTML(claim.source)}</span>
-                  <span>${escapeHTML(claim.date || "Date unavailable")}</span>
-                  <span>Confidence: ${Math.round((claim.confidence || 0)*100)}%</span>
-                  <span>${escapeHTML(claim.reason)}</span>
-                  <a href="${escapeHTML(claim.url)}" target="_blank" rel="noopener noreferrer">Original source</a>
-                </div>
-              </article>`).join("") : "<p>No matching claims.</p>";
+            document.getElementById("claim-list").innerHTML = claims.length
+              ? claims.map(claim => `
+                <article class="claim">
+                  <span class="status ${escapeHTML(claim.decision)}">${escapeHTML(claim.decision.replaceAll("_"," "))}</span>
+                  <p>${escapeHTML(claim.text)}</p>
+                  <div class="meta">
+                    <span>${escapeHTML(claim.source)}</span>
+                    <span>${escapeHTML(claim.date || "Date unavailable")}</span>
+                    <span>Score: ${Math.round((claim.confidence || 0)*100)}%</span>
+                    <span>${escapeHTML(claim.reason)}</span>
+                    <a href="${escapeHTML(claim.url)}" target="_blank" rel="noopener noreferrer">Original source</a>
+                  </div>
+                </article>`).join("")
+              : "<p>No matching claims.</p>";
           }
 
           async function load() {
             try {
-              const response = await fetch("data/public/intelligence.json", {cache:"no-store"});
-              if (!response.ok) throw new Error("Intelligence data unavailable");
+              const response = await fetch("data/public/intelligence.json",{cache:"no-store"});
+              if (!response.ok) throw new Error("Data unavailable");
               dataset = await response.json();
 
               document.getElementById("articles").textContent = dataset.articles_analyzed ?? 0;
@@ -635,21 +655,16 @@ jobs:
               const locations = new Map();
               for (const claim of dataset.claims || []) {
                 if (claim.location && claim.location.lat != null && claim.location.lon != null) {
-                  const key = claim.location.name;
-                  if (!locations.has(key)) locations.set(key, []);
-                  locations.get(key).push(claim);
+                  const name = claim.location.name;
+                  if (!locations.has(name)) locations.set(name,[]);
+                  locations.get(name).push(claim);
                 }
               }
 
               for (const [name, claims] of locations) {
-                const marker = L.marker([
-                  claims[0].location.lat,
-                  claims[0].location.lon
-                ]).addTo(map);
-
-                marker.bindPopup(
-                  `<strong>${escapeHTML(name)}</strong><br>${claims.length} related claims`
-                );
+                L.marker([claims[0].location.lat,claims[0].location.lon])
+                  .addTo(map)
+                  .bindPopup(`<strong>${escapeHTML(name)}</strong><br>${claims.length} related claims`);
               }
 
               render();
@@ -660,7 +675,7 @@ jobs:
           }
 
           document.querySelectorAll("[data-filter]").forEach(button => {
-            button.addEventListener("click", () => {
+            button.addEventListener("click",() => {
               document.querySelectorAll("[data-filter]").forEach(item => item.classList.remove("active"));
               button.classList.add("active");
               filter = button.dataset.filter;
@@ -668,15 +683,15 @@ jobs:
             });
           });
 
-          document.getElementById("search").addEventListener("input", render);
+          document.getElementById("search").addEventListener("input",render);
           load();
           JS
 
-      - name: Run Intelligence Engine
+      - name: Run DPWM Intelligence
         run: |
           python scripts/dpwm_intelligence.py
 
-      - name: Commit intelligence and publish
+      - name: Commit intelligence data
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BRANCH: ${{ github.ref_name }}
