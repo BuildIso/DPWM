@@ -1,184 +1,81 @@
-const state = {
-  claims: [],
-  map: null,
-  markers: [],
-  filtered: []
-};
+const map = L.map("map", {worldCopyJump:true}).setView([20,0],2);
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom:8,
+  attribution:"&copy; OpenStreetMap contributors"
+}).addTo(map);
 
-const elements = {
-  search: document.getElementById("search"),
-  category: document.getElementById("category"),
-  list: document.getElementById("claims-list"),
-  resultCount: document.getElementById("result-count"),
-  status: document.getElementById("data-status"),
-  modal: document.getElementById("detail-modal"),
-  detail: document.getElementById("detail-content")
-};
+let dataset = {claims:[],articles:[]};
+let filter = "all";
 
-function escapeHTML(value) {
-  return String(value ?? "").replace(/[&<>"']/g, character => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#39;"
-  })[character]);
-}
+const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, c => ({
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+})[c]);
 
-function initializeMap() {
-  state.map = L.map("map", {
-    zoomControl: true,
-    worldCopyJump: true
-  }).setView([25, 0], 2);
+function render() {
+  const query = document.getElementById("search").value.toLowerCase();
+  const claims = dataset.claims.filter(claim =>
+    (filter === "all" || claim.decision === filter) &&
+    (claim.text + " " + claim.source + " " + claim.domain).toLowerCase().includes(query)
+  );
 
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-  }).addTo(state.map);
-}
-
-function updateStatistics() {
-  const sources = new Set(state.claims.flatMap(claim =>
-    (claim.sources || []).map(source => source.id || source.url)
-  ));
-
-  const topics = new Set(state.claims.map(claim => claim.topic).filter(Boolean));
-  const regions = new Set(state.claims.map(claim => claim.region).filter(Boolean));
-
-  document.getElementById("claim-count").textContent = state.claims.length;
-  document.getElementById("source-count").textContent = sources.size;
-  document.getElementById("topic-count").textContent = topics.size;
-  document.getElementById("region-count").textContent = regions.size;
-}
-
-function renderClaims() {
-  const query = elements.search.value.toLowerCase().trim();
-  const category = elements.category.value;
-
-  state.filtered = state.claims.filter(claim => {
-    const searchable = [
-      claim.title,
-      claim.description,
-      claim.topic,
-      claim.region,
-      ...(claim.positions || []).map(position => position.text)
-    ].join(" ").toLowerCase();
-
-    return searchable.includes(query) &&
-      (!category || claim.category === category);
-  });
-
-  elements.resultCount.textContent = state.filtered.length;
-
-  elements.list.innerHTML = state.filtered.length
-    ? state.filtered.map(claim => `
-      <article class="claim-item" data-id="${escapeHTML(claim.id)}">
-        <div class="claim-meta">
-          <span class="tag">${escapeHTML(claim.category)}</span>
-          <span>${escapeHTML(claim.date || "Undated")}</span>
+  document.getElementById("claim-list").innerHTML = claims.length
+    ? claims.map(claim => `
+      <article class="claim">
+        <span class="status ${escapeHTML(claim.decision)}">${escapeHTML(claim.decision.replaceAll("_"," "))}</span>
+        <p>${escapeHTML(claim.text)}</p>
+        <div class="meta">
+          <span>${escapeHTML(claim.source)}</span>
+          <span>${escapeHTML(claim.date || "Date unavailable")}</span>
+          <span>Score: ${Math.round((claim.confidence || 0)*100)}%</span>
+          <span>${escapeHTML(claim.reason)}</span>
+          <a href="${escapeHTML(claim.url)}" target="_blank" rel="noopener noreferrer">Original source</a>
         </div>
-        <h4>${escapeHTML(claim.title)}</h4>
-        <p>${escapeHTML(claim.region || "Global")} · ${escapeHTML(claim.topic || "Unclassified")}</p>
-      </article>
-    `).join("")
-    : '<div class="empty-state">No matching records. New documented claims will appear here when available.</div>';
-
-  document.querySelectorAll(".claim-item").forEach(item => {
-    item.addEventListener("click", () => openClaim(item.dataset.id));
-  });
-
-  renderMarkers();
+      </article>`).join("")
+    : "<p>No matching claims.</p>";
 }
 
-function renderMarkers() {
-  state.markers.forEach(marker => marker.remove());
-  state.markers = [];
-
-  state.filtered.forEach(claim => {
-    const lat = Number(claim.location?.latitude);
-    const lng = Number(claim.location?.longitude);
-
-    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
-    if (lat < -90 || lat > 90 || lng < -180 || lng > 180) return;
-
-    const marker = L.circleMarker([lat, lng], {
-      radius: 7,
-      color: "#b9d1f6",
-      fillColor: "#82a9e8",
-      fillOpacity: 0.8,
-      weight: 1
-    }).addTo(state.map);
-
-    marker.bindTooltip(escapeHTML(claim.title));
-    marker.on("click", () => openClaim(claim.id));
-    state.markers.push(marker);
-  });
-}
-
-function openClaim(id) {
-  const claim = state.claims.find(item => item.id === id);
-  if (!claim) return;
-
-  const positions = (claim.positions || []).map(position => `
-    <div class="detail-source">
-      <span class="tag">${escapeHTML(position.label || "Claim")}</span>
-      <p>${escapeHTML(position.text)}</p>
-      <p>${escapeHTML(position.evidence_summary || "No evidence summary provided.")}</p>
-    </div>
-  `).join("");
-
-  const sources = (claim.sources || []).map(source => `
-    <div class="detail-source">
-      <strong>${escapeHTML(source.name)}</strong>
-      <p>${escapeHTML(source.description || "Referenced information source.")}</p>
-      <a href="${escapeHTML(source.url)}" target="_blank" rel="noopener noreferrer">Open original source ↗</a>
-    </div>
-  `).join("");
-
-  elements.detail.innerHTML = `
-    <div class="eyebrow">${escapeHTML(claim.category)}</div>
-    <h2>${escapeHTML(claim.title)}</h2>
-    <p>${escapeHTML(claim.description)}</p>
-    <p class="claim-meta">${escapeHTML(claim.region)} · ${escapeHTML(claim.date)}</p>
-    <h3>Documented positions</h3>
-    ${positions || "<p>No positions documented.</p>"}
-    <h3>Original references</h3>
-    ${sources || "<p>No references available.</p>"}
-    <p class="claim-meta">Record ID: ${escapeHTML(claim.id)}</p>
-  `;
-
-  elements.modal.hidden = false;
-}
-
-async function loadData() {
+async function load() {
   try {
-    const response = await fetch("data/claims.json");
-    if (!response.ok) throw new Error("Unable to load claims");
+    const response = await fetch("data/public/intelligence.json",{cache:"no-store"});
+    if (!response.ok) throw new Error("Data unavailable");
+    dataset = await response.json();
 
-    const data = await response.json();
-    if (!Array.isArray(data.claims)) throw new Error("Invalid claims format");
+    document.getElementById("articles").textContent = dataset.articles_analyzed ?? 0;
+    document.getElementById("claims").textContent = dataset.claims_extracted ?? 0;
+    document.getElementById("comparisons").textContent = dataset.comparisons ?? 0;
+    document.getElementById("conflicts").textContent = dataset.potential_contradictions ?? 0;
+    document.getElementById("updated").textContent = "Last update: " + (dataset.generated_at || "unknown");
 
-    state.claims = data.claims;
-    updateStatistics();
-    renderClaims();
-    elements.status.textContent = "Data loaded";
+    const locations = new Map();
+    for (const claim of dataset.claims || []) {
+      if (claim.location && claim.location.lat != null && claim.location.lon != null) {
+        const name = claim.location.name;
+        if (!locations.has(name)) locations.set(name,[]);
+        locations.get(name).push(claim);
+      }
+    }
+
+    for (const [name, claims] of locations) {
+      L.marker([claims[0].location.lat,claims[0].location.lon])
+        .addTo(map)
+        .bindPopup(`<strong>${escapeHTML(name)}</strong><br>${claims.length} related claims`);
+    }
+
+    render();
   } catch (error) {
-    elements.status.textContent = "Data unavailable";
-    elements.list.innerHTML = '<div class="empty-state">The data collection could not be loaded. Please try again later.</div>';
-    console.error(error);
+    document.getElementById("claim-list").textContent =
+      "Intelligence data is not available yet. Run the workflow first.";
   }
 }
 
-elements.search.addEventListener("input", renderClaims);
-elements.category.addEventListener("change", renderClaims);
-
-document.getElementById("close-modal").addEventListener("click", () => {
-  elements.modal.hidden = true;
+document.querySelectorAll("[data-filter]").forEach(button => {
+  button.addEventListener("click",() => {
+    document.querySelectorAll("[data-filter]").forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    filter = button.dataset.filter;
+    render();
+  });
 });
 
-elements.modal.addEventListener("click", event => {
-  if (event.target === elements.modal) elements.modal.hidden = true;
-});
-
-initializeMap();
-loadData();
+document.getElementById("search").addEventListener("input",render);
+load();

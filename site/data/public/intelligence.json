@@ -1,0 +1,3058 @@
+{
+  "generated_at": "2026-12-06T22:22:58.236817+00:00",
+  "engine": "DPWM Intelligence",
+  "engine_version": "1.0.1",
+  "external_ai": false,
+  "articles_analyzed": 84,
+  "claims_extracted": 119,
+  "comparisons": 0,
+  "potential_contradictions": 0,
+  "articles": [
+    {
+      "id": "01e7f5ae70206ba27de9",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T10:51:18+00:00"
+    },
+    {
+      "id": "d9d7ff00c41bd3a34bb3",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T18:02:44+00:00"
+    },
+    {
+      "id": "d9e7646d830c6a251fcd",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T16:45:33+00:00"
+    },
+    {
+      "id": "a3442e871461726fdd00",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T12:17:02+00:00"
+    },
+    {
+      "id": "8506ae9e444a904e1960",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T16:45:42+00:00"
+    },
+    {
+      "id": "e62fb43ae96eaa5437b9",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T17:18:09+00:00"
+    },
+    {
+      "id": "a4810f2e19057d3b9196",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T18:53:33+00:00"
+    },
+    {
+      "id": "49da557deb91c6cbf541",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T17:18:08+00:00"
+    },
+    {
+      "id": "a77bafeba14f6b47ce63",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T12:09:52+00:00"
+    },
+    {
+      "id": "5ca97fd2359d7df06cf6",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T14:08:35+00:00"
+    },
+    {
+      "id": "9d250f0c64fef8b3e114",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T13:24:41+00:00"
+    },
+    {
+      "id": "29736c0cc5db0efa5605",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T03:21:21+00:00"
+    },
+    {
+      "id": "cc96f4e0924db41373b6",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T08:58:29+00:00"
+    },
+    {
+      "id": "bb4d5605ba5dc9904b1d",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T19:42:03+00:00"
+    },
+    {
+      "id": "2e96244ecf15393b5307",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T20:46:13+00:00"
+    },
+    {
+      "id": "b957c5cd42e58a3e0c5c",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T21:48:29+00:00"
+    },
+    {
+      "id": "4148ddd94ea90e07e135",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T10:04:08+00:00"
+    },
+    {
+      "id": "796a49dbbd7043446f0b",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T19:04:15+00:00"
+    },
+    {
+      "id": "aca18c82d4e596387d6a",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T18:55:01+00:00"
+    },
+    {
+      "id": "1a983070dd1092b7e7b9",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T16:59:38+00:00"
+    },
+    {
+      "id": "cf5f323ff80d2cc8c67e",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T20:16:36+00:00"
+    },
+    {
+      "id": "d1090e17b014ac24148a",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T06:05:38+00:00"
+    },
+    {
+      "id": "74e4fe924f25e935a115",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T15:55:50+00:00"
+    },
+    {
+      "id": "766a1e9ebccb6c7d8174",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T03:48:08+00:00"
+    },
+    {
+      "id": "2bb11b63dd9f3c4ca0f9",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T21:27:27+00:00"
+    },
+    {
+      "id": "05dfc9c5994350dfdc29",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T13:04:25+00:00"
+    },
+    {
+      "id": "50fb741a5f0be0586b4a",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T02:39:16+00:00"
+    },
+    {
+      "id": "48e074b2ed4502f3b180",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T22:59:01+00:00"
+    },
+    {
+      "id": "d361e8fadad22647756e",
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T06:56:25+00:00"
+    },
+    {
+      "id": "6706288ddad515d334dc",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T01:04:36+00:00"
+    },
+    {
+      "id": "be71bc8c69a7089f9cc8",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T00:11:33+00:00"
+    },
+    {
+      "id": "f0a7745034d912d2b9ce",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T08:54:40+00:00"
+    },
+    {
+      "id": "ed455f8c40fcd36ac886",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T19:02:19+00:00"
+    },
+    {
+      "id": "05e9b670ee7a44ab2bc0",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T23:02:49+00:00"
+    },
+    {
+      "id": "856d54ac13081c20a3f7",
+      "title": "Five celestial events to look out for this winter",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T09:49:06+00:00"
+    },
+    {
+      "id": "c936d047427187dd8c91",
+      "title": "Meet the goats soft-launching Scottish-grown cashmere ",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T08:02:46+00:00"
+    },
+    {
+      "id": "21498ff22f6a0260d113",
+      "title": "'An extraordinary year' for UK weather ",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T06:25:01+00:00"
+    },
+    {
+      "id": "56bb0e950f8f5415d5d4",
+      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T10:09:33+00:00"
+    },
+    {
+      "id": "5edfae8738ebfa0fea1b",
+      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T14:52:51+00:00"
+    },
+    {
+      "id": "46d0d0f8b122dc3a5c86",
+      "title": "'I can't go home', Nepal flood survivor recalls",
+      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T11:37:49+00:00"
+    },
+    {
+      "id": "0ca701f4cf15a3df495b",
+      "title": "Dolphin sightings hit record levels off west coast of Scotland",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T11:36:23+00:00"
+    },
+    {
+      "id": "b72f5d039e372dcd379d",
+      "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss ",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T06:28:28+00:00"
+    },
+    {
+      "id": "89720f035239e4312fd0",
+      "title": "The survivor who still can't go home 100 days after Nepal flood",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T06:01:06+00:00"
+    },
+    {
+      "id": "9432b5d458c1ec376184",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T01:41:18+00:00"
+    },
+    {
+      "id": "dedfb664df4dab3e8d2d",
+      "title": "How 2026 became one of the most extraordinary weather years on record",
+      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T00:56:00+00:00"
+    },
+    {
+      "id": "3c7a1ce060fdacf4bd5f",
+      "title": "How raising cows taught city kids about their food",
+      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T00:00:08+00:00"
+    },
+    {
+      "id": "e8b52f3173eef930e9af",
+      "title": "Watch: World's largest wildlife crossing opens in California",
+      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-03T20:03:29+00:00"
+    },
+    {
+      "id": "12de917f64e1ef17bde7",
+      "title": "Rare butterfly's future 'can't be taken for granted'",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T06:30:24+00:00"
+    },
+    {
+      "id": "6d47fb2250fb6ee20817",
+      "title": "Cheetah cubs born as part of zoo breeding programme",
+      "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-06T06:29:25+00:00"
+    },
+    {
+      "id": "e2a00f3cf3dbb83ff7e5",
+      "title": "Wildlife charity launches winter bird appeal",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T11:13:59+00:00"
+    },
+    {
+      "id": "941730565c2c28baeb4c",
+      "title": "Volunteers plant hundreds of wildflowers for bees",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-05T07:13:55+00:00"
+    },
+    {
+      "id": "7983912b8eb5ae9d6d1c",
+      "title": "Reform deputy calls for transparency after zoo award ",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T17:37:23+00:00"
+    },
+    {
+      "id": "b6d62ce3e99329a6967a",
+      "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-04T01:41:14+00:00"
+    },
+    {
+      "id": "762ae9c7c33de98044eb",
+      "title": "Where to spot Geminid meteor shower in the West",
+      "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-03T12:07:15+00:00"
+    },
+    {
+      "id": "a234e11d051b30f45817",
+      "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
+      "url": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-26T16:18:30+00:00"
+    },
+    {
+      "id": "29f2b2d83a49bfb7f98c",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-26T09:27:44+00:00"
+    },
+    {
+      "id": "1b5c200d0220b0026cc9",
+      "title": "Images from Earth's asteroid defence test reveal new crater",
+      "url": "https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-25T23:20:43+00:00"
+    },
+    {
+      "id": "1e3afc64e0fd7fd4c341",
+      "title": "The project mapping out NI's coastlines for future generations",
+      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-03T15:32:30+00:00"
+    },
+    {
+      "id": "875f386c87f746b3d1a8",
+      "title": "Meet the people working to save NI's coastline from climate change",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-03T11:26:27+00:00"
+    },
+    {
+      "id": "2ed7e371f3141212e164",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-03T09:49:12+00:00"
+    },
+    {
+      "id": "d25a232ecb57e26e9566",
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-12-03T21:00:00+00:00"
+    },
+    {
+      "id": "5c53d90fda3e7a570104",
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-26T21:00:00+00:00"
+    },
+    {
+      "id": "cab0a260114b78ff2990",
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978m?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-19T21:00:00+00:00"
+    },
+    {
+      "id": "115ae6f180eceed0c164",
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978l?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-12T21:00:00+00:00"
+    },
+    {
+      "id": "a60791c866814e25b9ec",
+      "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-25T20:11:46+00:00"
+    },
+    {
+      "id": "6cd45e2d2b78eb32e04a",
+      "title": "Images of asteroid targeted to test Earth's defences reveal stadium-sized crater",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-25T17:30:16+00:00"
+    },
+    {
+      "id": "95e1b8e14af6b170386a",
+      "title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage ",
+      "url": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-22T10:44:12+00:00"
+    },
+    {
+      "id": "8573d9e8e576a4ad4731",
+      "title": "SpaceX successfully catches top of huge Starship rocket for first time",
+      "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-14T22:15:52+00:00"
+    },
+    {
+      "id": "6efb9f092528a3d021af",
+      "title": "Part of Antarctica named after former BBC science correspondent",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg7w919x09o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-10-26T14:54:40+00:00"
+    },
+    {
+      "id": "9d04f7674e5302166f0f",
+      "title": "The superpower battle over energy – and what it means for your bills",
+      "url": "https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-11-10T00:08:28+00:00"
+    },
+    {
+      "id": "915324d13eb7a064933c",
+      "title": "A bust-up between mathematicians is fuelling fears that AI could undermine science",
+      "url": "https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-10-28T01:01:02+00:00"
+    },
+    {
+      "id": "7d3c176324224f271125",
+      "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
+      "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-09-08T23:11:52+00:00"
+    },
+    {
+      "id": "bea0fd1c63c652eb9990",
+      "title": "How the UK's extreme heat is shifting the conversation about air-con",
+      "url": "https://www.bbc.co.uk/news/articles/cy5dw4plzvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-07-29T23:33:01+00:00"
+    },
+    {
+      "id": "dfc87096f6961ed1ca22",
+      "title": "The hidden cost of the night shift and how to sleep it off",
+      "url": "https://www.bbc.co.uk/news/articles/cp9errxl97go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "date": "2026-07-19T00:01:55+00:00"
+    },
+    {
+      "id": "5f8dbf4080f2301679d2",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "date": "2026-12-06T05:05:00+00:00"
+    },
+    {
+      "id": "7525d585fd47ba909c15",
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "date": "2026-12-05T05:05:00+00:00"
+    },
+    {
+      "id": "4d4bc0fa74f229cefd1e",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "date": "2026-12-05T00:20:06+00:00"
+    },
+    {
+      "id": "2da4d431d11f709959d5",
+      "title": "Artemis III Crew Inspects Orion",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "date": "2026-12-04T17:19:39+00:00"
+    },
+    {
+      "id": "eee241915d7ac03e39f9",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "date": "2026-12-04T15:22:27+00:00"
+    },
+    {
+      "id": "2f9e04fa91602b943617",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "date": "2026-12-04T15:01:22+00:00"
+    },
+    {
+      "id": "5893464f9dbb2b12791f",
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "date": "2026-12-04T05:05:00+00:00"
+    },
+    {
+      "id": "e187ae8f054ed9d958c8",
+      "title": "Major Storm Soaks Southern California",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "date": "2026-12-04T05:01:00+00:00"
+    },
+    {
+      "id": "0a123112d543b26d2542",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "date": "2026-12-03T21:14:28+00:00"
+    },
+    {
+      "id": "302721d0b0614541a374",
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "date": "2026-12-03T19:27:00+00:00"
+    }
+  ],
+  "claims": [
+    {
+      "id": "94b782bd1d850a3cc1f6",
+      "text": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T10:51:18+00:00",
+      "entities": [
+        "Thousands",
+        "Sydney",
+        "Hanukkah"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "536d95a11f075ba42f69",
+      "text": "Crowds gather on Bondi Beach to mark anniversary of mass shooting.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T10:51:18+00:00",
+      "entities": [
+        "Crowds",
+        "Bondi Beach"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "1a58297fda92da4198b3",
+      "text": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T18:02:44+00:00",
+      "entities": [
+        "Democratic Senate",
+        "Chuck Schumer"
+      ],
+      "numbers": [
+        "2028"
+      ],
+      "negated": true,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "047a8055619556846e28",
+      "text": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T18:02:44+00:00",
+      "entities": [
+        "Senate"
+      ],
+      "numbers": [
+        "1974"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "3245ed9575cff5cc4246",
+      "text": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T16:45:33+00:00",
+      "entities": [
+        "Liang Jie Cai",
+        "Chinese",
+        "November"
+      ],
+      "numbers": [
+        "42"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "226a39b23384e6c2d12b",
+      "text": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T12:17:02+00:00",
+      "entities": [
+        "Nafez Sabih",
+        "Hamas"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "24361eb1f8a5f0aa4026",
+      "text": "Iran says women can ride motorcycles - but only if they wear a hijab.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T16:45:42+00:00",
+      "entities": [
+        "Iran"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Iran",
+        "lat": 32.4,
+        "lon": 53.6,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "21a5829bad1335e9e000",
+      "text": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T16:45:42+00:00",
+      "entities": [
+        "Tehran"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Iran",
+        "lat": 32.4,
+        "lon": 53.6,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "b4f1cdca2b0ce4cbcdab",
+      "text": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T17:18:09+00:00",
+      "entities": [
+        "Le Pen",
+        "Meloni",
+        "Italian"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Italy",
+        "lat": 41.8,
+        "lon": 12.5,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "d4717eb163553e149ca0",
+      "text": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T17:18:09+00:00",
+      "entities": [
+        "French",
+        "Le Pen",
+        "Italy",
+        "Meloni"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Italy",
+        "lat": 41.8,
+        "lon": 12.5,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "2b69d69a877f54057eec",
+      "text": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T18:53:33+00:00",
+      "entities": [
+        "Adama Barrow",
+        "Ousainu Darboe"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "8333a92a4bab86cb5b02",
+      "text": "Gambian president wins third term in tight election.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T18:53:33+00:00",
+      "entities": [
+        "Gambian"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "1aaa65637bdc67d714ba",
+      "text": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T17:18:08+00:00",
+      "entities": [
+        "Violence"
+      ],
+      "numbers": [
+        "11 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "cc794f0add3d9e9a0dcf",
+      "text": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T12:09:52+00:00",
+      "entities": [
+        "The Wire",
+        "People"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "15750d67a574d659ae64",
+      "text": "Chicago Med star Marlyne Barrett dies aged 48.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T12:09:52+00:00",
+      "entities": [
+        "Chicago Med",
+        "Marlyne Barrett"
+      ],
+      "numbers": [
+        "48"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "168ac3e7c2bccc1b3fbe",
+      "text": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T14:08:35+00:00",
+      "entities": [
+        "Violence",
+        "Congo",
+        "Ebola"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "00af86008cc20d7503c7",
+      "text": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T14:08:35+00:00",
+      "entities": [
+        "The Director",
+        "General",
+        "World Health Organization",
+        "Ebola"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "fe5de3c12d385e9409db",
+      "text": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T13:24:41+00:00",
+      "entities": [
+        "Police",
+        "Phillip Davies"
+      ],
+      "numbers": [
+        "22"
+      ],
+      "negated": false,
+      "location": {
+        "name": "Australia",
+        "lat": -25.2,
+        "lon": 133.7,
+        "precision": "country"
+      },
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "634d2b97ecdb89164fa5",
+      "text": "Surfer dies in shark attack in eastern Australia.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T13:24:41+00:00",
+      "entities": [
+        "Surfer",
+        "Australia"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Australia",
+        "lat": -25.2,
+        "lon": 133.7,
+        "precision": "country"
+      },
+      "confidence": 0.45,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "9e4bd1ea4ea3465de1d7",
+      "text": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T03:21:21+00:00",
+      "entities": [
+        "Dozens",
+        "Reko Diq",
+        "Balochistan"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "dffd00937d1dc252a707",
+      "text": "Three foreigners among eight killed in militant attack on Pakistan mine.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T03:21:21+00:00",
+      "entities": [
+        "Three",
+        "Pakistan"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "6d02ebe53f464072fef3",
+      "text": "'Cutting contact with my family was devastating, but I found peace'.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T08:58:29+00:00",
+      "entities": [
+        "Cutting"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.55,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "2a1d4df9e6c82727fdeb",
+      "text": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T08:58:29+00:00",
+      "entities": [
+        "Some",
+        "Africa"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "029302b819e66859aa66",
+      "text": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T19:42:03+00:00",
+      "entities": [
+        "Mike Humphreys"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "de4b89a37b453172709b",
+      "text": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:46:13+00:00",
+      "entities": [
+        "Luigi Mangione",
+        "August",
+        "Brian Thompson"
+      ],
+      "numbers": [
+        "28",
+        "2024 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "04dab891100518ade0ff",
+      "text": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:46:13+00:00",
+      "entities": [
+        "Luigi Mangione"
+      ],
+      "numbers": [
+        "25"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "afd03a5a3e54ce5faa11",
+      "text": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T21:48:29+00:00",
+      "entities": [],
+      "numbers": [
+        "1961"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "80c0a3c15cf442e62ef7",
+      "text": "US military executes Fort Hood attacker by firing squad.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T21:48:29+00:00",
+      "entities": [
+        "Fort Hood"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "50128f732205c30bd38f",
+      "text": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T10:04:08+00:00",
+      "entities": [
+        "Signalgate",
+        "White House",
+        "Who",
+        "Trump",
+        "Mike Waltz"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "f41134951c30686f5571",
+      "text": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T10:04:08+00:00",
+      "entities": [
+        "Waltz",
+        "January",
+        "Katie Zacharia",
+        "October"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "b957cfec7f0eefcaf698",
+      "text": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T19:04:15+00:00",
+      "entities": [
+        "Donald Trump"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "7def53457dc7be15d40b",
+      "text": "Hezbollah says it is launching political campaign to defend its existence.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T18:55:01+00:00",
+      "entities": [
+        "Hezbollah"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "1ed54b9bfd1b6a2d1458",
+      "text": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T16:59:38+00:00",
+      "entities": [
+        "Trump",
+        "San Bernardino National Forest"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "6659ab88adf8723681de",
+      "text": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:16:36+00:00",
+      "entities": [
+        "Greek"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "1065dabef031daa22446",
+      "text": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:05:38+00:00",
+      "entities": [
+        "China"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "China",
+        "lat": 35.8,
+        "lon": 104.1,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "788b54d36b098cbddabd",
+      "text": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T15:55:50+00:00",
+      "entities": [
+        "President Miguel Diaz Canel",
+        "Cuba",
+        "Havana"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "f3d776a3a651b24f32a6",
+      "text": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T03:48:08+00:00",
+      "entities": [
+        "Trump"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "527c29e74021f7c607b3",
+      "text": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T21:27:27+00:00",
+      "entities": [
+        "Multiple",
+        "Texas",
+        "Arkansas",
+        "Louisiana",
+        "Mississippi"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "a95181cf42b5afab768c",
+      "text": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T13:04:25+00:00",
+      "entities": [
+        "Thousands",
+        "Bondi Beach",
+        "Sydney",
+        "Jewish",
+        "Hanukkah"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Australia",
+        "lat": -25.2,
+        "lon": 133.7,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "34f8997e4fe30fe64c13",
+      "text": "One year on from Bondi Beach shooting, Australia remembers.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T13:04:25+00:00",
+      "entities": [
+        "One",
+        "Bondi Beach",
+        "Australia"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Australia",
+        "lat": -25.2,
+        "lon": 133.7,
+        "precision": "country"
+      },
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "99a3600e85f070e7f746",
+      "text": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T02:39:16+00:00",
+      "entities": [
+        "Nidal Hasan",
+        "Ford Hood",
+        "Texas"
+      ],
+      "numbers": [
+        "17 ",
+        "13 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "5c2f7a8b79aa0620b284",
+      "text": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T22:59:01+00:00",
+      "entities": [
+        "Three",
+        "Pakistanis",
+        "Balochistan",
+        "Pakistan"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "dba11ac2212205e9b7a0",
+      "text": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:56:25+00:00",
+      "entities": [],
+      "numbers": [
+        "70 million"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "bc15bdb5e01a7a84dfab",
+      "text": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T01:04:36+00:00",
+      "entities": [
+        "Jensen Huang",
+        "Senate"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "338466be4e53035b89b6",
+      "text": "Soon, the Democrats will control Congress - and executives are rethinking",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T01:04:36+00:00",
+      "entities": [
+        "Soon",
+        "Democrats",
+        "Congress"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "ffa5b84066b3333a7a7f",
+      "text": "The air in our city is now so toxic, we limit our three-year-old's time outside.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T00:11:33+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "ec9a704f584fd2da7015",
+      "text": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T00:11:33+00:00",
+      "entities": [
+        "Even",
+        "Delhi"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "72f89c4e4ed9229af34f",
+      "text": "'There's no way to prepare': The Americans who have witnessed firing squad executions.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T08:54:40+00:00",
+      "entities": [
+        "There",
+        "The Americans"
+      ],
+      "numbers": [],
+      "negated": true,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "fde80988f1f9a17349e3",
+      "text": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T08:54:40+00:00",
+      "entities": [
+        "The Fort Hood"
+      ],
+      "numbers": [
+        "1945"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "d5753a0f66fc027ac4e0",
+      "text": "Hong Kong influencer Abby Choi spent millions on her ex-husband and his family - then they killed her - BBC News",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T19:02:19+00:00",
+      "entities": [
+        "Hong Kong",
+        "Abby Choi",
+        "News"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "bb968efe6837319ae7b8",
+      "text": "She spent millions on her ex-husband and his family - then they brutally killed her.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T19:02:19+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "3e0c918d902c75f9b69a",
+      "text": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "source": "BBC World",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T23:02:49+00:00",
+      "entities": [
+        "Indian",
+        "Pakistani"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "India",
+        "lat": 20.5,
+        "lon": 78.9,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "332010592a01e2f436a4",
+      "text": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T09:49:06+00:00",
+      "entities": [
+        "Meteor"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "523dd17bfa4929009d32",
+      "text": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T08:02:46+00:00",
+      "entities": [
+        "Angus",
+        "Scottish"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "b521fa13c1f749614535",
+      "text": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T06:25:01+00:00",
+      "entities": [
+        "While November",
+        "January"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Uk",
+        "lat": 55.3,
+        "lon": -3.4,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "59bb7da3e6fbb40b8727",
+      "text": "From floods to wildfires, how El Niño is driving severe weather around the world.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T10:09:33+00:00",
+      "entities": [
+        "El Niño"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "39d0985a6ded32866e91",
+      "text": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T10:09:33+00:00",
+      "entities": [
+        "El Niño",
+        "Ben Rich"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "9d52d494d754b3b351c0",
+      "text": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T14:52:51+00:00",
+      "entities": [
+        "Video"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "70e9f95c611c994aa102",
+      "text": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T11:37:49+00:00",
+      "entities": [
+        "Laxmi Pandey",
+        "Verify"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "dcc6445b9d5cfe31a63d",
+      "text": "'I can't go home', Nepal flood survivor recalls.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T11:37:49+00:00",
+      "entities": [
+        "Nepal"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.45,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "f9ca51e82f41306bbe1e",
+      "text": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the Hebrides.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T11:36:23+00:00",
+      "entities": [
+        "Common",
+        "Hebrides"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "66a70fe7940c3c462777",
+      "text": "Refinery closing 'proves' Scotland needs carbon capture, says new boss .",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T06:28:28+00:00",
+      "entities": [
+        "Refinery",
+        "Scotland"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "61d4884ff490d9e0e2bd",
+      "text": "Laxmi Pandey and her family were filmed huddled on their balcony during the flood that swept through the Nepal-Tibet border in August.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T06:01:06+00:00",
+      "entities": [
+        "Laxmi Pandey",
+        "Nepal",
+        "Tibet",
+        "August"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "b209c809a0a8bcb75040",
+      "text": "The survivor who still can't go home 100 days after Nepal flood.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T06:01:06+00:00",
+      "entities": [
+        "Nepal"
+      ],
+      "numbers": [
+        "100 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "7818440157146aeac938",
+      "text": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T01:41:18+00:00",
+      "entities": [
+        "Carney",
+        "Canada",
+        "Bill",
+        "House",
+        "Commons"
+      ],
+      "numbers": [
+        "39"
+      ],
+      "negated": false,
+      "location": {
+        "name": "Canada",
+        "lat": 56.1,
+        "lon": -106.3,
+        "precision": "country"
+      },
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "5bf8e00033f6a130f345",
+      "text": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T00:56:00+00:00",
+      "entities": [
+        "Simon King"
+      ],
+      "numbers": [
+        "2026 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "22e27295395bdb642a43",
+      "text": "Taking their animals to the abattoir and grading their meat hasn't put them off eating burgers.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T00:00:08+00:00",
+      "entities": [
+        "Taking"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "f4e7217574ec7402bb1e",
+      "text": "How raising cows taught city kids about their food.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T00:00:08+00:00",
+      "entities": [
+        "How"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "16831b51e010e1fcc946",
+      "text": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T20:03:29+00:00",
+      "entities": [
+        "The Wallis Annenberg Wildlife",
+        "Crossing",
+        "Los Angeles"
+      ],
+      "numbers": [
+        "114 million"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "a4903d64c0a84165b9e0",
+      "text": "Watch: World's largest wildlife crossing opens in California.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T20:03:29+00:00",
+      "entities": [
+        "Watch",
+        "World",
+        "California"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "41acd62158f57ef1f7f5",
+      "text": "Experts warn the survival of Britain's swallowtail butterfly is under threat.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T06:30:24+00:00",
+      "entities": [
+        "Experts",
+        "Britain"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "56ece7645740af993ab1",
+      "text": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T06:29:25+00:00",
+      "entities": [
+        "Jetts",
+        "Apollo"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "99a01c19d5f85382da23",
+      "text": "Cornwall Wildlife Trust is aiming to raise £20,000 to help restore habitats.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T11:13:59+00:00",
+      "entities": [
+        "Cornwall Wildlife Trust"
+      ],
+      "numbers": [
+        "20,000 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "0810699908524ebc3c72",
+      "text": "The aim is to create a wildflower meadow called Bourneside for pollinators such as bees.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx93y7xkkyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T07:13:55+00:00",
+      "entities": [
+        "Bourneside"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "96fc4ba5b84f0e4d6e94",
+      "text": "He is calling for information on the grant approval process and a potential conflict of interest.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T17:37:23+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "9dff6d8556961acb8963",
+      "text": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T01:41:14+00:00",
+      "entities": [
+        "Nasa"
+      ],
+      "numbers": [
+        "2,000"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "1fe3912e500f05f43842",
+      "text": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T01:41:14+00:00",
+      "entities": [
+        "Ex",
+        "Nasa",
+        "Facebook"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "9817b65c88a449b612c8",
+      "text": "This year's Geminid meteor shower will be visible from from Friday and will peak on 14 December.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T12:07:15+00:00",
+      "entities": [
+        "Geminid",
+        "Friday",
+        "December"
+      ],
+      "numbers": [
+        "14 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "34c06ad4a74aafc2d43d",
+      "text": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-26T16:18:30+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "41305c140e921e9601a7",
+      "text": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-26T09:27:44+00:00",
+      "entities": [
+        "The Starmind"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "8c94c5ecbd2d3700d139",
+      "text": "Musk's plan to send a million SpaceX data satellites into space approved.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-26T09:27:44+00:00",
+      "entities": [
+        "Musk"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "59bf189a462133929ccf",
+      "text": "The crash was 'like something out of a disaster movie,' the BBC's science editor Rebecca Morelle says.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-25T23:20:43+00:00",
+      "entities": [
+        "Rebecca Morelle"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "1a1a193e5c410f99de5b",
+      "text": "The Coastal Monitoring and Adaptation Planning (CMAP) project aims to protect NI's coasts.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T15:32:30+00:00",
+      "entities": [
+        "The Coastal Monitoring",
+        "Adaptation Planning"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "b8c33d972870bf2a3930",
+      "text": "The project mapping out NI's coastlines for future generations.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T15:32:30+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.45,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "9fd7b88a0d0c9517d2fe",
+      "text": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T11:26:27+00:00",
+      "entities": [
+        "Northern Ireland"
+      ],
+      "numbers": [
+        "9.6"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "5da17453ee06daf5c8cd",
+      "text": "Meet the people working to save NI's coastline from climate change.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T11:26:27+00:00",
+      "entities": [
+        "Meet"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "a9bc50ffba42f6665bd5",
+      "text": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T09:49:12+00:00",
+      "entities": [
+        "El Niño"
+      ],
+      "numbers": [
+        "1950"
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "c80d74bf0cdbef13f9a8",
+      "text": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T21:00:00+00:00",
+      "entities": [
+        "Europe",
+        "Gaia"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "ab3477db7296278a54d3",
+      "text": "One of the greatest problems in the history of mathematics has been solved by AI.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-26T21:00:00+00:00",
+      "entities": [
+        "One"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "4f9349a94e734707fa9a",
+      "text": "BBC Inside Science - The quest to build a reusable rocket - BBC Sounds",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978m?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-19T21:00:00+00:00",
+      "entities": [
+        "Inside Science",
+        "Sounds"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "f0a7c49efdec315fd5f8",
+      "text": "BBC Inside Science - Has China finally curbed its emissions?",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978l?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-12T21:00:00+00:00",
+      "entities": [
+        "Inside Science",
+        "Has China"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "China",
+        "lat": 35.8,
+        "lon": 104.1,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "9fab06341e3b0acb2909",
+      "text": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-25T20:11:46+00:00",
+      "entities": [
+        "Rebecca Morelle"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "502c48005b4fc6d33fd8",
+      "text": "The asteroid's surface was transformed after a spacecraft was deliberately crashed into it four years ago",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-25T17:30:16+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "b684334c438469ae5ebe",
+      "text": "The mission is set to give us our best ever view of Mercury - the closest planet to the Sun.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-22T10:44:12+00:00",
+      "entities": [
+        "Mercury",
+        "Sun"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "eee20fc22856f88e9c99",
+      "text": "The rocket stage was caught mid air using huge mechanical arms nicknamed \"chopsticks\".",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckregdgnl0xpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-14T22:15:52+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "33cec4b5faba97013532",
+      "text": "A stretch of water in the west of the continent is now called the Amos Channel after the ex-BBC journalist.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg7w919x09o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-10-26T14:54:40+00:00",
+      "entities": [
+        "Amos Channel"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "db473ab312c279e26e08",
+      "text": "A tug-of-war between China and the US could have a big impact on energy costs, but who will win?",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-10T00:08:28+00:00",
+      "entities": [
+        "China"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "China",
+        "lat": 35.8,
+        "lon": 104.1,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "f1f2c38ffe78021788e3",
+      "text": "A bust-up between mathematicians is fuelling fears that AI could undermine science.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-10-28T01:01:02+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "033bd6666bca7d128206",
+      "text": "AI has made some awesome scientific discoveries.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-10-28T01:01:02+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.35,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "27a639824cc73577f861",
+      "text": "How cleaning up the air is speeding up global warming - and revealing a bigger problem.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-09-08T23:11:52+00:00",
+      "entities": [
+        "How"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "83bd69b9d6426f08fc14",
+      "text": "How the UK's extreme heat is shifting the conversation about air-con.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cy5dw4plzvlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-07-29T23:33:01+00:00",
+      "entities": [
+        "How"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Uk",
+        "lat": 55.3,
+        "lon": -3.4,
+        "precision": "country"
+      },
+      "confidence": 0.55,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "163525417752e12befe1",
+      "text": "How the UK's extreme heat is shifting the conversation about air-con - BBC News",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cy5dw4plzvlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-07-29T23:33:01+00:00",
+      "entities": [
+        "How",
+        "News"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Uk",
+        "lat": 55.3,
+        "lon": -3.4,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "256252cd60e2161c7586",
+      "text": "More than three million people in the UK work night shifts, which can greatly impact their health.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cp9errxl97go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-07-19T00:01:55+00:00",
+      "entities": [
+        "More"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Uk",
+        "lat": 55.3,
+        "lon": -3.4,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "1fd1714e981c6f46dfc1",
+      "text": "The hidden cost of the night shift and how to sleep it off.",
+      "source": "BBC Science",
+      "domain": "bbc.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cp9errxl97go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-07-19T00:01:55+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.5,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "7bd09e658c8296614a0d",
+      "text": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "date": "2026-12-06T05:05:00+00:00",
+      "entities": [
+        "Each"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "447b8eb653e74cc71e7a",
+      "text": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "date": "2026-12-05T05:05:00+00:00",
+      "entities": [
+        "Each"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "b900433902ea797d559f",
+      "text": "4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent.",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "date": "2026-12-05T00:20:06+00:00",
+      "entities": [
+        "When Curiosity",
+        "Gale Crater",
+        "Mars Descent Imager"
+      ],
+      "numbers": [
+        "4",
+        "2026 ",
+        "14 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.8,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "2845fca5bc21437d5904",
+      "text": "During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "date": "2026-12-04T17:19:39+00:00",
+      "entities": [
+        "Artemis"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "7f075c7a793b577f747c",
+      "text": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec.",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "date": "2026-12-04T15:22:27+00:00",
+      "entities": [
+        "Italian Space Day",
+        "Embassy",
+        "Italy",
+        "Washington",
+        "Tuesday",
+        "Dec"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Italy",
+        "lat": 41.8,
+        "lon": 12.5,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "a57ade5dbc01f40503a5",
+      "text": "The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "date": "2026-12-04T15:22:27+00:00",
+      "entities": [
+        "Administrator Jared Isaacman"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Italy",
+        "lat": 41.8,
+        "lon": 12.5,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "e9a79e111e9cb0a92606",
+      "text": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth.",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "date": "2026-12-04T15:01:22+00:00",
+      "entities": [
+        "Artemis",
+        "Moon",
+        "Earth"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "a3127b276a549ec03683",
+      "text": "An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "date": "2026-12-04T15:01:22+00:00",
+      "entities": [
+        "Artemis"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "e100ea6c9538e24484c1",
+      "text": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "date": "2026-12-04T05:05:00+00:00",
+      "entities": [
+        "Each"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "0180a530da52e9276eb2",
+      "text": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "date": "2026-12-04T05:01:00+00:00",
+      "entities": [],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.6,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "9ef61932a12cf5f1b164",
+      "text": "Major Storm Soaks Southern California.",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "date": "2026-12-04T05:01:00+00:00",
+      "entities": [
+        "Major Storm Soaks Southern",
+        "California"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.45,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "e89a29d324ff468c6bcc",
+      "text": "Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec.",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "date": "2026-12-03T21:14:28+00:00",
+      "entities": [
+        "Lori Glaze",
+        "Human Spaceflight Mission Directorate",
+        "Headquarters",
+        "Washington",
+        "Thursday",
+        "Dec"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "5c09e068818093e3dd23",
+      "text": "She has served the agency for more than 19 years.",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "date": "2026-12-03T21:14:28+00:00",
+      "entities": [],
+      "numbers": [
+        "19 "
+      ],
+      "negated": false,
+      "location": null,
+      "confidence": 0.45,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "f04cd4fc96552852589a",
+      "text": "Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+      "source": "NASA",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "date": "2026-12-03T21:14:28+00:00",
+      "entities": [
+        "Glaze",
+        "Americans"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": null,
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    },
+    {
+      "id": "50f143b0ecf85b7bcbce",
+      "text": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+      "source": "NASA",
+      "domain": "science.nasa.gov",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+      "date": "2026-12-03T19:27:00+00:00",
+      "entities": [
+        "When"
+      ],
+      "numbers": [],
+      "negated": false,
+      "location": {
+        "name": "Mexico",
+        "lat": 23.6,
+        "lon": -102.5,
+        "precision": "country"
+      },
+      "confidence": 0.7,
+      "decision": "review_required",
+      "reason": "Awaiting comparison with independent sources",
+      "matches": []
+    }
+  ],
+  "comparisons_data": [],
+  "collection_errors": []
+}

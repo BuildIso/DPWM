@@ -1,8 +1,7 @@
 {
-  "collected_at": "2026-12-06T22:10:05.073153+00:00",
-  "sources_checked": 3,
-  "new_articles": 84,
-  "total_pending": 84,
-  "possible_matches": 0,
-  "source_errors": []
+  "generated_at": "2026-12-06T22:22:58.236817+00:00",
+  "articles": 84,
+  "claims": 119,
+  "comparisons": 0,
+  "errors": []
 }

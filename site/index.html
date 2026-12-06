@@ -4,125 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10141c">
-  <meta name="description" content="Explore disagreements between information sources across the world. Compare claims, inspect evidence and follow how information evolves.">
   <title>DPWM — Detection Program World Map</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#">
-      <span class="brand-mark">D</span>
-      <span>DPWM</span>
-    </a>
-    <nav>
-      <a href="#explore">Explore</a>
-      <a href="#methodology">Methodology</a>
-      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
-    </nav>
-    <span class="live-status"><span></span> Public research</span>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="eyebrow">GLOBAL INFORMATION OBSERVATORY</div>
-      <h1>Where information<br>meets disagreement.</h1>
-      <p>Explore conflicting claims, compare their evidence and understand how information evolves across the world.</p>
-      <a class="primary-button" href="#explore">Explore the world map <span>↗</span></a>
-    </section>
-
-    <section class="statistics">
-      <div><span class="stat-number" id="claim-count">0</span><span>Recorded claims</span></div>
-      <div><span class="stat-number" id="source-count">0</span><span>Referenced sources</span></div>
-      <div><span class="stat-number" id="topic-count">0</span><span>Topics monitored</span></div>
-      <div><span class="stat-number" id="region-count">0</span><span>Regions covered</span></div>
-    </section>
-
-    <section id="explore" class="explorer">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">INTERACTIVE EXPLORATION</div>
-          <h2>Explore the information landscape</h2>
-        </div>
-        <span class="data-status" id="data-status">Loading data</span>
-      </div>
-
-      <div class="toolbar">
-        <input id="search" type="search" placeholder="Search claims, subjects or sources..." aria-label="Search">
-        <select id="category" aria-label="Filter by category">
-          <option value="">All categories</option>
-          <option value="science">Science</option>
-          <option value="climate">Climate</option>
-          <option value="economics">Economics</option>
-          <option value="technology">Technology</option>
-          <option value="history">History</option>
-          <option value="politics">Public policy</option>
-          <option value="health">Health</option>
-          <option value="other">Other</option>
-        </select>
-      </div>
-
-      <div class="workspace">
-        <div id="map" aria-label="World map showing documented information disagreements"></div>
-        <aside class="side-panel">
-          <div class="panel-heading">
-            <h3>Recorded disagreements</h3>
-            <span id="result-count">0</span>
-          </div>
-          <div id="claims-list" class="claims-list">
-            <div class="empty-state">Loading recorded claims...</div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="methodology" class="methodology">
-      <div class="eyebrow">HOW DPWM WORKS</div>
-      <h2>Evidence before conclusions.</h2>
-      <div class="method-grid">
-        <article>
-          <span>01</span>
-          <h3>Collect</h3>
-          <p>Gather claims from identifiable, publicly accessible information sources.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>Compare</h3>
-          <p>Identify claims addressing the same question and detect potential contradictions.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>Examine</h3>
-          <p>Provide access to original references, publication dates and supporting evidence.</p>
-        </article>
-        <article>
-          <span>04</span>
-          <h3>Understand</h3>
-          <p>Preserve the history of claims and make changes in available evidence visible.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="disclaimer">
-      <strong>Research transparency</strong>
-      <p>A disagreement does not automatically mean that both positions are equally supported. DPWM documents claims and their evidence without treating popularity as proof of accuracy.</p>
-    </section>
-  </main>
-
-  <footer>
-    <a class="brand" href="#"><span class="brand-mark">D</span> DPWM</a>
-    <span>Detection Program World Map</span>
-    <span>Open information research</span>
-  </footer>
-
-  <div id="detail-modal" class="modal" hidden>
-    <div class="modal-content">
-      <button id="close-modal" class="close-button" aria-label="Close">×</button>
-      <div id="detail-content"></div>
+  <header>
+    <div>
+      <div class="brand">DPWM</div>
+      <div class="subtitle">Detection Program World Map</div>
     </div>
-  </div>
-
+    <div class="live"><span></span> Intelligence system</div>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>World information map</h1>
+      <p>Explore claims, sources and potential disagreements detected across published information.</p>
+    </section>
+    <section class="stats">
+      <div><span>Articles</span><strong id="articles">—</strong></div>
+      <div><span>Claims</span><strong id="claims">—</strong></div>
+      <div><span>Comparisons</span><strong id="comparisons">—</strong></div>
+      <div><span>Potential conflicts</span><strong id="conflicts">—</strong></div>
+    </section>
+    <section class="panel">
+      <div class="section-title">
+        <h2>Global map</h2>
+        <span>Country-level locations are approximate</span>
+      </div>
+      <div id="map"></div>
+    </section>
+    <section class="panel">
+      <div class="section-title">
+        <h2>Analyzed claims</h2>
+        <input id="search" type="search" placeholder="Search claims or sources">
+      </div>
+      <div class="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="corroborated">Corroborated</button>
+        <button data-filter="flagged">Flagged</button>
+        <button data-filter="review_required">Needs review</button>
+      </div>
+      <div id="claim-list"></div>
+    </section>
+    <footer>
+      DPWM classifications are automated assessments, not proof of factual truth.
+      <span id="updated"></span>
+    </footer>
+  </main>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="assets/app.js"></script>
 </body>
