@@ -1,0 +1,11 @@
+{
+  "name": "DPWM",
+  "full_name": "Detection Program World Map",
+  "version": "1.0.0",
+  "description": "An open platform for documenting conflicting information, comparing evidence and exploring disagreements across the world.",
+  "language": "en",
+  "license": "MIT",
+  "status": "initialization",
+  "data_format": "JSON",
+  "public_access": true
+}
