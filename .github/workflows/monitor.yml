@@ -18,29 +18,27 @@ concurrency:
 jobs:
   intelligence:
     runs-on: ubuntu-latest
+    timeout-minutes: 360
     environment:
       name: github-pages
 
     steps:
-      - name: Prepare repository
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH: ${{ github.ref_name }}
-        run: |
-          set -euo pipefail
-          git init --object-format=sha256
-          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
-          AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
-          git -c http.extraheader="AUTHORIZATION: basic $AUTH" fetch --depth=1 origin "$BRANCH"
-          git checkout -B "$BRANCH" FETCH_HEAD
-          git config user.name "DPWM Intelligence"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Setup project
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prepare project
         run: |
-          mkdir -p scripts site/data/public site/data/reports site/assets .dpwm
+          mkdir -p scripts site/data/public site/data/reports site/assets site/data/sources .dpwm
 
       - name: Build intelligence engine
+        shell: bash
         run: |
           cat > scripts/dpwm_intelligence.py <<'PY'
           import os
@@ -53,26 +51,30 @@ jobs:
           from html.parser import HTMLParser
           from datetime import datetime, timezone, timedelta
           from concurrent.futures import ThreadPoolExecutor, as_completed
-          from collections import defaultdict, Counter
+          from collections import defaultdict
+          from email.utils import parsedate_to_datetime
 
           ROOT = "site/data"
           STATE_PATH = ".dpwm/intelligence_state.json"
           OUTPUT_PATH = ROOT + "/public/intelligence.json"
           REPORT_PATH = ROOT + "/reports/latest-collection.json"
 
-          MAX_TEXT = 16000
-          MAX_FEED_ENTRIES = 100
-          MAX_NEW_ARTICLES_PER_RUN = 500
-          MAX_STORED_ARTICLES = 8000
-          MAX_STORED_CLAIMS = 12000
-          MAX_COMPARISON_CANDIDATES = 60000
-          MAX_COMPARISONS_OUTPUT = 20000
-          RETENTION_DAYS = 120
-          WORKERS = 12
+          MAX_TEXT = 24000
+          MAX_FEED_BYTES = 4000000
+          MAX_FEED_ENTRIES = 500
+          MAX_NEW_ARTICLES_PER_RUN = 10000
+          MAX_STORED_ARTICLES = 100000
+          MAX_STORED_CLAIMS = 250000
+          MAX_COMPARISON_CANDIDATES = 200000
+          MAX_COMPARISON_CANDIDATES_PER_CLAIM = 80
+          MAX_COMPARISONS_OUTPUT = 50000
+          RETENTION_DAYS = 365
+          FEED_WORKERS = 24
+          ARTICLE_WORKERS = 24
 
           HEADERS = {
-              "User-Agent": "DPWM-ResearchBot/2.0",
-              "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html"
+              "User-Agent": "DPWM-ResearchBot/3.0 (+https://github.com/BuildIso/DPWM)",
+              "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*"
           }
 
           STOP = set("""
@@ -87,25 +89,39 @@ jobs:
           ist sind war waren nicht kein keine auch nach vor über unter bei
           del los las una uno unos unas por para como desde hasta entre
           el ella ellos ellas que con sin sus su es son fue eran
+          o os as um uma uns umas e ou mas se em no na nos nas dos das
+          do da de para por com sem sobre entre foi foram será ser está estão
+          es son fue fueron una uno los las del al en por para con sin
+          y pero como desde hasta entre sobre sus ellos ellas
+          le les des du de la et est sont dans pour avec sans sur
+          il elle ils elles un une aux au par pas plus cette ces
           """.split())
-
-          NEGATIONS = {
-              "not", "no", "never", "neither", "without", "denies",
-              "denied", "false", "incorrect", "non", "aucun", "aucune",
-              "jamais", "sans", "nie", "pas", "nicht", "kein", "keine",
-              "nunca", "sin"
-          }
 
           INDICATORS = set("""
           said says reported according confirmed announced claims found
           shows revealed denied stated declared warned estimated expects
           believes suggests indicates proves discovered identified
           will has have was were is are remains becomes reached increased
-          decreased caused killed injured signed approved rejected
+          decreased caused signed approved rejected killed injured
+          according confirmed announced claimed stated reported
           selon confirme confirmee annoncé annonce affirme indique
           déclaré declare estime estimee révèle revele avertit
           serait sera sont est était auraient aurait ont a été
+          dijo dice informó informóse según confirmó anunció afirmó
+          declaró indicó reveló advirtió encontró descubrió
+          disse diz informou segundo confirmou anunciou afirmou
+          declarou indicou revelou alertou descobriu
+          sagte erklärt berichtete laut bestätigte kündigte
+          erklärte behauptete zeigte warnte fand entdeckt
           """.split())
+
+          NEGATIONS = {
+              "not", "no", "never", "neither", "without", "denies",
+              "denied", "false", "incorrect", "non", "aucun", "aucune",
+              "jamais", "sans", "nie", "pas", "nicht", "kein", "keine",
+              "nunca", "sin", "ningun", "ninguna", "no", "sem", "nenhum",
+              "nenhuma", "nicht", "kein", "keine"
+          }
 
           COUNTRY_COORDS = {
               "france": [46.2, 2.2],
@@ -146,7 +162,33 @@ jobs:
               "romania": [45.9, 24.9],
               "sweden": [60.1, 18.6],
               "norway": [60.4, 8.4],
-              "netherlands": [52.1, 5.3]
+              "netherlands": [52.1, 5.3],
+              "indonesia": [-0.8, 113.9],
+              "philippines": [12.8, 121.8],
+              "vietnam": [14.0, 108.0],
+              "pakistan": [30.4, 69.3],
+              "afghanistan": [33.9, 67.7],
+              "bangladesh": [23.7, 90.3],
+              "argentina": [-38.4, -63.6],
+              "chile": [-35.7, -71.5],
+              "colombia": [4.5, -74.3],
+              "peru": [-9.2, -75.0],
+              "venezuela": [6.4, -66.6],
+              "nigeria": [9.0, 8.6],
+              "ghana": [7.9, -1.0],
+              "morocco": [31.8, -7.1],
+              "algeria": [28.0, 1.6],
+              "tunisia": [33.9, 9.5],
+              "libya": [26.3, 17.2],
+              "new zealand": [-40.9, 174.8],
+              "ireland": [53.1, -8.0],
+              "belgium": [50.5, 4.5],
+              "switzerland": [46.8, 8.2],
+              "austria": [47.5, 14.5],
+              "greece": [39.0, 22.0],
+              "portugal": [39.4, -8.2],
+              "denmark": [56.0, 9.5],
+              "finland": [64.0, 26.0]
           }
 
           class TextExtractor(HTMLParser):
@@ -156,11 +198,11 @@ jobs:
                   self.hidden = 0
 
               def handle_starttag(self, tag, attrs):
-                  if tag in ("script", "style", "noscript", "svg", "nav", "footer"):
+                  if tag in ("script", "style", "noscript", "svg", "nav", "footer", "header"):
                       self.hidden += 1
 
               def handle_endtag(self, tag):
-                  if tag in ("script", "style", "noscript", "svg", "nav", "footer"):
+                  if tag in ("script", "style", "noscript", "svg", "nav", "footer", "header"):
                       self.hidden = max(0, self.hidden - 1)
 
               def handle_data(self, data):
@@ -171,14 +213,16 @@ jobs:
               parser = TextExtractor()
               try:
                   parser.feed(value or "")
-                  return " ".join(parser.parts)
+                  return re.sub(r"\s+", " ", " ".join(parser.parts)).strip()
               except Exception:
-                  return re.sub(r"<[^>]+>", " ", value or "")
+                  return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", value or "")).strip()
 
-          def fetch(url, limit=MAX_TEXT):
+          def fetch(url, limit=MAX_TEXT, timeout=20):
               request = urllib.request.Request(url, headers=HEADERS)
-              with urllib.request.urlopen(request, timeout=18) as response:
-                  return response.read(limit * 4).decode("utf-8", "replace")
+              with urllib.request.urlopen(request, timeout=timeout) as response:
+                  data = response.read(limit)
+                  charset = response.headers.get_content_charset() or "utf-8"
+                  return data.decode(charset, "replace")
 
           def normalize(value):
               value = str(value or "").lower()
@@ -200,7 +244,7 @@ jobs:
                   parsed = urllib.parse.urlsplit(url.strip())
                   tracking = {
                       "fbclid", "gclid", "mc_cid", "mc_eid",
-                      "ref", "source", "campaign"
+                      "ref", "source", "campaign", "output"
                   }
                   query = [
                       (key, value)
@@ -208,10 +252,14 @@ jobs:
                       if not key.lower().startswith("utm_")
                       and key.lower() not in tracking
                   ]
+                  host = parsed.netloc.lower()
+                  if host.startswith("www."):
+                      host = host[4:]
+                  path = parsed.path.rstrip("/") or "/"
                   return urllib.parse.urlunsplit((
                       parsed.scheme.lower(),
-                      parsed.netloc.lower().removeprefix("www."),
-                      parsed.path.rstrip("/"),
+                      host,
+                      path,
                       urllib.parse.urlencode(sorted(query)),
                       ""
                   ))
@@ -228,7 +276,6 @@ jobs:
               if not value:
                   return ""
               try:
-                  from email.utils import parsedate_to_datetime
                   return parsedate_to_datetime(value).isoformat()
               except Exception:
                   try:
@@ -265,10 +312,10 @@ jobs:
               for match in re.findall(pattern, text):
                   if match.lower() not in STOP and match not in results:
                       results.append(match)
-              return results[:20]
+              return results[:25]
 
           def extract_numbers(text):
-              pattern = r"(?<!\w)\d+(?:[.,]\d+)?\s*(?:%|percent|million|billion|thousand|km|people|deaths|casualties)?"
+              pattern = r"(?<!\w)\d+(?:[.,]\d+)?\s*(?:%|percent|million|billion|thousand|km|people|deaths|casualties|millions|milliards|millón|millones|mil millones)?"
               values = re.findall(pattern, text.lower())
               return sorted({
                   re.sub(r"\s+", "", value.replace(",", "."))
@@ -280,9 +327,10 @@ jobs:
               return -1 if words.intersection(NEGATIONS) else 1
 
           def split_sentences(text):
+              text = re.sub(r"\s+", " ", text or "")
               return [
                   part.strip()
-                  for part in re.split(r"(?<=[.!?])\s+|\n+", text)
+                  for part in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Þ0-9])|(?<=[.!?])\s+(?=[a-zà-öø-ÿ])", text)
                   if len(part.strip()) >= 35
               ]
 
@@ -291,22 +339,20 @@ jobs:
               selected = []
 
               for sentence in sentences:
-                  if len(sentence) > 700:
+                  if len(sentence) > 900:
                       continue
 
                   words = tokens(sentence)
-                  if len(words) < 6:
+
+                  if len(words) < 7:
                       continue
 
-                  if words.intersection(INDICATORS):
-                      selected.append(sentence)
+                  has_indicator = bool(words.intersection(INDICATORS))
+                  has_numbers = bool(extract_numbers(sentence))
+                  has_entities = len(extract_entities(sentence)) >= 1
 
-              if not selected and sentences:
-                  selected = sorted(
-                      sentences,
-                      key=lambda item: len(tokens(item)),
-                      reverse=True
-                  )[:2]
+                  if has_indicator or (has_numbers and has_entities):
+                      selected.append(sentence)
 
               unique = []
               seen = set()
@@ -317,7 +363,7 @@ jobs:
                       seen.add(fingerprint)
                       unique.append(sentence)
 
-              return unique[:8]
+              return unique[:12]
 
           def analyze_claim(sentence, article):
               words = tokens(sentence)
@@ -331,6 +377,7 @@ jobs:
               score += 0.10 if article["domain"] else 0
               score += 0.10 if len(sentence) >= 80 else 0
               score += 0.08 if words.intersection(INDICATORS) else 0
+              score += 0.05 if len(words) >= 14 else 0
 
               return {
                   "id": stable_id(article["id"] + normalize(sentence)),
@@ -339,12 +386,12 @@ jobs:
                   "source": article["source"],
                   "domain": article["domain"],
                   "url": article["url"],
-                  "date": article["date"],
+                  "date": article.get("date", ""),
                   "entities": entities,
                   "numbers": numbers,
                   "negated": polarity(sentence) < 0,
                   "location": locate(sentence + " " + article["title"]),
-                  "confidence": round(min(score, 0.80), 2),
+                  "confidence": round(min(score, 0.85), 2),
                   "decision": "review_required",
                   "reason": "Awaiting comparison with independent sources",
                   "matches": []
@@ -370,6 +417,7 @@ jobs:
                       raise ValueError("Invalid feed configuration")
 
                   feeds = []
+                  seen = set()
 
                   for item in data:
                       if isinstance(item, str):
@@ -386,6 +434,12 @@ jobs:
                       if not url.startswith(("http://", "https://")):
                           continue
 
+                      key = canonical_url(url)
+
+                      if key in seen:
+                          continue
+
+                      seen.add(key)
                       feeds.append({
                           "name": str(item.get("name") or get_domain(url)),
                           "url": url
@@ -400,12 +454,20 @@ jobs:
           def child_text(element, names):
               for child in element:
                   tag = child.tag.split("}")[-1].lower()
+
                   if tag in names:
-                      if child.text:
+                      if child.text and child.text.strip():
                           return child.text.strip()
+
                       href = child.attrib.get("href")
                       if href:
                           return href.strip()
+
+                      if len(child):
+                          nested = "".join(child.itertext()).strip()
+                          if nested:
+                              return nested
+
               return ""
 
           def parse_feed(xml, feed):
@@ -426,7 +488,7 @@ jobs:
                   )
                   published = child_text(
                       entry,
-                      {"pubdate", "published", "updated", "date"}
+                      {"pubdate", "published", "updated", "date", "datepublished"}
                   )
 
                   if not title or not link:
@@ -435,14 +497,15 @@ jobs:
                   if not link.startswith(("http://", "https://")):
                       continue
 
-                  url = canonical_url(link)
+                  key = canonical_url(link)
 
                   results.append({
-                      "id": stable_id(url),
-                      "title": title[:400],
-                      "url": url,
+                      "id": stable_id(key),
+                      "canonical_url": key,
+                      "title": clean_html(title)[:400],
+                      "url": link.strip(),
                       "source": feed["name"],
-                      "domain": get_domain(url),
+                      "domain": get_domain(link),
                       "date": extract_date(published),
                       "description": clean_html(description)[:MAX_TEXT]
                   })
@@ -455,10 +518,24 @@ jobs:
                       with open(STATE_PATH, encoding="utf-8") as file:
                           data = json.load(file)
 
-                      return {
-                          "articles": data.get("articles", {}),
-                          "claims": data.get("claims", [])
-                      }
+                      articles = data.get("articles", {})
+                      claims = data.get("claims", [])
+
+                      if isinstance(articles, list):
+                          articles = {
+                              item.get("id") or stable_id(canonical_url(item.get("url", ""))): item
+                              for item in articles
+                              if item.get("url")
+                          }
+
+                      if not isinstance(articles, dict):
+                          articles = {}
+
+                      if not isinstance(claims, list):
+                          claims = []
+
+                      return migrate_claims(articles, claims)
+
                   except Exception as error:
                       print("State loading warning:", str(error))
 
@@ -469,11 +546,17 @@ jobs:
                       with open(OUTPUT_PATH, encoding="utf-8") as file:
                           old = json.load(file)
 
+                      now = datetime.now(timezone.utc).isoformat()
+
                       for article in old.get("articles", []):
-                          url = canonical_url(article.get("url", ""))
-                          if url:
-                              article_id = article.get("id") or stable_id(url)
-                              legacy["articles"][article_id] = article
+                          url = article.get("url", "")
+                          if not url:
+                              continue
+
+                          article_id = article.get("id") or stable_id(canonical_url(url))
+                          article["id"] = article_id
+                          article.setdefault("first_seen", now)
+                          legacy["articles"][article_id] = article
 
                       legacy["claims"] = old.get("claims", [])
 
@@ -484,55 +567,130 @@ jobs:
                           len(legacy["claims"]),
                           "claims"
                       )
+
                   except Exception as error:
                       print("Legacy data import warning:", str(error))
 
-              return legacy
+              return migrate_claims(legacy["articles"], legacy["claims"])
+
+          def migrate_claims(articles, claims):
+              now = datetime.now(timezone.utc).isoformat()
+              url_to_id = {}
+
+              for article_id, article in articles.items():
+                  url = article.get("url", "")
+                  if url:
+                      url_to_id[canonical_url(url)] = article_id
+                  article.setdefault("id", article_id)
+                  article.setdefault("first_seen", now)
+
+              migrated = []
+              seen = set()
+
+              for claim in claims:
+                  if not isinstance(claim, dict):
+                      continue
+
+                  claim_url = canonical_url(claim.get("url", ""))
+                  article_id = claim.get("article_id") or url_to_id.get(claim_url)
+
+                  if not article_id and claim_url:
+                      article_id = url_to_id.get(claim_url)
+
+                  if article_id:
+                      claim["article_id"] = article_id
+
+                  if not claim.get("id"):
+                      claim["id"] = stable_id(
+                          str(article_id or claim_url) + normalize(claim.get("text", ""))
+                      )
+
+                  claim.setdefault("matches", [])
+                  claim.setdefault("entities", [])
+                  claim.setdefault("numbers", [])
+                  claim.setdefault("decision", "review_required")
+                  claim.setdefault("reason", "Awaiting comparison with independent sources")
+                  claim.setdefault("confidence", 0.2)
+
+                  if claim["id"] in seen:
+                      continue
+
+                  seen.add(claim["id"])
+                  migrated.append(claim)
+
+              print("Migrated claims:", len(migrated))
+              return {"articles": articles, "claims": migrated}
 
           def download_article(item):
               text = item["title"] + ". " + item.get("description", "")
+              error_message = ""
 
               try:
-                  page = clean_html(fetch(item["url"]))
+                  page = clean_html(fetch(item["url"], MAX_TEXT * 4))
                   if len(page) > len(text):
                       text = page[:MAX_TEXT]
               except Exception as error:
-                  item["fetch_error"] = str(error)[:200]
+                  error_message = str(error)[:200]
 
               item["text"] = text[:MAX_TEXT]
+              item["fetch_error"] = error_message
               return item
+
+          def fetch_feed(feed):
+              try:
+                  xml = fetch(feed["url"], MAX_FEED_BYTES, timeout=18)
+                  return parse_feed(xml, feed), None
+              except Exception as error:
+                  return [], {
+                      "source": feed["name"],
+                      "url": feed["url"],
+                      "error": str(error)[:250]
+                  }
 
           def collect(state):
               known_urls = {
                   canonical_url(article.get("url", ""))
                   for article in state["articles"].values()
+                  if article.get("url")
               }
 
               candidates = {}
               errors = []
               feeds = load_feeds()
 
-              for feed in feeds:
-                  try:
-                      xml = fetch(feed["url"], 1000000)
+              with ThreadPoolExecutor(max_workers=FEED_WORKERS) as executor:
+                  futures = {
+                      executor.submit(fetch_feed, feed): feed
+                      for feed in feeds
+                  }
 
-                      for item in parse_feed(xml, feed):
-                          if item["url"] in known_urls:
-                              continue
+                  for future in as_completed(futures):
+                      try:
+                          entries, error = future.result()
 
-                          candidates[item["id"]] = item
+                          if error:
+                              errors.append(error)
 
-                  except Exception as error:
-                      errors.append({
-                          "source": feed["name"],
-                          "error": str(error)[:250]
-                      })
+                          for item in entries:
+                              if item["canonical_url"] in known_urls:
+                                  continue
+
+                              existing = candidates.get(item["id"])
+
+                              if existing is None:
+                                  candidates[item["id"]] = item
+
+                      except Exception as error:
+                          feed = futures[future]
+                          errors.append({
+                              "source": feed["name"],
+                              "error": str(error)[:250]
+                          })
 
               new_items = list(candidates.values())[:MAX_NEW_ARTICLES_PER_RUN]
-
               downloaded = []
 
-              with ThreadPoolExecutor(max_workers=WORKERS) as executor:
+              with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as executor:
                   futures = {
                       executor.submit(download_article, item): item
                       for item in new_items
@@ -564,7 +722,39 @@ jobs:
                   state["articles"][article["id"]] = article
                   new_articles.append((article, item["text"]))
 
+                  if item.get("fetch_error"):
+                      errors.append({
+                          "source": item["source"],
+                          "url": item["url"],
+                          "error": item["fetch_error"]
+                      })
+
               return new_articles, errors, len(feeds), len(candidates)
+
+          def comparison_similarity(first, second):
+              first_words = tokens(first["text"])
+              second_words = tokens(second["text"])
+
+              if not first_words or not second_words:
+                  return 0.0, set()
+
+              shared = first_words & second_words
+              union = first_words | second_words
+              similarity = len(shared) / max(1, len(union))
+
+              first_entities = {
+                  normalize(entity) for entity in first.get("entities", [])
+              }
+              second_entities = {
+                  normalize(entity) for entity in second.get("entities", [])
+              }
+
+              shared_entities = first_entities & second_entities
+
+              if shared_entities:
+                  similarity = max(similarity, min(0.75, similarity + 0.15))
+
+              return similarity, shared_entities
 
           def compare_claims(claims):
               index = defaultdict(list)
@@ -576,32 +766,48 @@ jobs:
                   claim["decision"] = "review_required"
                   claim["reason"] = "Awaiting comparison with independent sources"
 
+              for claim in claims:
                   words = tokens(claim["text"])
                   useful = {
                       word for word in words
                       if len(word) >= 4
                   }
 
+                  possible = set()
+
                   for word in useful:
-                      for previous_id in index[word]:
-                          if previous_id == claim["id"]:
+                      for previous_id in index[word][-MAX_COMPARISON_CANDIDATES_PER_CLAIM:]:
+                          previous = claim_map.get(previous_id)
+
+                          if not previous:
                               continue
 
-                          previous = claim_map[previous_id]
-
-                          if previous["domain"] == claim["domain"]:
+                          if previous.get("domain") == claim.get("domain"):
                               continue
 
-                          pair = tuple(sorted((claim["id"], previous_id)))
+                          possible.add(previous_id)
+
+                  ranked = []
+
+                  for previous_id in possible:
+                      previous = claim_map[previous_id]
+                      similarity, shared_entities = comparison_similarity(claim, previous)
+
+                      if similarity >= 0.22 or shared_entities:
+                          ranked.append((similarity, previous_id))
+
+                  ranked.sort(reverse=True)
+
+                  for similarity, previous_id in ranked[:MAX_COMPARISON_CANDIDATES_PER_CLAIM]:
+                      pair = tuple(sorted((claim["id"], previous_id)))
+                      if pair not in candidate_pairs:
                           candidate_pairs.add(pair)
-
-                          if len(candidate_pairs) >= MAX_COMPARISON_CANDIDATES:
-                              break
-
-                      index[word].append(claim["id"])
 
                       if len(candidate_pairs) >= MAX_COMPARISON_CANDIDATES:
                           break
+
+                  for word in useful:
+                      index[word].append(claim["id"])
 
                   if len(candidate_pairs) >= MAX_COMPARISON_CANDIDATES:
                       break
@@ -612,37 +818,23 @@ jobs:
                   first = claim_map[first_id]
                   second = claim_map[second_id]
 
-                  a = tokens(first["text"])
-                  b = tokens(second["text"])
+                  similarity, shared_entities = comparison_similarity(first, second)
 
-                  if not a or not b:
-                      continue
-
-                  similarity = len(a & b) / len(a | b)
-
-                  first_entities = {
-                      normalize(entity) for entity in first.get("entities", [])
-                  }
-                  second_entities = {
-                      normalize(entity) for entity in second.get("entities", [])
-                  }
-
-                  shared_entities = first_entities & second_entities
-                  same_numbers = set(first.get("numbers", [])) == set(second.get("numbers", []))
+                  first_numbers = set(first.get("numbers", []))
+                  second_numbers = set(second.get("numbers", []))
+                  numbers_differ = bool(first_numbers and second_numbers and first_numbers != second_numbers)
                   opposite = first.get("negated", False) != second.get("negated", False)
 
-                  related = bool(shared_entities) or similarity >= 0.48
+                  related = bool(shared_entities) or similarity >= 0.40
 
-                  if not related or similarity < 0.30:
+                  if not related:
                       continue
 
                   conflict = (
                       opposite and similarity >= 0.35
                   ) or (
-                      not same_numbers
-                      and bool(first.get("numbers"))
-                      and bool(second.get("numbers"))
-                      and similarity >= 0.48
+                      numbers_differ
+                      and similarity >= 0.42
                       and bool(shared_entities)
                   )
 
@@ -650,7 +842,7 @@ jobs:
                       status = "potential_contradiction"
 
                       if opposite:
-                          reason = "Different polarity detected in similar claims"
+                          reason = "Different polarity detected in related claims"
                       else:
                           reason = "Different numerical information detected for a shared entity"
 
@@ -659,9 +851,9 @@ jobs:
                       first["reason"] = reason
                       second["reason"] = reason
 
-                  elif similarity >= 0.58 and same_numbers and related:
+                  elif similarity >= 0.52 and shared_entities:
                       status = "similar_claim"
-                      reason = "Similar statements found in independent domains"
+                      reason = "Related statements detected across independent domains"
 
                       for claim in (first, second):
                           if claim["decision"] != "flagged":
@@ -671,8 +863,11 @@ jobs:
                   else:
                       continue
 
-                  first["matches"].append(second_id)
-                  second["matches"].append(first_id)
+                  if second_id not in first["matches"]:
+                      first["matches"].append(second_id)
+
+                  if first_id not in second["matches"]:
+                      second["matches"].append(first_id)
 
                   comparisons.append({
                       "id": stable_id(first_id + second_id),
@@ -693,13 +888,34 @@ jobs:
               )
 
               for claim in claims:
-                  claim["matches"] = claim["matches"][:10]
+                  claim["matches"] = claim["matches"][:15]
 
               return comparisons[:MAX_COMPARISONS_OUTPUT]
 
+          def atomic_json(path, data, indent=None):
+              os.makedirs(os.path.dirname(path), exist_ok=True)
+              temporary = path + ".tmp"
+
+              with open(temporary, "w", encoding="utf-8") as file:
+                  json.dump(
+                      data,
+                      file,
+                      ensure_ascii=False,
+                      indent=indent,
+                      separators=None if indent else (",", ":")
+                  )
+                  file.flush()
+                  os.fsync(file.fileno())
+
+              os.replace(temporary, path)
+
           def main():
-              now = datetime.now(timezone.utc).isoformat()
+              started = datetime.now(timezone.utc)
+              now = started.isoformat()
               state = load_state()
+
+              previous_article_count = len(state["articles"])
+              previous_claim_count = len(state["claims"])
 
               new_articles, errors, feed_count, discovered = collect(state)
 
@@ -716,94 +932,123 @@ jobs:
                   claim.get("id") for claim in state["claims"]
               }
 
+              added_claims = 0
+
               for claim in new_claims:
                   if claim["id"] not in existing_ids:
                       state["claims"].append(claim)
                       existing_ids.add(claim["id"])
+                      added_claims += 1
+
+              current_time = datetime.now(timezone.utc)
+              cutoff = current_time - timedelta(days=RETENTION_DAYS)
 
               state["articles"] = {
                   article_id: article
                   for article_id, article in state["articles"].items()
-                  if date_is_recent(article.get("date") or article.get("first_seen"))
+                  if date_is_recent(article.get("first_seen") or article.get("date"))
               }
 
               valid_article_ids = set(state["articles"])
-
-              state["claims"] = [
-                  claim for claim in state["claims"]
-                  if claim.get("article_id") in valid_article_ids
-                  and date_is_recent(claim.get("date"))
-              ]
-
-              state["articles"] = dict(
-                  list(state["articles"].items())[-MAX_STORED_ARTICLES:]
-              )
-
-              state["claims"] = state["claims"][-MAX_STORED_CLAIMS:]
-
-              valid_claim_ids = {
-                  claim["id"] for claim in state["claims"]
+              article_seen = {
+                  article_id: article.get("first_seen") or article.get("date", "")
+                  for article_id, article in state["articles"].items()
               }
 
-              comparisons = compare_claims(state["claims"])
+              retained_claims = []
 
+              for claim in state["claims"]:
+                  article_id = claim.get("article_id")
+                  seen_date = article_seen.get(article_id) or claim.get("date", "")
+
+                  if article_id and article_id not in valid_article_ids:
+                      continue
+
+                  if date_is_recent(seen_date):
+                      retained_claims.append(claim)
+
+              state["claims"] = retained_claims
+
+              if len(state["articles"]) > MAX_STORED_ARTICLES:
+                  ordered_articles = sorted(
+                      state["articles"].items(),
+                      key=lambda item: item[1].get("first_seen", "")
+                  )
+                  state["articles"] = dict(ordered_articles[-MAX_STORED_ARTICLES:])
+
+              if len(state["claims"]) > MAX_STORED_CLAIMS:
+                  valid_ids = set(state["articles"])
+                  ordered_claims = sorted(
+                      state["claims"],
+                      key=lambda claim: (
+                          article_seen.get(claim.get("article_id", ""), ""),
+                          claim.get("date", "")
+                      )
+                  )
+                  state["claims"] = ordered_claims[-MAX_STORED_CLAIMS:]
+
+              comparisons = compare_claims(state["claims"])
               articles = list(state["articles"].values())
+
+              contradictions = sum(
+                  item["status"] == "potential_contradiction"
+                  for item in comparisons
+              )
 
               result = {
                   "generated_at": now,
                   "engine": "DPWM Intelligence",
-                  "engine_version": "2.0.0",
+                  "engine_version": "3.0.0",
                   "external_ai": False,
                   "collection_mode": "incremental",
                   "feeds_checked": feed_count,
+                  "feed_entries_discovered": discovered,
                   "new_articles_this_run": len(new_articles),
                   "articles_analyzed": len(articles),
                   "claims_extracted": len(state["claims"]),
+                  "new_claims_this_run": added_claims,
                   "comparisons": len(comparisons),
-                  "potential_contradictions": sum(
-                      item["status"] == "potential_contradiction"
-                      for item in comparisons
-                  ),
+                  "potential_contradictions": contradictions,
                   "articles": articles,
                   "claims": state["claims"],
                   "comparisons_data": comparisons,
                   "collection_errors": errors
               }
 
-              os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
-              os.makedirs(ROOT + "/public", exist_ok=True)
-              os.makedirs(ROOT + "/reports", exist_ok=True)
+              report = {
+                  "generated_at": now,
+                  "feeds_checked": feed_count,
+                  "feed_entries_discovered": discovered,
+                  "new_articles": len(new_articles),
+                  "total_articles": len(articles),
+                  "previous_articles": previous_article_count,
+                  "new_claims": added_claims,
+                  "total_claims": len(state["claims"]),
+                  "previous_claims": previous_claim_count,
+                  "comparisons": len(comparisons),
+                  "potential_contradictions": contradictions,
+                  "errors": len(errors),
+                  "error_details": errors
+              }
 
-              with open(STATE_PATH, "w", encoding="utf-8") as file:
-                  json.dump(state, file, ensure_ascii=False, separators=(",", ":"))
-
-              with open(OUTPUT_PATH, "w", encoding="utf-8") as file:
-                  json.dump(result, file, ensure_ascii=False, indent=2)
-
-              with open(REPORT_PATH, "w", encoding="utf-8") as file:
-                  json.dump({
-                      "generated_at": now,
-                      "feeds_checked": feed_count,
-                      "feed_entries_discovered": discovered,
-                      "new_articles": len(new_articles),
-                      "total_articles": len(articles),
-                      "new_claims": len(new_claims),
-                      "total_claims": len(state["claims"]),
-                      "comparisons": len(comparisons),
-                      "potential_contradictions": result["potential_contradictions"],
-                      "errors": errors
-                  }, file, ensure_ascii=False, indent=2)
+              atomic_json(STATE_PATH, state)
+              atomic_json(OUTPUT_PATH, result, indent=2)
+              atomic_json(REPORT_PATH, report, indent=2)
 
               print(json.dumps({
                   "feeds_checked": feed_count,
                   "feed_entries_discovered": discovered,
                   "new_articles": len(new_articles),
                   "total_articles": len(articles),
-                  "new_claims": len(new_claims),
+                  "new_claims": added_claims,
                   "total_claims": len(state["claims"]),
                   "comparisons": len(comparisons),
-                  "potential_contradictions": result["potential_contradictions"],
-                  "errors": len(errors)
+                  "potential_contradictions": contradictions,
+                  "errors": len(errors),
+                  "duration_seconds": round(
+                      (datetime.now(timezone.utc) - started).total_seconds(),
+                      2
+                  )
               }, indent=2))
 
           if __name__ == "__main__":
@@ -931,7 +1176,7 @@ jobs:
             document.getElementById("claim-list").innerHTML = claims.length
               ? claims.map(claim => `
                 <article class="claim">
-                  <span class="status ${escapeHTML(claim.decision)}">${escapeHTML(claim.decision.replaceAll("_"," "))}</span>
+                  <span class="status ${escapeHTML(claim.decision)}">${escapeHTML((claim.decision || "").replaceAll("_"," "))}</span>
                   <p>${escapeHTML(claim.text)}</p>
                   <div class="meta">
                     <span>${escapeHTML(claim.source)}</span>
@@ -997,16 +1242,13 @@ jobs:
           python scripts/dpwm_intelligence.py
 
       - name: Commit intelligence data
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH: ${{ github.ref_name }}
         run: |
           set -euo pipefail
-          git add scripts site .dpwm
+          git add scripts site
+          git add -f .dpwm
           if ! git diff --cached --quiet; then
             git commit -m "Update DPWM intelligence data and map"
-            AUTH=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
-            git -c http.extraheader="AUTHORIZATION: basic $AUTH" push origin "HEAD:$BRANCH"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
       - name: Configure GitHub Pages
