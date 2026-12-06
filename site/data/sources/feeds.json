@@ -196,6 +196,146 @@
     {
       "name": "The Economist",
       "url": "https://www.economist.com/the-world-this-week/rss.xml"
+    },
+    {
+      "name": "BBC Africa",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+    },
+    {
+      "name": "BBC Asia",
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"
+    },
+    {
+      "name": "BBC Latin America",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"
+    },
+    {
+      "name": "BBC Middle East",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"
+    },
+    {
+      "name": "CBC Canada",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-topstories"
+    },
+    {
+      "name": "ABC Australia",
+      "url": "https://www.abc.net.au/news/feed/45910/rss.xml"
+    },
+    {
+      "name": "CNA Singapore",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml"
+    },
+    {
+      "name": "CNA Asia",
+      "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511"
+    },
+    {
+      "name": "NHK Japan",
+      "url": "https://www.nhk.or.jp/rss/news/cat0.xml"
+    },
+    {
+      "name": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/feed/"
+    },
+    {
+      "name": "Kyodo News Japan",
+      "url": "https://english.kyodonews.net/rss/news.xml"
+    },
+    {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/rss/91/feed"
+    },
+    {
+      "name": "China Daily",
+      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml"
+    },
+    {
+      "name": "The Hindu India",
+      "url": "https://www.thehindu.com/feeder/default.rss"
+    },
+    {
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/section/india/feed/"
+    },
+    {
+      "name": "NDTV India",
+      "url": "https://feeds.feedburner.com/ndtvnews-top-stories"
+    },
+    {
+      "name": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/rss/tin-moi-nhat.rss"
+    },
+    {
+      "name": "Tuoi Tre News Vietnam",
+      "url": "https://news.tuoitre.vn/rss"
+    },
+    {
+      "name": "Der Spiegel Germany",
+      "url": "https://www.spiegel.de/international/index.rss"
+    },
+    {
+      "name": "Frankfurter Allgemeine Zeitung",
+      "url": "https://www.faz.net/rss/aktuell/"
+    },
+    {
+      "name": "El País Spain",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+    },
+    {
+      "name": "El País English",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
+    },
+    {
+      "name": "El Mundo Spain",
+      "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+    },
+    {
+      "name": "La Vanguardia Spain",
+      "url": "https://www.lavanguardia.com/rss/home.xml"
+    },
+    {
+      "name": "ANSA Italy",
+      "url": "https://www.ansa.it/english/news/english_rss.xml"
+    },
+    {
+      "name": "Swissinfo Switzerland",
+      "url": "https://www.swissinfo.ch/eng/rss"
+    },
+    {
+      "name": "Ukrainska Pravda Ukraine",
+      "url": "https://www.pravda.com.ua/eng/rss/"
+    },
+    {
+      "name": "TRT World Turkey",
+      "url": "https://www.trtworld.com/rss"
+    },
+    {
+      "name": "Anadolu Agency Turkey",
+      "url": "https://www.aa.com.tr/en/rss/default?cat=world"
+    },
+    {
+      "name": "Arab News Saudi Arabia",
+      "url": "https://www.arabnews.com/rss.xml"
+    },
+    {
+      "name": "Africanews Africa",
+      "url": "https://www.africanews.com/feed/"
+    },
+    {
+      "name": "Daily Maverick South Africa",
+      "url": "https://www.dailymaverick.co.za/feed/"
+    },
+    {
+      "name": "Premium Times Nigeria",
+      "url": "https://www.premiumtimesng.com/feed"
+    },
+    {
+      "name": "Folha de S.Paulo Brazil",
+      "url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml"
+    },
+    {
+      "name": "G1 Globo Brazil",
+      "url": "https://g1.globo.com/rss/g1/"
     }
   ]
 }
