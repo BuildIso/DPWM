@@ -21,12 +21,18 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v5
-        with:
-          ref: ${{ github.ref_name }}
-          fetch-depth: 0
-          persist-credentials: true
+      - name: Initialize SHA-256 repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git --version
+          git init --object-format=sha256
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          AUTH_HEADER=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w 0)
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $AUTH_HEADER"
+          git fetch origin "refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
+          git checkout -B "$GITHUB_REF_NAME" "refs/remotes/origin/$GITHUB_REF_NAME"
+          git branch --set-upstream-to="origin/$GITHUB_REF_NAME"
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -806,30 +812,20 @@ jobs:
           Incorrect records should be corrected transparently, preserving their revision history where possible.
           EOF
 
-          cat > LICENSE <<'EOF'
+          if [ ! -f LICENSE ]; then
+            cat > LICENSE <<'EOF'
           MIT License
 
-          Copyright (c) 2026 BuildIso/htmluser-hub
+          Copyright (c) 2026 DPWM contributors
 
           Permission is hereby granted, free of charge, to any person obtaining a copy
-          of this software and associated documentation files (the "Software"), to deal
-          in the Software without restriction, including without limitation the rights
-          to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-          copies of the Software, and to permit persons to whom the Software is
-          furnished to do so, subject to the following conditions:
+          of this software and associated documentation files, to deal in the Software
+          without restriction, including without limitation the rights to use, copy,
+          modify, merge, publish, distribute, sublicense, and/or sell copies.
 
-          The above copyright notice and this permission notice shall be included in all
-          copies or substantial portions of the Software.
-
-          THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-          IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-          FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-          AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-          LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-          OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-          SOFTWARE.
-
+          THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
           EOF
+          fi
 
       - name: Create favicon
         run: |
@@ -841,17 +837,16 @@ jobs:
           EOF
 
       - name: Commit project files
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git fetch origin "$GITHUB_REF_NAME"
-
           git add README.md LICENSE docs schemas site
 
           if ! git diff --cached --quiet; then
             git commit -m "Initialize DPWM project"
-            git push origin "HEAD:$GITHUB_REF_NAME"
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
 
       - name: Upload website
