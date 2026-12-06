@@ -21,7 +21,7 @@ function render() {
   document.getElementById("claim-list").innerHTML = claims.length
     ? claims.map(claim => `
       <article class="claim">
-        <span class="status ${escapeHTML(claim.decision)}">${escapeHTML(claim.decision.replaceAll("_"," "))}</span>
+        <span class="status ${escapeHTML(claim.decision)}">${escapeHTML((claim.decision || "").replaceAll("_"," "))}</span>
         <p>${escapeHTML(claim.text)}</p>
         <div class="meta">
           <span>${escapeHTML(claim.source)}</span>
