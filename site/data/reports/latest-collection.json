@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-06T22:22:58.236817+00:00",
-  "articles": 84,
-  "claims": 119,
-  "comparisons": 0,
-  "errors": []
+  "generated_at": "2026-12-06T22:26:23.753717+00:00",
+  "articles": 1056,
+  "claims": 2631,
+  "comparisons": 110,
+  "errors": [
+    {
+      "source": "Reuters World",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "source": "ESA",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Scientific American",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "UN Security Council",
+      "error": "no element found: line 1, column 0"
+    },
+    {
+      "source": "World Bank",
+      "error": "mismatched tag: line 63, column 4"
+    },
+    {
+      "source": "IMF",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "OECD",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
 }
