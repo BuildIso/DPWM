@@ -1,3 +1,4 @@
+
 {
   "feeds": [
     {
@@ -5,12 +6,196 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     {
+      "name": "BBC Europe",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+    },
+    {
+      "name": "BBC Business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
       "name": "BBC Science",
       "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
     },
     {
+      "name": "BBC Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    },
+    {
+      "name": "Reuters World",
+      "url": "https://feeds.reuters.com/reuters/worldNews"
+    },
+    {
+      "name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/rss"
+    },
+    {
+      "name": "The Guardian Politics",
+      "url": "https://www.theguardian.com/politics/rss"
+    },
+    {
+      "name": "The Guardian Science",
+      "url": "https://www.theguardian.com/science/rss"
+    },
+    {
+      "name": "The Guardian Technology",
+      "url": "https://www.theguardian.com/technology/rss"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "name": "France 24 English",
+      "url": "https://www.france24.com/en/rss"
+    },
+    {
+      "name": "France 24 French",
+      "url": "https://www.france24.com/fr/rss"
+    },
+    {
+      "name": "France Info",
+      "url": "https://www.francetvinfo.fr/titres.rss"
+    },
+    {
+      "name": "Le Monde",
+      "url": "https://www.lemonde.fr/rss/une.xml"
+    },
+    {
+      "name": "Le Monde International",
+      "url": "https://www.lemonde.fr/international/rss_full.xml"
+    },
+    {
+      "name": "Le Figaro",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites.xml"
+    },
+    {
+      "name": "RFI",
+      "url": "https://www.rfi.fr/fr/rss"
+    },
+    {
+      "name": "Deutsche Welle",
+      "url": "https://rss.dw.com/rdf/rss-en-all"
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/rss"
+    },
+    {
+      "name": "NPR World",
+      "url": "https://feeds.npr.org/1004/rss.xml"
+    },
+    {
+      "name": "NPR Science",
+      "url": "https://feeds.npr.org/1007/rss.xml"
+    },
+    {
+      "name": "NPR Technology",
+      "url": "https://feeds.npr.org/1019/rss.xml"
+    },
+    {
+      "name": "PBS News",
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+    },
+    {
       "name": "NASA",
       "url": "https://www.nasa.gov/feed/"
+    },
+    {
+      "name": "NASA Breaking News",
+      "url": "https://www.nasa.gov/news-release/feed/"
+    },
+    {
+      "name": "ESA",
+      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News"
+    },
+    {
+      "name": "Nature",
+      "url": "https://www.nature.com/nature.rss"
+    },
+    {
+      "name": "Science Magazine",
+      "url": "https://www.science.org/rss/news_current.xml"
+    },
+    {
+      "name": "New Scientist",
+      "url": "https://www.newscientist.com/feed/home/"
+    },
+    {
+      "name": "Scientific American",
+      "url": "https://www.scientificamerican.com/feed/"
+    },
+    {
+      "name": "WHO",
+      "url": "https://www.who.int/rss-feeds/news-english.xml"
+    },
+    {
+      "name": "CDC",
+      "url": "https://tools.cdc.gov/api/v2/resources/media/132608.rss"
+    },
+    {
+      "name": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/api/rss"
+    },
+    {
+      "name": "European Parliament",
+      "url": "https://www.europarl.europa.eu/rss/doc/top-stories/en.xml"
+    },
+    {
+      "name": "UN News",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+    },
+    {
+      "name": "UN Security Council",
+      "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/en/news/all?format=rss"
+    },
+    {
+      "name": "IMF",
+      "url": "https://www.imf.org/en/News/RSS"
+    },
+    {
+      "name": "OECD",
+      "url": "https://www.oecd.org/newsroom/rss.xml"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/feed/"
+    },
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com/feed/rss"
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/"
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/rss/home"
+    },
+    {
+      "name": "CNBC World",
+      "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+    },
+    {
+      "name": "MarketWatch",
+      "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
+    },
+    {
+      "name": "The Economist",
+      "url": "https://www.economist.com/the-world-this-week/rss.xml"
     }
   ]
 }
