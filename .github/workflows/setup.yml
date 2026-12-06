@@ -1,0 +1,856 @@
+
+name: DPWM Project Setup
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: dpwm-deployment
+  cancel-in-progress: true
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Create project structure
+        run: |
+          mkdir -p site/assets
+          mkdir -p site/data
+          mkdir -p site/data/archive
+          mkdir -p site/data/sources
+          mkdir -p site/data/regions
+          mkdir -p site/data/topics
+          mkdir -p site/data/reports
+          mkdir -p site/data/metadata
+          mkdir -p site/data/contributions
+          mkdir -p site/data/verified
+          mkdir -p site/data/pending
+          mkdir -p site/data/rejected
+          mkdir -p docs
+          mkdir -p schemas
+          mkdir -p .github/workflows
+
+      - name: Create application
+        run: |
+          cat > site/index.html <<'EOF'
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="theme-color" content="#10141c">
+            <meta name="description" content="Explore disagreements between information sources across the world. Compare claims, inspect evidence and follow how information evolves.">
+            <title>DPWM — Detection Program World Map</title>
+            <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+            <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+            <link rel="stylesheet" href="assets/style.css">
+          </head>
+          <body>
+            <header class="topbar">
+              <a class="brand" href="#">
+                <span class="brand-mark">D</span>
+                <span>DPWM</span>
+              </a>
+              <nav>
+                <a href="#explore">Explore</a>
+                <a href="#methodology">Methodology</a>
+                <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+              </nav>
+              <span class="live-status"><span></span> Public research</span>
+            </header>
+
+            <main>
+              <section class="hero">
+                <div class="eyebrow">GLOBAL INFORMATION OBSERVATORY</div>
+                <h1>Where information<br>meets disagreement.</h1>
+                <p>Explore conflicting claims, compare their evidence and understand how information evolves across the world.</p>
+                <a class="primary-button" href="#explore">Explore the world map <span>↗</span></a>
+              </section>
+
+              <section class="statistics">
+                <div><span class="stat-number" id="claim-count">0</span><span>Recorded claims</span></div>
+                <div><span class="stat-number" id="source-count">0</span><span>Referenced sources</span></div>
+                <div><span class="stat-number" id="topic-count">0</span><span>Topics monitored</span></div>
+                <div><span class="stat-number" id="region-count">0</span><span>Regions covered</span></div>
+              </section>
+
+              <section id="explore" class="explorer">
+                <div class="section-heading">
+                  <div>
+                    <div class="eyebrow">INTERACTIVE EXPLORATION</div>
+                    <h2>Explore the information landscape</h2>
+                  </div>
+                  <span class="data-status" id="data-status">Loading data</span>
+                </div>
+
+                <div class="toolbar">
+                  <input id="search" type="search" placeholder="Search claims, subjects or sources..." aria-label="Search">
+                  <select id="category" aria-label="Filter by category">
+                    <option value="">All categories</option>
+                    <option value="science">Science</option>
+                    <option value="climate">Climate</option>
+                    <option value="economics">Economics</option>
+                    <option value="technology">Technology</option>
+                    <option value="history">History</option>
+                    <option value="politics">Public policy</option>
+                    <option value="health">Health</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div class="workspace">
+                  <div id="map" aria-label="World map showing documented information disagreements"></div>
+                  <aside class="side-panel">
+                    <div class="panel-heading">
+                      <h3>Recorded disagreements</h3>
+                      <span id="result-count">0</span>
+                    </div>
+                    <div id="claims-list" class="claims-list">
+                      <div class="empty-state">Loading recorded claims...</div>
+                    </div>
+                  </aside>
+                </div>
+              </section>
+
+              <section id="methodology" class="methodology">
+                <div class="eyebrow">HOW DPWM WORKS</div>
+                <h2>Evidence before conclusions.</h2>
+                <div class="method-grid">
+                  <article>
+                    <span>01</span>
+                    <h3>Collect</h3>
+                    <p>Gather claims from identifiable, publicly accessible information sources.</p>
+                  </article>
+                  <article>
+                    <span>02</span>
+                    <h3>Compare</h3>
+                    <p>Identify claims addressing the same question and detect potential contradictions.</p>
+                  </article>
+                  <article>
+                    <span>03</span>
+                    <h3>Examine</h3>
+                    <p>Provide access to original references, publication dates and supporting evidence.</p>
+                  </article>
+                  <article>
+                    <span>04</span>
+                    <h3>Understand</h3>
+                    <p>Preserve the history of claims and make changes in available evidence visible.</p>
+                  </article>
+                </div>
+              </section>
+
+              <section class="disclaimer">
+                <strong>Research transparency</strong>
+                <p>A disagreement does not automatically mean that both positions are equally supported. DPWM documents claims and their evidence without treating popularity as proof of accuracy.</p>
+              </section>
+            </main>
+
+            <footer>
+              <a class="brand" href="#"><span class="brand-mark">D</span> DPWM</a>
+              <span>Detection Program World Map</span>
+              <span>Open information research</span>
+            </footer>
+
+            <div id="detail-modal" class="modal" hidden>
+              <div class="modal-content">
+                <button id="close-modal" class="close-button" aria-label="Close">×</button>
+                <div id="detail-content"></div>
+              </div>
+            </div>
+
+            <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+            <script src="assets/app.js"></script>
+          </body>
+          </html>
+          EOF
+
+      - name: Create application styles
+        run: |
+          cat > site/assets/style.css <<'EOF'
+          :root {
+            color-scheme: dark;
+            --bg: #10141c;
+            --panel: #171d28;
+            --panel-light: #1d2532;
+            --border: #293343;
+            --text: #edf1f7;
+            --muted: #929eaf;
+            --accent: #82a9e8;
+            --green: #73c9a0;
+          }
+
+          * { box-sizing: border-box; }
+
+          html { scroll-behavior: smooth; }
+
+          body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+          }
+
+          a { color: inherit; text-decoration: none; }
+
+          .topbar {
+            height: 72px;
+            padding: 0 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--border);
+          }
+
+          .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 19px;
+            font-weight: 750;
+            letter-spacing: -.5px;
+          }
+
+          .brand-mark {
+            width: 30px;
+            height: 30px;
+            display: grid;
+            place-items: center;
+            background: #dce8f8;
+            color: #172236;
+            border-radius: 8px;
+          }
+
+          nav { display: flex; gap: 30px; color: var(--muted); font-size: 13px; }
+          nav a:hover { color: var(--text); }
+
+          .live-status { color: var(--muted); font-size: 12px; }
+          .live-status span {
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--green);
+            margin-right: 7px;
+          }
+
+          main { max-width: 1440px; margin: auto; padding: 0 7%; }
+
+          .hero { padding: 105px 0 75px; max-width: 760px; }
+          .eyebrow { color: var(--accent); font-size: 10px; letter-spacing: 2px; font-weight: 700; }
+          h1 { font-size: clamp(42px, 7vw, 78px); line-height: 1.04; letter-spacing: -4px; margin: 23px 0; }
+          .hero p { max-width: 550px; color: var(--muted); font-size: 16px; line-height: 1.8; }
+
+          .primary-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 20px;
+            background: #dce8f8;
+            color: #172236;
+            padding: 14px 19px;
+            border-radius: 7px;
+            margin-top: 20px;
+            font-size: 13px;
+            font-weight: 700;
+          }
+
+          .statistics {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin-bottom: 110px;
+          }
+
+          .statistics div { padding: 25px; display: flex; flex-direction: column; gap: 8px; border-right: 1px solid var(--border); }
+          .statistics div:last-child { border: 0; }
+          .statistics span:last-child { color: var(--muted); font-size: 12px; }
+          .stat-number { font-size: 29px; font-weight: 650; }
+
+          .explorer { padding-bottom: 105px; }
+          .section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 25px; }
+          h2 { font-size: clamp(26px, 4vw, 38px); letter-spacing: -1.5px; margin: 12px 0; }
+          .data-status { font-size: 11px; color: var(--muted); border: 1px solid var(--border); padding: 8px 12px; border-radius: 30px; }
+
+          .toolbar { display: flex; gap: 12px; margin-bottom: 15px; }
+          input, select {
+            min-height: 44px;
+            padding: 0 14px;
+            border-radius: 7px;
+            border: 1px solid var(--border);
+            background: var(--panel);
+            color: var(--text);
+            outline: none;
+          }
+
+          input { flex: 1; min-width: 0; }
+          input:focus, select:focus { border-color: var(--accent); }
+
+          .workspace {
+            display: grid;
+            grid-template-columns: minmax(0, 1.8fr) minmax(260px, .8fr);
+            height: 510px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+          }
+
+          #map { background: #131c29; min-width: 0; }
+          .leaflet-container { background: #131c29; }
+          .leaflet-control-attribution { background: #171d28 !important; color: #929eaf !important; }
+          .leaflet-control-attribution a { color: #82a9e8 !important; }
+
+          .side-panel { background: var(--panel); border-left: 1px solid var(--border); overflow-y: auto; }
+          .panel-heading { display: flex; justify-content: space-between; align-items: center; padding: 20px; border-bottom: 1px solid var(--border); }
+          .panel-heading h3 { font-size: 13px; margin: 0; }
+          .panel-heading span { color: var(--muted); font-size: 12px; }
+
+          .claim-item { padding: 17px 19px; border-bottom: 1px solid var(--border); cursor: pointer; transition: background .2s; }
+          .claim-item:hover { background: var(--panel-light); }
+          .claim-item h4 { font-size: 13px; line-height: 1.5; margin: 9px 0; }
+          .claim-item p { color: var(--muted); font-size: 11px; margin: 0; line-height: 1.6; }
+          .claim-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 10px; }
+          .tag { color: var(--accent); text-transform: uppercase; font-size: 9px; letter-spacing: 1px; }
+          .empty-state { padding: 25px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+
+          .methodology { padding: 30px 0 90px; border-top: 1px solid var(--border); }
+          .method-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-top: 35px; }
+          .method-grid article { background: var(--panel); border: 1px solid var(--border); border-radius: 9px; padding: 22px; }
+          .method-grid article > span { color: var(--accent); font-size: 11px; }
+          .method-grid h3 { font-size: 16px; margin: 25px 0 10px; }
+          .method-grid p { color: var(--muted); font-size: 12px; line-height: 1.8; }
+
+          .disclaimer { border: 1px solid var(--border); padding: 23px; border-radius: 8px; margin-bottom: 80px; }
+          .disclaimer strong { font-size: 13px; }
+          .disclaimer p { color: var(--muted); font-size: 12px; line-height: 1.8; }
+
+          footer { border-top: 1px solid var(--border); padding: 28px 7%; display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 11px; }
+
+          .modal { position: fixed; inset: 0; z-index: 1000; background: #080b10d9; display: grid; place-items: center; padding: 20px; }
+          .modal[hidden] { display: none; }
+          .modal-content { position: relative; width: min(620px, 100%); max-height: 85vh; overflow-y: auto; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 30px; }
+          .close-button { position: absolute; right: 20px; top: 15px; background: none; border: 0; color: var(--muted); font-size: 27px; cursor: pointer; }
+          .detail-source { border: 1px solid var(--border); border-radius: 7px; padding: 15px; margin-top: 12px; }
+          .detail-source p { color: var(--muted); font-size: 12px; line-height: 1.7; }
+          .detail-source a { color: var(--accent); font-size: 12px; }
+
+          @media(max-width: 800px) {
+            .topbar { padding: 0 5%; }
+            nav { gap: 12px; }
+            .live-status { display: none; }
+            main { padding: 0 5%; }
+            .hero { padding: 75px 0 55px; }
+            .statistics { grid-template-columns: repeat(2, 1fr); margin-bottom: 70px; }
+            .statistics div:nth-child(2) { border-right: 0; }
+            .statistics div:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+            .workspace { grid-template-columns: 1fr; height: auto; }
+            #map { height: 370px; }
+            .side-panel { border-left: 0; border-top: 1px solid var(--border); max-height: 400px; }
+            .method-grid { grid-template-columns: repeat(2, 1fr); }
+            footer { padding: 25px 5%; flex-wrap: wrap; gap: 15px; }
+          }
+
+          @media(max-width: 480px) {
+            nav { font-size: 11px; }
+            h1 { letter-spacing: -2px; }
+            .toolbar { flex-direction: column; }
+            .method-grid { grid-template-columns: 1fr; }
+            .statistics div { padding: 17px; }
+            .section-heading { align-items: flex-start; gap: 10px; }
+          }
+          EOF
+
+      - name: Create application logic
+        run: |
+          cat > site/assets/app.js <<'EOF'
+          const state = {
+            claims: [],
+            map: null,
+            markers: [],
+            filtered: []
+          };
+
+          const elements = {
+            search: document.getElementById("search"),
+            category: document.getElementById("category"),
+            list: document.getElementById("claims-list"),
+            resultCount: document.getElementById("result-count"),
+            status: document.getElementById("data-status"),
+            modal: document.getElementById("detail-modal"),
+            detail: document.getElementById("detail-content")
+          };
+
+          function escapeHTML(value) {
+            return String(value ?? "").replace(/[&<>"']/g, character => ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;"
+            })[character]);
+          }
+
+          function initializeMap() {
+            state.map = L.map("map", {
+              zoomControl: true,
+              worldCopyJump: true
+            }).setView([25, 0], 2);
+
+            L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+              maxZoom: 18,
+              attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+            }).addTo(state.map);
+          }
+
+          function updateStatistics() {
+            const sources = new Set(state.claims.flatMap(claim =>
+              (claim.sources || []).map(source => source.id || source.url)
+            ));
+
+            const topics = new Set(state.claims.map(claim => claim.topic).filter(Boolean));
+            const regions = new Set(state.claims.map(claim => claim.region).filter(Boolean));
+
+            document.getElementById("claim-count").textContent = state.claims.length;
+            document.getElementById("source-count").textContent = sources.size;
+            document.getElementById("topic-count").textContent = topics.size;
+            document.getElementById("region-count").textContent = regions.size;
+          }
+
+          function renderClaims() {
+            const query = elements.search.value.toLowerCase().trim();
+            const category = elements.category.value;
+
+            state.filtered = state.claims.filter(claim => {
+              const searchable = [
+                claim.title,
+                claim.description,
+                claim.topic,
+                claim.region,
+                ...(claim.positions || []).map(position => position.text)
+              ].join(" ").toLowerCase();
+
+              return searchable.includes(query) &&
+                (!category || claim.category === category);
+            });
+
+            elements.resultCount.textContent = state.filtered.length;
+
+            elements.list.innerHTML = state.filtered.length
+              ? state.filtered.map(claim => `
+                <article class="claim-item" data-id="${escapeHTML(claim.id)}">
+                  <div class="claim-meta">
+                    <span class="tag">${escapeHTML(claim.category)}</span>
+                    <span>${escapeHTML(claim.date || "Undated")}</span>
+                  </div>
+                  <h4>${escapeHTML(claim.title)}</h4>
+                  <p>${escapeHTML(claim.region || "Global")} · ${escapeHTML(claim.topic || "Unclassified")}</p>
+                </article>
+              `).join("")
+              : '<div class="empty-state">No matching records. New documented claims will appear here when available.</div>';
+
+            document.querySelectorAll(".claim-item").forEach(item => {
+              item.addEventListener("click", () => openClaim(item.dataset.id));
+            });
+
+            renderMarkers();
+          }
+
+          function renderMarkers() {
+            state.markers.forEach(marker => marker.remove());
+            state.markers = [];
+
+            state.filtered.forEach(claim => {
+              const lat = Number(claim.location?.latitude);
+              const lng = Number(claim.location?.longitude);
+
+              if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+              if (lat < -90 || lat > 90 || lng < -180 || lng > 180) return;
+
+              const marker = L.circleMarker([lat, lng], {
+                radius: 7,
+                color: "#b9d1f6",
+                fillColor: "#82a9e8",
+                fillOpacity: 0.8,
+                weight: 1
+              }).addTo(state.map);
+
+              marker.bindTooltip(escapeHTML(claim.title));
+              marker.on("click", () => openClaim(claim.id));
+              state.markers.push(marker);
+            });
+          }
+
+          function openClaim(id) {
+            const claim = state.claims.find(item => item.id === id);
+            if (!claim) return;
+
+            const positions = (claim.positions || []).map(position => `
+              <div class="detail-source">
+                <span class="tag">${escapeHTML(position.label || "Claim")}</span>
+                <p>${escapeHTML(position.text)}</p>
+                <p>${escapeHTML(position.evidence_summary || "No evidence summary provided.")}</p>
+              </div>
+            `).join("");
+
+            const sources = (claim.sources || []).map(source => `
+              <div class="detail-source">
+                <strong>${escapeHTML(source.name)}</strong>
+                <p>${escapeHTML(source.description || "Referenced information source.")}</p>
+                <a href="${escapeHTML(source.url)}" target="_blank" rel="noopener noreferrer">Open original source ↗</a>
+              </div>
+            `).join("");
+
+            elements.detail.innerHTML = `
+              <div class="eyebrow">${escapeHTML(claim.category)}</div>
+              <h2>${escapeHTML(claim.title)}</h2>
+              <p>${escapeHTML(claim.description)}</p>
+              <p class="claim-meta">${escapeHTML(claim.region)} · ${escapeHTML(claim.date)}</p>
+              <h3>Documented positions</h3>
+              ${positions || "<p>No positions documented.</p>"}
+              <h3>Original references</h3>
+              ${sources || "<p>No references available.</p>"}
+              <p class="claim-meta">Record ID: ${escapeHTML(claim.id)}</p>
+            `;
+
+            elements.modal.hidden = false;
+          }
+
+          async function loadData() {
+            try {
+              const response = await fetch("data/claims.json");
+              if (!response.ok) throw new Error("Unable to load claims");
+
+              const data = await response.json();
+              if (!Array.isArray(data.claims)) throw new Error("Invalid claims format");
+
+              state.claims = data.claims;
+              updateStatistics();
+              renderClaims();
+              elements.status.textContent = "Data loaded";
+            } catch (error) {
+              elements.status.textContent = "Data unavailable";
+              elements.list.innerHTML = '<div class="empty-state">The data collection could not be loaded. Please try again later.</div>';
+              console.error(error);
+            }
+          }
+
+          elements.search.addEventListener("input", renderClaims);
+          elements.category.addEventListener("change", renderClaims);
+
+          document.getElementById("close-modal").addEventListener("click", () => {
+            elements.modal.hidden = true;
+          });
+
+          elements.modal.addEventListener("click", event => {
+            if (event.target === elements.modal) elements.modal.hidden = true;
+          });
+
+          initializeMap();
+          loadData();
+          EOF
+
+      - name: Create initial database
+        run: |
+          cat > site/data/claims.json <<'EOF'
+          {
+            "version": "1.0.0",
+            "updated_at": null,
+            "claims": []
+          }
+          EOF
+
+          cat > site/data/metadata/project.json <<'EOF'
+          {
+            "name": "DPWM",
+            "full_name": "Detection Program World Map",
+            "version": "1.0.0",
+            "description": "An open platform for documenting conflicting information, comparing evidence and exploring disagreements across the world.",
+            "language": "en",
+            "license": "MIT",
+            "status": "initialization",
+            "data_format": "JSON",
+            "public_access": true
+          }
+          EOF
+
+      - name: Create database schema
+        run: |
+          cat > schemas/claim.schema.json <<'EOF'
+          {
+            "$schema": "https://json-schema.org/draft/2020-12/schema",
+            "title": "DPWM Claim",
+            "type": "object",
+            "required": ["id", "title", "category", "positions", "sources"],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string",
+                "enum": ["science", "climate", "economics", "technology", "history", "politics", "health", "other"]
+              },
+              "topic": {
+                "type": "string"
+              },
+              "region": {
+                "type": "string"
+              },
+              "date": {
+                "type": ["string", "null"],
+                "format": "date"
+              },
+              "location": {
+                "type": ["object", "null"],
+                "properties": {
+                  "latitude": {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90
+                  },
+                  "longitude": {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180
+                  }
+                },
+                "required": ["latitude", "longitude"],
+                "additionalProperties": false
+              },
+              "positions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["text"],
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "evidence_summary": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["name", "url"],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "published_at": {
+                      "type": ["string", "null"]
+                    }
+                  }
+                }
+              },
+              "status": {
+                "type": "string",
+                "enum": ["pending", "reviewed", "verified", "rejected"]
+              }
+            },
+            "additionalProperties": false
+          }
+          EOF
+
+      - name: Create project documentation
+        run: |
+          cat > README.md <<'EOF'
+          # DPWM
+
+          Detection Program World Map is an open information research project designed to document conflicting claims, compare their supporting evidence and make disagreements easier to explore.
+
+          ## Project goals
+
+          - Document claims from identifiable information sources.
+          - Connect claims addressing the same subject.
+          - Highlight potential contradictions without assuming that both positions are equally supported.
+          - Preserve references and publication dates.
+          - Make the development of information visible over time.
+          - Provide an accessible public interface for exploring documented disagreements.
+
+          ## Project structure
+
+          ```text
+          DPWM/
+          ├── .github/
+          │   └── workflows/
+          ├── docs/
+          ├── schemas/
+          │   └── claim.schema.json
+          ├── site/
+          │   ├── assets/
+          │   ├── data/
+          │   │   ├── archive/
+          │   │   ├── contributions/
+          │   │   ├── metadata/
+          │   │   ├── pending/
+          │   │   ├── regions/
+          │   │   ├── rejected/
+          │   │   ├── reports/
+          │   │   ├── sources/
+          │   │   ├── topics/
+          │   │   ├── verified/
+          │   │   └── claims.json
+          │   └── index.html
+          ├── LICENSE
+          └── README.md
+          ```
+
+          ## Data model
+
+          Every claim has a unique identifier, title, category, topic, optional geographical location, documented positions and original references.
+
+          Sources should be identifiable and accessible. Dates and evidence summaries should be included whenever available.
+
+          ## Methodology
+
+          DPWM distinguishes between a claim, its source, its supporting evidence and the interpretation of that evidence.
+
+          A detected contradiction is a research lead, not a verdict. Different dates, definitions, geographical scopes and methodologies can explain apparent disagreements.
+
+          The platform does not determine truth through popularity, votes or source counts.
+
+          ## Website
+
+          The public interface is located in the `site` directory and is designed for GitHub Pages.
+
+          ## Contributing
+
+          Contributions should include original references, clear descriptions and enough context to assess the claims being compared.
+
+          Unverified submissions must remain separate from reviewed records.
+
+          ## Technology
+
+          - HTML
+          - CSS
+          - JavaScript
+          - JSON
+          - Leaflet
+          - OpenStreetMap
+
+          ## License
+
+          MIT
+          EOF
+
+          cat > docs/METHODOLOGY.md <<'EOF'
+          # Research Methodology
+
+          DPWM records disagreements between information sources without automatically treating disagreement as evidence of uncertainty or equal credibility.
+
+          ## Claim identification
+
+          Each claim should be specific, attributable and sufficiently contextualized.
+
+          ## Source assessment
+
+          References should identify their original publisher, publication date, methodology and supporting material whenever possible.
+
+          ## Comparison
+
+          Claims should only be compared when they address sufficiently similar questions, definitions, time periods and geographical scopes.
+
+          ## Contradiction detection
+
+          Automated detection can identify possible conflicts. Human review is needed before a contradiction is classified as confirmed.
+
+          ## Evidence quality
+
+          Evidence quality, independence, methodological limitations and publication context must be considered separately.
+
+          ## Corrections
+
+          Incorrect records should be corrected transparently, preserving their revision history where possible.
+          EOF
+
+          cat > LICENSE <<'EOF'
+          MIT License
+
+          Copyright (c) 2026 BuildIso/htmluser-hub
+
+          Permission is hereby granted, free of charge, to any person obtaining a copy
+          of this software and associated documentation files (the "Software"), to deal
+          in the Software without restriction, including without limitation the rights
+          to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+          copies of the Software, and to permit persons to whom the Software is
+          furnished to do so, subject to the following conditions:
+
+          The above copyright notice and this permission notice shall be included in all
+          copies or substantial portions of the Software.
+
+          THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+          IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+          FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+          AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+          LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+          OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+          SOFTWARE.
+
+          EOF
+
+      - name: Create favicon
+        run: |
+          cat > site/assets/favicon.svg <<'EOF'
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+            <rect width="64" height="64" rx="14" fill="#dce8f8"/>
+            <path d="M19 13h13c13 0 21 7 21 19S45 51 32 51H19zm12 29c8 0 13-3 13-10s-5-10-13-10h-3v20z" fill="#172236"/>
+          </svg>
+          EOF
+
+      - name: Commit project files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md LICENSE docs schemas site
+          if ! git diff --cached --quiet; then
+            git commit -m "Initialize DPWM project"
+            git push
+          fi
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
