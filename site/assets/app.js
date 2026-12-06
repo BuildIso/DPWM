@@ -47,6 +47,7 @@ async function load() {
     document.getElementById("updated").textContent = "Last update: " + (dataset.generated_at || "unknown");
 
     const locations = new Map();
+
     for (const claim of dataset.claims || []) {
       if (claim.location && claim.location.lat != null && claim.location.lon != null) {
         const name = claim.location.name;

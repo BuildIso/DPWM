@@ -1,8 +1,13 @@
 {
-  "generated_at": "2026-12-06T22:26:23.753717+00:00",
-  "articles": 1056,
-  "claims": 2631,
-  "comparisons": 110,
+  "generated_at": "2026-12-06T22:59:48.585511+00:00",
+  "feeds_checked": 84,
+  "feed_entries_discovered": 1383,
+  "new_articles": 500,
+  "total_articles": 1330,
+  "new_claims": 1163,
+  "total_claims": 1163,
+  "comparisons": 0,
+  "potential_contradictions": 0,
   "errors": [
     {
       "source": "Reuters World",
@@ -15,6 +20,10 @@
     {
       "source": "Scientific American",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "UN News",
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "source": "UN Security Council",
@@ -30,6 +39,42 @@
     },
     {
       "source": "OECD",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "CBC Canada",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Kyodo News Japan",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "China Daily",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "The Indian Express",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Swissinfo Switzerland",
+      "error": "HTTP Error 410: Gone"
+    },
+    {
+      "source": "TRT World Turkey",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Arab News Saudi Arabia",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Daily Maverick South Africa",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
