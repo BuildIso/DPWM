@@ -22,7 +22,11 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+          persist-credentials: true
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -840,10 +844,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git fetch origin "$GITHUB_REF_NAME"
+
           git add README.md LICENSE docs schemas site
+
           if ! git diff --cached --quiet; then
             git commit -m "Initialize DPWM project"
-            git push
+            git push origin "HEAD:$GITHUB_REF_NAME"
           fi
 
       - name: Upload website
