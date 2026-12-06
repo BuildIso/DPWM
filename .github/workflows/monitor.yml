@@ -1267,5 +1267,18 @@ jobs:
         with:
           path: site
 
+  deploy:
+    needs: intelligence
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy website
+        id: deployment
         uses: actions/deploy-pages@v4
+        timeout-minutes: 15
