@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T06:35:57.164141+00:00",
+  "generated_at": "2026-12-07T06:44:27.981427+00:00",
   "feeds_checked": 365,
-  "feed_entries_discovered": 4537,
-  "new_articles": 4537,
-  "total_articles": 29109,
-  "previous_articles": 24572,
-  "new_claims": 4143,
-  "total_claims": 27727,
-  "previous_claims": 23584,
+  "feed_entries_discovered": 628,
+  "new_articles": 628,
+  "total_articles": 29737,
+  "previous_articles": 29109,
+  "new_claims": 365,
+  "total_claims": 28092,
+  "previous_claims": 27727,
   "comparisons": 135,
   "potential_contradictions": 69,
-  "errors": 126,
+  "errors": 23,
   "error_details": [
     {
       "source": "Reuters World",
@@ -18,9 +18,9 @@
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "source": "Scientific American",
-      "url": "https://www.scientificamerican.com/feed/",
-      "error": "HTTP Error 404: Not Found"
+      "source": "World Bank",
+      "url": "https://www.worldbank.org/en/news/all?format=rss",
+      "error": "mismatched tag: line 63, column 4"
     },
     {
       "source": "OECD",
@@ -28,14 +28,9 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "World Bank",
-      "url": "https://www.worldbank.org/en/news/all?format=rss",
-      "error": "mismatched tag: line 63, column 4"
-    },
-    {
-      "source": "UN Security Council",
-      "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
-      "error": "no element found: line 1, column 0"
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/feed/",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "IMF",
@@ -48,29 +43,14 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "UN Security Council",
+      "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
+      "error": "no element found: line 1, column 0"
+    },
+    {
       "source": "Arab News Saudi Arabia",
       "url": "https://www.arabnews.com/rss.xml",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Daily Maverick South Africa",
-      "url": "https://www.dailymaverick.co.za/feed/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "The Independent UK",
-      "url": "https://www.independent.co.uk/rss",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
-    {
-      "source": "Premium Times Nigeria",
-      "url": "https://www.premiumtimesng.com/feed",
-      "error": "mismatched tag: line 37, column 2"
-    },
-    {
-      "source": "TRT World Turkey",
-      "url": "https://www.trtworld.com/rss",
-      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Kyodo News Japan",
@@ -78,9 +58,29 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "source": "Daily Maverick South Africa",
+      "url": "https://www.dailymaverick.co.za/feed/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "China Daily",
       "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "TRT World Turkey",
+      "url": "https://www.trtworld.com/rss",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Premium Times Nigeria",
+      "url": "https://www.premiumtimesng.com/feed",
+      "error": "mismatched tag: line 37, column 2"
+    },
+    {
+      "source": "The Independent UK",
+      "url": "https://www.independent.co.uk/rss",
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "source": "ESA",
@@ -93,8 +93,8 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
+      "source": "ANTARA Indonesia",
+      "url": "https://en.antaranews.com/rss/latest-news.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -103,8 +103,8 @@
       "error": "HTTP Error 410: Gone"
     },
     {
-      "source": "ANTARA Indonesia",
-      "url": "https://en.antaranews.com/rss/latest-news.xml",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -118,528 +118,13 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "Smithsonian Magazine (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Asmithsonianmag.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "source": "The Sydney Morning Herald (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en",
       "error": "URL can't contain control characters. '/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en' (found at least ' ')"
     },
     {
-      "source": "The Globe and Mail (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Atheglobeandmail.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "O Globo (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Aoglobo.globo.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Milenio (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Amilenio.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Semana (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Asemana.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Folha de S.Paulo (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Afolha.uol.com.br&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Emol (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Aemol.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Local Italy (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Athelocal.it&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Athelocal.se&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Amnesty International (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Aamnesty.org&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Hacker News (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Athehackernews.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Wire India (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Athewire.in&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Rappler (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Arappler.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "source": "CBC Canada",
       "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
-      "error": "The read operation timed out"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-afronta-su-primer-examen-para-convertirse-en-presidente-del-bce.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/ideas/2026-12-06/despues-del-perro-vienes-tu.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/videos/estaba-yo-pensando/2026-12-07/ha-perdido-la-generacion-del-optimismo-la-esperanza-en-el-progreso.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-07/hemos-alquilado-un-piso-nuevo-y-es-de-derechas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/mexico/2026-12-07/sheinbaum-mantiene-un-68-de-aprobacion-pese-al-desgaste-de-morena.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/educacion/2026-12-07/la-encrucijada-educativa-de-feijoo-un-cambio-pragmatico-o-ir-al-programa-de-maximos-de-la-derecha.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/internacional/2026-12-07/los-gigantes-del-mercado-de-armas-disparan-sus-ingresos-en-plena-escalada-belica.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/cultura/2026-12-07/la-musica-canaria-conquista-las-listas-de-espana-vivimos-una-primavera-cultural-en-las-islas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/planeta-futuro/2026-12-07/nueve-meses-mil-mundos-parir-y-nacer-en-un-planeta-desigual.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/estilo-de-vida/2026-12-07/el-privilegio-blanco-las-canas-visibles-solo-aceptables-entre-las-mas-poderosas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-07/un-liderazgo-representativo.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/videos/2026-12-05/el-cuerpo-por-que-grupos-conservadores-intentan-cancelar-la-serie-de-terror-de-netflix.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-07/los-derechos-humanos-como-antidoto-frente-a-la-polarizacion.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-07/la-tentacion-cantonalista-de-las-izquierdas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-07/el-criptodrama-y-los-descubrimientos.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-07/el-pnv-y-la-grieta-en-el-78.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/ideas/2026-12-07/paulina-borsook-la-profeta-que-les-vio-el-plumero-a-los-tecnoligarcas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-07/cain.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/2026-12-07/erik-martinez-con-sus-cicatrices-y-huesos-rotos-las-victimas-de-la-guerra-la-dictadura-y-la-transicion-rompen-el-mito-de-un-pais-fantastico.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/2026-12-07/de-prohibir-regar-el-huerto-a-secarse-un-canal-de-1524-tras-invertir-12-millones-de-euros-el-pulso-por-el-agua-del-orbigo-leon.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/comunicacion/2026-12-07/a-carlos-elordi-mi-maestro-elegido.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/madrid/2026-12-07/un-tal-pedro-lopez-estaba-tras-el-tiroteo-que-acabo-con-la-vida-de-adil-junto-a-un-colegio-en-torrelodones.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/catalunya/2026-12-07/hacerse-un-roca.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/internacional/2026-12-07/miedo-e-incertidumbre-por-la-retirada-de-los-cascos-azules-del-sur-de-libano-abrira-la-puerta-al-caos.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/economia/2026-12-07/bruselas-culmina-la-reforma-que-facilitara-las-fusiones-para-crear-grandes-empresas-europeas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/television/2026-12-07/un-palacio-encantado-y-psicofonias-a-la-venta-en-kioscos-la-locura-colectiva-de-la-espana-de-los-90-en-el-documental-expediente-linares.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/television/2026-12-07/nuevas-trapisondas-para-la-pantalla.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/deportes/futbol/2026-12-07/el-pisoton-que-flipas-de-tchouameni.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/cultura/2026-12-07/trece-anos-de-confesiones-en-un-solo-libro-la-infidelidad-es-el-secreto-nacional.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/cultura/2026-12-07/estilo-de-vida-estilo-de-muerte.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/deportes/futbol/2026-12-07/el-malaga-la-historia-de-un-ascenso-envenenado.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/deportes/futbol/2026-12-07/mbappe-me-ha-hecho-un-tuit.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/gastronomia/2026-12-07/mantecados-felipe-ii-somos-una-empresa-familiar-vasca-y-nuestra-receta-es-mas-secreta-que-la-de-coca-cola.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/eps/2026-12-07/dani-alarcon-el-joven-voluntario-que-recorre-las-residencias-de-mayores-interpretando-a-camilo-sesto-y-a-elvis.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/mamas-papas/familia/2026-12-07/la-nevera-abierta-calcetines-empadronados-en-el-suelo-y-otras-13-manias-de-nuestros-hijos-que-nos-sacan-de-quicio.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/bitcoin-rebounds-after-30-crash-should-investors-buy-the-dip-now-12427608#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/can-gadi-eisenkot-be-israels-next-pm-what-knesset-numbers-say-12427509#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/top-saudi-and-iran-officials-spar-in-rare-public-debate-on-war-12427603#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/nitin-chetan-sandesara-charged-in-1-5-billion-usd-fraud-indian-brothers-nigerian-oil-empire-12427634#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/iran-opens-the-road-to-female-motorcyclists-but-with-these-conditions-12427624#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/standard-chartered-hit-by-major-banking-service-outage-what-went-wrong-12427626#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/divide-delhi-instead-not-uttar-pradesh-akhilesh-yadav-on-mayawatis-4-state-demand-12427538#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/stock-market-this-defence-stock-bags-rs-440-crore-drdo-order-do-you-own-12427380#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/unknown-projectile-attacks-indian-flagged-oil-tanker-desh-viraat-5-others-in-uae-12426955#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/luces-navidad-mas-vendidas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/rahul-gandhi-priyanka-gandhi-to-visit-kheer-bhawani-temple-in-jammu-and-kashmir-today-12427194#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/karnataka-news/drunk-man-kills-parents-then-dies-by-suicide-in-karnataka-he-often-fought-over-money-12427395#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-navidad-ninos-de-10-anos.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/escaparate/2026-12-07/seis-buenos-modelos-de-jerseys.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/dont-show-them-the-door-narayana-murthy-tells-tech-firms-amid-ai-linked-layoffs-12427500#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://cincodias.elpais.com/companias/2026-12-07/la-alerta-cuantica-lleva-a-la-industria-de-la-ciberseguridad-a-maximos-historicos-ante-un-nuevo-ciclo-inversor.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/ideas/2026-12-05/thomas-nagel-filosofo-se-ha-debilitado-el-apego-a-la-libertad-de-expresion.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/escaparate/comparativas/mejores-sets-de-calistenia.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/ideas/2026-12-06/pos-sanchismo-y-revancha.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-07/el-petroleo-apunta-hacia-los-80-dolares-en-2027-entre-el-exceso-de-produccion-la-reposicion-de-reservas-y-el-riesgo-belico.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-automovil-espanol-se-acerca-a-recuperar-las-ventas-prepandemia-pero-frena-en-seco-la-produccion.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://cincodias.elpais.com/companias/2026-12-07/el-plan-del-pp-para-vender-la-participacion-publica-en-caixabank-choca-con-el-rechazo-de-la-banca-a-asesorar-al-frob.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Sky News UK",
-      "url": "https://news.sky.com/story/bomb-disposal-team-responds-to-suspicious-package-at-oxfordshire-army-barracks-13621035",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/e8062af8-e092-423e-8df7-d340ba21d77d",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "New York Times Science",
-      "url": "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "The New York Times (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX2xyUUhkaFlTUXRHb2piQUtuQzFta3RONVV1WEc3Qkx2NF9ZY25oS29zdF9yeUJza1dROVNlLUl6QURweF9icVEtWV9hWE1aNWp3cEdmQWxBc2J6YU4tNmhvdm91NE01ZnBUOW5za3dBTFJOWV9PTlpSVmlXS1VUblhWcDluRWN0c0c3aUxPX1JVVjNPZHc?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://lifestyle.inquirer.net/587831/f1-drivers-max-verstappen-2026-regulations/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://cebudailynews.inquirer.net/791800/miss-charm-2026-filipino-beauty-queens-congratulate-apriel-smith",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://cebudailynews.inquirer.net/791811/valenzuela-padawan-complete-sugbu-bowler-of-the-year-cast",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://lifestyle.inquirer.net/587822/montessori-55-years-and-running/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693166/blackpinks-lisa-watches-bts-bangkok-finale-poses-with-jungkook-j-hope",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://cebudailynews.inquirer.net/791788/prosecutors-say-they-want-vp-disqualified-for-life-not-just-now",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710332/nba-rockets-beat-suns-to-sweep-6-game-homestand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710341/nba-timberwolves-escape-clippers-thanks-to-kumingas-late-dunk",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://cebudailynews.inquirer.net/791806/cesafi-uv-outlasts-bc-in-thrilling-rematch",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://business.inquirer.net/624806/taking-bribe-out-of-cost-of-doing-business",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693123/miss-charm-org-reveals-nawat-eyeing-ph-franchise",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://cebudailynews.inquirer.net/791774/vietnamese-tiktok-star-dan-thy-dies-at-23",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/351582/thai-pm-faces-no-confidence-vote-over-corruption-allegations",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/351584/sm-prime-bfp-renew-partnership-for-fire-safety-community-preparedness",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Washington Post Politics",
-      "url": "https://www.washingtonpost.com/politics/2026/12/06/trump-touts-renderings-lincoln-memorial-promenade-next-dc-project/",
       "error": "The read operation timed out"
     }
   ]
