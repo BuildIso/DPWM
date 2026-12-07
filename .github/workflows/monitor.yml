@@ -25,25 +25,26 @@ jobs:
     steps:
       - name: Initialize SHA-256 repository
         env:
-         GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-         set -euo pipefail
-         git init --object-format=sha256
-         git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
-         git config user.name "DPWM Intelligence"
-         git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-         git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
-         git fetch --no-tags origin "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
-         git checkout -B "$GITHUB_REF_NAME" "refs/remotes/origin/$GITHUB_REF_NAME"
+          set -euo pipefail
+          git init --object-format=sha256
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config user.name "DPWM Intelligence"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git fetch --no-tags origin "+refs/heads/${GITHUB_REF_NAME}:refs/remotes/origin/${GITHUB_REF_NAME}"
+          git checkout -B "$GITHUB_REF_NAME" "refs/remotes/origin/$GITHUB_REF_NAME"
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
 
       - name: Prepare project
         run: |
-          mkdir -p scripts site/data/public site/data/reports site/assets site/data/sources .dpwm
+          mkdir -p scripts site/data/public site/data/reports site/data/sources site/assets .dpwm
 
       - name: Build intelligence engine
         shell: bash
@@ -81,7 +82,7 @@ jobs:
           ARTICLE_WORKERS = 24
 
           HEADERS = {
-              "User-Agent": "DPWM-ResearchBot/3.0 (+https://github.com/BuildIso/DPWM)",
+              "User-Agent": "DPWM-ResearchBot/4.0 (+https://github.com/BuildIso/DPWM)",
               "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*"
           }
 
@@ -99,10 +100,7 @@ jobs:
           el ella ellos ellas que con sin sus su es son fue eran
           o os as um uma uns umas e ou mas se em no na nos nas dos das
           do da de para por com sem sobre entre foi foram será ser está estão
-          es son fue fueron una uno los las del al en por para con sin
           y pero como desde hasta entre sobre sus ellos ellas
-          le les des du de la et est sont dans pour avec sans sur
-          il elle ils elles un une aux au par pas plus cette ces
           """.split())
 
           INDICATORS = set("""
@@ -110,26 +108,24 @@ jobs:
           shows revealed denied stated declared warned estimated expects
           believes suggests indicates proves discovered identified
           will has have was were is are remains becomes reached increased
-          decreased caused signed approved rejected killed injured
-          according confirmed announced claimed stated reported
-          selon confirme confirmee annoncé annonce affirme indique
-          déclaré declare estime estimee révèle revele avertit
-          serait sera sont est était auraient aurait ont a été
-          dijo dice informó informóse según confirmó anunció afirmó
-          declaró indicó reveló advirtió encontró descubrió
+          decreased caused signed approved rejected according
+          selon confirme confirmé confirmée annoncé annonce affirme
+          indiqué indique déclaré déclare estime estimé révèle révélé
+          avertit averti aurait auraient serait sera sont est était
+          ont a été deviennent atteint atteint augmenté diminué
+          dijo dice informó según confirmó anunció afirmó declaró
+          indicó reveló advirtió encontró descubrió
           disse diz informou segundo confirmou anunciou afirmou
           declarou indicou revelou alertou descobriu
           sagte erklärt berichtete laut bestätigte kündigte
-          erklärte behauptete zeigte warnte fand entdeckt
+          behauptete zeigte warnte fand entdeckt
           """.split())
 
-          NEGATIONS = {
-              "not", "no", "never", "neither", "without", "denies",
-              "denied", "false", "incorrect", "non", "aucun", "aucune",
-              "jamais", "sans", "nie", "pas", "nicht", "kein", "keine",
-              "nunca", "sin", "ningun", "ninguna", "no", "sem", "nenhum",
-              "nenhuma", "nicht", "kein", "keine"
-          }
+          NEGATIONS = set("""
+          not no never neither without denies denied false incorrect
+          non aucun aucune jamais sans nie pas nicht kein keine
+          nunca sin ningun ninguna sem nenhum nenhuma
+          """.split())
 
           COUNTRY_COORDS = {
               "france": [46.2, 2.2],
@@ -182,7 +178,6 @@ jobs:
               "colombia": [4.5, -74.3],
               "peru": [-9.2, -75.0],
               "venezuela": [6.4, -66.6],
-              "nigeria": [9.0, 8.6],
               "ghana": [7.9, -1.0],
               "morocco": [31.8, -7.1],
               "algeria": [28.0, 1.6],
@@ -250,26 +245,19 @@ jobs:
           def canonical_url(url):
               try:
                   parsed = urllib.parse.urlsplit(url.strip())
-                  tracking = {
-                      "fbclid", "gclid", "mc_cid", "mc_eid",
-                      "ref", "source", "campaign", "output"
-                  }
+                  tracking = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref", "source", "campaign", "output"}
                   query = [
                       (key, value)
                       for key, value in urllib.parse.parse_qsl(parsed.query)
-                      if not key.lower().startswith("utm_")
-                      and key.lower() not in tracking
+                      if not key.lower().startswith("utm_") and key.lower() not in tracking
                   ]
                   host = parsed.netloc.lower()
                   if host.startswith("www."):
                       host = host[4:]
                   path = parsed.path.rstrip("/") or "/"
                   return urllib.parse.urlunsplit((
-                      parsed.scheme.lower(),
-                      host,
-                      path,
-                      urllib.parse.urlencode(sorted(query)),
-                      ""
+                      parsed.scheme.lower(), host, path,
+                      urllib.parse.urlencode(sorted(query)), ""
                   ))
               except Exception:
                   return url.strip()
@@ -284,10 +272,16 @@ jobs:
               if not value:
                   return ""
               try:
-                  return parsedate_to_datetime(value).isoformat()
+                  parsed = parsedate_to_datetime(value)
+                  if parsed.tzinfo is None:
+                      parsed = parsed.replace(tzinfo=timezone.utc)
+                  return parsed.astimezone(timezone.utc).isoformat()
               except Exception:
                   try:
-                      return datetime.fromisoformat(value.replace("Z", "+00:00")).isoformat()
+                      parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+                      if parsed.tzinfo is None:
+                          parsed = parsed.replace(tzinfo=timezone.utc)
+                      return parsed.astimezone(timezone.utc).isoformat()
                   except Exception:
                       return value[:80]
 
@@ -315,7 +309,7 @@ jobs:
               return None
 
           def extract_entities(text):
-              pattern = r"\b(?:[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+(?:\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+){0,3})\b"
+              pattern = r"\b(?:[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+(?:['’-][A-ZÀ-ÖØ-Þa-zà-öø-ÿ]+)?(?:\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+){0,3})\b"
               results = []
               for match in re.findall(pattern, text):
                   if match.lower() not in STOP and match not in results:
@@ -332,7 +326,7 @@ jobs:
 
           def polarity(text):
               words = set(normalize(text).split())
-              return -1 if words.intersection(NEGATIONS) else 1
+              return bool(words.intersection(NEGATIONS))
 
           def split_sentences(text):
               text = re.sub(r"\s+", " ", text or "")
@@ -343,49 +337,44 @@ jobs:
               ]
 
           def extract_claims(article):
-              sentences = split_sentences(article["text"])
               selected = []
+              seen = set()
 
-              for sentence in sentences:
+              for sentence in split_sentences(article["text"]):
                   if len(sentence) > 900:
                       continue
 
                   words = tokens(sentence)
-
                   if len(words) < 7:
                       continue
 
                   has_indicator = bool(words.intersection(INDICATORS))
                   has_numbers = bool(extract_numbers(sentence))
-                  has_entities = len(extract_entities(sentence)) >= 1
+                  has_entities = bool(extract_entities(sentence))
 
-                  if has_indicator or (has_numbers and has_entities):
-                      selected.append(sentence)
+                  if not (has_indicator or (has_numbers and has_entities)):
+                      continue
 
-              unique = []
-              seen = set()
-
-              for sentence in selected:
                   fingerprint = normalize(sentence)
                   if fingerprint not in seen:
                       seen.add(fingerprint)
-                      unique.append(sentence)
+                      selected.append(sentence)
 
-              return unique[:12]
+              return selected[:12]
 
           def analyze_claim(sentence, article):
               words = tokens(sentence)
               numbers = extract_numbers(sentence)
               entities = extract_entities(sentence)
 
-              score = 0.20
-              score += 0.12 if len(words) >= 8 else 0
-              score += 0.10 if numbers else 0
-              score += 0.10 if entities else 0
-              score += 0.10 if article["domain"] else 0
-              score += 0.10 if len(sentence) >= 80 else 0
-              score += 0.08 if words.intersection(INDICATORS) else 0
-              score += 0.05 if len(words) >= 14 else 0
+              quality = 0.20
+              quality += 0.12 if len(words) >= 8 else 0
+              quality += 0.10 if numbers else 0
+              quality += 0.10 if entities else 0
+              quality += 0.10 if article["domain"] else 0
+              quality += 0.10 if len(sentence) >= 80 else 0
+              quality += 0.08 if words.intersection(INDICATORS) else 0
+              quality += 0.05 if len(words) >= 14 else 0
 
               return {
                   "id": stable_id(article["id"] + normalize(sentence)),
@@ -397,17 +386,16 @@ jobs:
                   "date": article.get("date", ""),
                   "entities": entities,
                   "numbers": numbers,
-                  "negated": polarity(sentence) < 0,
+                  "negated": polarity(sentence),
                   "location": locate(sentence + " " + article["title"]),
-                  "confidence": round(min(score, 0.85), 2),
+                  "confidence": round(min(quality, 0.85), 2),
                   "decision": "review_required",
-                  "reason": "Awaiting comparison with independent sources",
+                  "reason": "Not yet compared with sufficiently similar claims from other domains",
                   "matches": []
               }
 
           def load_feeds():
               path = ROOT + "/sources/feeds.json"
-
               defaults = [
                   {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
                   {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
@@ -435,15 +423,10 @@ jobs:
                           continue
 
                       url = item.get("url") or item.get("feed_url")
-
-                      if not isinstance(url, str):
-                          continue
-
-                      if not url.startswith(("http://", "https://")):
+                      if not isinstance(url, str) or not url.startswith(("http://", "https://")):
                           continue
 
                       key = canonical_url(url)
-
                       if key in seen:
                           continue
 
@@ -454,7 +437,6 @@ jobs:
                       })
 
                   return feeds or defaults
-
               except (OSError, ValueError, TypeError) as error:
                   print("Feed configuration warning:", str(error))
                   return defaults
@@ -462,20 +444,16 @@ jobs:
           def child_text(element, names):
               for child in element:
                   tag = child.tag.split("}")[-1].lower()
-
                   if tag in names:
                       if child.text and child.text.strip():
                           return child.text.strip()
-
                       href = child.attrib.get("href")
                       if href:
                           return href.strip()
-
                       if len(child):
                           nested = "".join(child.itertext()).strip()
                           if nested:
                               return nested
-
               return ""
 
           def parse_feed(xml, feed):
@@ -486,27 +464,16 @@ jobs:
               ]
 
               results = []
-
               for entry in entries[:MAX_FEED_ENTRIES]:
                   title = child_text(entry, {"title"})
                   link = child_text(entry, {"link"})
-                  description = child_text(
-                      entry,
-                      {"description", "summary", "encoded", "content"}
-                  )
-                  published = child_text(
-                      entry,
-                      {"pubdate", "published", "updated", "date", "datepublished"}
-                  )
+                  description = child_text(entry, {"description", "summary", "encoded", "content"})
+                  published = child_text(entry, {"pubdate", "published", "updated", "date", "datepublished"})
 
-                  if not title or not link:
-                      continue
-
-                  if not link.startswith(("http://", "https://")):
+                  if not title or not link or not link.startswith(("http://", "https://")):
                       continue
 
                   key = canonical_url(link)
-
                   results.append({
                       "id": stable_id(key),
                       "canonical_url": key,
@@ -520,72 +487,13 @@ jobs:
 
               return results
 
-          def load_state():
-              if os.path.exists(STATE_PATH):
-                  try:
-                      with open(STATE_PATH, encoding="utf-8") as file:
-                          data = json.load(file)
-
-                      articles = data.get("articles", {})
-                      claims = data.get("claims", [])
-
-                      if isinstance(articles, list):
-                          articles = {
-                              item.get("id") or stable_id(canonical_url(item.get("url", ""))): item
-                              for item in articles
-                              if item.get("url")
-                          }
-
-                      if not isinstance(articles, dict):
-                          articles = {}
-
-                      if not isinstance(claims, list):
-                          claims = []
-
-                      return migrate_claims(articles, claims)
-
-                  except Exception as error:
-                      print("State loading warning:", str(error))
-
-              legacy = {"articles": {}, "claims": []}
-
-              if os.path.exists(OUTPUT_PATH):
-                  try:
-                      with open(OUTPUT_PATH, encoding="utf-8") as file:
-                          old = json.load(file)
-
-                      now = datetime.now(timezone.utc).isoformat()
-
-                      for article in old.get("articles", []):
-                          url = article.get("url", "")
-                          if not url:
-                              continue
-
-                          article_id = article.get("id") or stable_id(canonical_url(url))
-                          article["id"] = article_id
-                          article.setdefault("first_seen", now)
-                          legacy["articles"][article_id] = article
-
-                      legacy["claims"] = old.get("claims", [])
-
-                      print(
-                          "Imported existing data:",
-                          len(legacy["articles"]),
-                          "articles and",
-                          len(legacy["claims"]),
-                          "claims"
-                      )
-
-                  except Exception as error:
-                      print("Legacy data import warning:", str(error))
-
-              return migrate_claims(legacy["articles"], legacy["claims"])
-
-          def migrate_claims(articles, claims):
+          def migrate_state(articles, claims):
               now = datetime.now(timezone.utc).isoformat()
               url_to_id = {}
 
               for article_id, article in articles.items():
+                  if not isinstance(article, dict):
+                      continue
                   url = article.get("url", "")
                   if url:
                       url_to_id[canonical_url(url)] = article_id
@@ -602,32 +510,71 @@ jobs:
                   claim_url = canonical_url(claim.get("url", ""))
                   article_id = claim.get("article_id") or url_to_id.get(claim_url)
 
-                  if not article_id and claim_url:
-                      article_id = url_to_id.get(claim_url)
-
                   if article_id:
                       claim["article_id"] = article_id
 
                   if not claim.get("id"):
-                      claim["id"] = stable_id(
-                          str(article_id or claim_url) + normalize(claim.get("text", ""))
-                      )
+                      claim["id"] = stable_id(str(article_id or claim_url) + normalize(claim.get("text", "")))
 
                   claim.setdefault("matches", [])
                   claim.setdefault("entities", [])
                   claim.setdefault("numbers", [])
                   claim.setdefault("decision", "review_required")
-                  claim.setdefault("reason", "Awaiting comparison with independent sources")
+                  claim.setdefault("reason", "Awaiting comparison")
                   claim.setdefault("confidence", 0.2)
 
-                  if claim["id"] in seen:
-                      continue
+                  if claim["id"] not in seen:
+                      seen.add(claim["id"])
+                      migrated.append(claim)
 
-                  seen.add(claim["id"])
-                  migrated.append(claim)
-
-              print("Migrated claims:", len(migrated))
               return {"articles": articles, "claims": migrated}
+
+          def load_state():
+              if os.path.exists(STATE_PATH):
+                  try:
+                      with open(STATE_PATH, encoding="utf-8") as file:
+                          data = json.load(file)
+
+                      articles = data.get("articles", {})
+                      claims = data.get("claims", [])
+
+                      if isinstance(articles, list):
+                          articles = {
+                              item.get("id") or stable_id(canonical_url(item.get("url", ""))): item
+                              for item in articles if isinstance(item, dict) and item.get("url")
+                          }
+
+                      if not isinstance(articles, dict):
+                          articles = {}
+                      if not isinstance(claims, list):
+                          claims = []
+
+                      return migrate_state(articles, claims)
+                  except Exception as error:
+                      print("State loading warning:", str(error))
+
+              if os.path.exists(OUTPUT_PATH):
+                  try:
+                      with open(OUTPUT_PATH, encoding="utf-8") as file:
+                          old = json.load(file)
+
+                      articles = {}
+                      now = datetime.now(timezone.utc).isoformat()
+
+                      for article in old.get("articles", []):
+                          if not isinstance(article, dict) or not article.get("url"):
+                              continue
+                          article_id = article.get("id") or stable_id(canonical_url(article["url"]))
+                          article["id"] = article_id
+                          article.setdefault("first_seen", now)
+                          articles[article_id] = article
+
+                      print("Imported existing public dataset:", len(articles))
+                      return migrate_state(articles, old.get("claims", []))
+                  except Exception as error:
+                      print("Legacy import warning:", str(error))
+
+              return {"articles": {}, "claims": []}
 
           def download_article(item):
               text = item["title"] + ". " + item.get("description", "")
@@ -667,54 +614,36 @@ jobs:
               feeds = load_feeds()
 
               with ThreadPoolExecutor(max_workers=FEED_WORKERS) as executor:
-                  futures = {
-                      executor.submit(fetch_feed, feed): feed
-                      for feed in feeds
-                  }
+                  futures = {executor.submit(fetch_feed, feed): feed for feed in feeds}
 
                   for future in as_completed(futures):
                       try:
                           entries, error = future.result()
-
                           if error:
                               errors.append(error)
 
                           for item in entries:
-                              if item["canonical_url"] in known_urls:
-                                  continue
-
-                              existing = candidates.get(item["id"])
-
-                              if existing is None:
-                                  candidates[item["id"]] = item
-
+                              if item["canonical_url"] not in known_urls:
+                                  candidates.setdefault(item["id"], item)
                       except Exception as error:
                           feed = futures[future]
-                          errors.append({
-                              "source": feed["name"],
-                              "error": str(error)[:250]
-                          })
+                          errors.append({"source": feed["name"], "error": str(error)[:250]})
 
               new_items = list(candidates.values())[:MAX_NEW_ARTICLES_PER_RUN]
               downloaded = []
 
               with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as executor:
-                  futures = {
-                      executor.submit(download_article, item): item
-                      for item in new_items
-                  }
+                  futures = {executor.submit(download_article, item): item for item in new_items}
 
                   for future in as_completed(futures):
                       try:
                           downloaded.append(future.result())
                       except Exception as error:
                           item = futures[future]
-                          errors.append({
-                              "source": item["source"],
-                              "error": str(error)[:250]
-                          })
+                          errors.append({"source": item["source"], "error": str(error)[:250]})
 
               new_articles = []
+              now = datetime.now(timezone.utc).isoformat()
 
               for item in downloaded:
                   article = {
@@ -724,7 +653,7 @@ jobs:
                       "source": item["source"],
                       "domain": item["domain"],
                       "date": item["date"],
-                      "first_seen": datetime.now(timezone.utc).isoformat()
+                      "first_seen": now
                   }
 
                   state["articles"][article["id"]] = article
@@ -750,13 +679,8 @@ jobs:
               union = first_words | second_words
               similarity = len(shared) / max(1, len(union))
 
-              first_entities = {
-                  normalize(entity) for entity in first.get("entities", [])
-              }
-              second_entities = {
-                  normalize(entity) for entity in second.get("entities", [])
-              }
-
+              first_entities = {normalize(entity) for entity in first.get("entities", [])}
+              second_entities = {normalize(entity) for entity in second.get("entities", [])}
               shared_entities = first_entities & second_entities
 
               if shared_entities:
@@ -772,35 +696,23 @@ jobs:
               for claim in claims:
                   claim["matches"] = []
                   claim["decision"] = "review_required"
-                  claim["reason"] = "Awaiting comparison with independent sources"
+                  claim["reason"] = "No sufficiently similar cross-domain comparison found"
 
               for claim in claims:
-                  words = tokens(claim["text"])
-                  useful = {
-                      word for word in words
-                      if len(word) >= 4
-                  }
-
+                  useful = {word for word in tokens(claim["text"]) if len(word) >= 4}
                   possible = set()
 
                   for word in useful:
-                      for previous_id in index[word][-MAX_COMPARISON_CANDIDATES_PER_CLAIM:]:
+                      for previous_id in index[word]:
                           previous = claim_map.get(previous_id)
-
-                          if not previous:
+                          if not previous or previous.get("domain") == claim.get("domain"):
                               continue
-
-                          if previous.get("domain") == claim.get("domain"):
-                              continue
-
                           possible.add(previous_id)
 
                   ranked = []
-
                   for previous_id in possible:
                       previous = claim_map[previous_id]
                       similarity, shared_entities = comparison_similarity(claim, previous)
-
                       if similarity >= 0.22 or shared_entities:
                           ranked.append((similarity, previous_id))
 
@@ -808,9 +720,7 @@ jobs:
 
                   for similarity, previous_id in ranked[:MAX_COMPARISON_CANDIDATES_PER_CLAIM]:
                       pair = tuple(sorted((claim["id"], previous_id)))
-                      if pair not in candidate_pairs:
-                          candidate_pairs.add(pair)
-
+                      candidate_pairs.add(pair)
                       if len(candidate_pairs) >= MAX_COMPARISON_CANDIDATES:
                           break
 
@@ -825,15 +735,13 @@ jobs:
               for first_id, second_id in candidate_pairs:
                   first = claim_map[first_id]
                   second = claim_map[second_id]
-
                   similarity, shared_entities = comparison_similarity(first, second)
 
                   first_numbers = set(first.get("numbers", []))
                   second_numbers = set(second.get("numbers", []))
                   numbers_differ = bool(first_numbers and second_numbers and first_numbers != second_numbers)
                   opposite = first.get("negated", False) != second.get("negated", False)
-
-                  related = bool(shared_entities) or similarity >= 0.40
+                  related = bool(shared_entities) and similarity >= 0.22 or similarity >= 0.40
 
                   if not related:
                       continue
@@ -841,39 +749,32 @@ jobs:
                   conflict = (
                       opposite and similarity >= 0.35
                   ) or (
-                      numbers_differ
-                      and similarity >= 0.42
-                      and bool(shared_entities)
+                      numbers_differ and similarity >= 0.42 and bool(shared_entities)
                   )
 
                   if conflict:
                       status = "potential_contradiction"
-
-                      if opposite:
-                          reason = "Different polarity detected in related claims"
-                      else:
-                          reason = "Different numerical information detected for a shared entity"
-
+                      reason = (
+                          "Different polarity detected in related statements"
+                          if opposite
+                          else "Different numerical information detected for a shared entity"
+                      )
                       first["decision"] = "flagged"
                       second["decision"] = "flagged"
                       first["reason"] = reason
                       second["reason"] = reason
-
                   elif similarity >= 0.52 and shared_entities:
                       status = "similar_claim"
-                      reason = "Related statements detected across independent domains"
-
+                      reason = "Similar statements found on different source domains"
                       for claim in (first, second):
                           if claim["decision"] != "flagged":
                               claim["decision"] = "corroborated"
                               claim["reason"] = reason
-
                   else:
                       continue
 
                   if second_id not in first["matches"]:
                       first["matches"].append(second_id)
-
                   if first_id not in second["matches"]:
                       second["matches"].append(first_id)
 
@@ -926,7 +827,6 @@ jobs:
               previous_claim_count = len(state["claims"])
 
               new_articles, errors, feed_count, discovered = collect(state)
-
               new_claims = []
 
               for article, text in new_articles:
@@ -936,10 +836,7 @@ jobs:
                   for sentence in extract_claims(temporary):
                       new_claims.append(analyze_claim(sentence, article))
 
-              existing_ids = {
-                  claim.get("id") for claim in state["claims"]
-              }
-
+              existing_ids = {claim.get("id") for claim in state["claims"]}
               added_claims = 0
 
               for claim in new_claims:
@@ -947,9 +844,6 @@ jobs:
                       state["claims"].append(claim)
                       existing_ids.add(claim["id"])
                       added_claims += 1
-
-              current_time = datetime.now(timezone.utc)
-              cutoff = current_time - timedelta(days=RETENTION_DAYS)
 
               state["articles"] = {
                   article_id: article
@@ -964,36 +858,26 @@ jobs:
               }
 
               retained_claims = []
-
               for claim in state["claims"]:
                   article_id = claim.get("article_id")
                   seen_date = article_seen.get(article_id) or claim.get("date", "")
 
                   if article_id and article_id not in valid_article_ids:
                       continue
-
                   if date_is_recent(seen_date):
                       retained_claims.append(claim)
 
               state["claims"] = retained_claims
 
               if len(state["articles"]) > MAX_STORED_ARTICLES:
-                  ordered_articles = sorted(
+                  ordered = sorted(
                       state["articles"].items(),
                       key=lambda item: item[1].get("first_seen", "")
                   )
-                  state["articles"] = dict(ordered_articles[-MAX_STORED_ARTICLES:])
+                  state["articles"] = dict(ordered[-MAX_STORED_ARTICLES:])
 
               if len(state["claims"]) > MAX_STORED_CLAIMS:
-                  valid_ids = set(state["articles"])
-                  ordered_claims = sorted(
-                      state["claims"],
-                      key=lambda claim: (
-                          article_seen.get(claim.get("article_id", ""), ""),
-                          claim.get("date", "")
-                      )
-                  )
-                  state["claims"] = ordered_claims[-MAX_STORED_CLAIMS:]
+                  state["claims"] = state["claims"][-MAX_STORED_CLAIMS:]
 
               comparisons = compare_claims(state["claims"])
               articles = list(state["articles"].values())
@@ -1006,8 +890,9 @@ jobs:
               result = {
                   "generated_at": now,
                   "engine": "DPWM Intelligence",
-                  "engine_version": "3.0.0",
+                  "engine_version": "4.0.0",
                   "external_ai": False,
+                  "analysis_type": "multilingual_heuristic_cross_source_analysis",
                   "collection_mode": "incremental",
                   "feeds_checked": feed_count,
                   "feed_entries_discovered": discovered,
@@ -1040,7 +925,7 @@ jobs:
               }
 
               atomic_json(STATE_PATH, state)
-              atomic_json(OUTPUT_PATH, result, indent=2)
+              atomic_json(OUTPUT_PATH, result)
               atomic_json(REPORT_PATH, report, indent=2)
 
               print(json.dumps({
@@ -1054,8 +939,7 @@ jobs:
                   "potential_contradictions": contradictions,
                   "errors": len(errors),
                   "duration_seconds": round(
-                      (datetime.now(timezone.utc) - started).total_seconds(),
-                      2
+                      (datetime.now(timezone.utc) - started).total_seconds(), 2
                   )
               }, indent=2))
 
@@ -1064,6 +948,7 @@ jobs:
           PY
 
       - name: Create public website
+        shell: bash
         run: |
           cat > site/index.html <<'HTML'
           <!DOCTYPE html>
@@ -1072,6 +957,7 @@ jobs:
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1">
             <meta name="theme-color" content="#10141c">
+            <meta name="description" content="DPWM monitors published information, extracts claims and detects potential disagreements between sources.">
             <title>DPWM — Detection Program World Map</title>
             <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
             <link rel="stylesheet" href="assets/style.css">
@@ -1087,36 +973,45 @@ jobs:
             <main>
               <section class="intro">
                 <h1>World information map</h1>
-                <p>Explore claims, sources and potential disagreements detected across published information.</p>
+                <p>Explore extracted claims, source coverage and potential disagreements across published information.</p>
               </section>
               <section class="stats">
-                <div><span>Articles</span><strong id="articles">—</strong></div>
-                <div><span>Claims</span><strong id="claims">—</strong></div>
+                <div><span>Articles analyzed</span><strong id="articles">—</strong></div>
+                <div><span>Claims extracted</span><strong id="claims">—</strong></div>
                 <div><span>Comparisons</span><strong id="comparisons">—</strong></div>
                 <div><span>Potential conflicts</span><strong id="conflicts">—</strong></div>
               </section>
               <section class="panel">
                 <div class="section-title">
                   <h2>Global map</h2>
-                  <span>Country-level locations are approximate</span>
+                  <span>Locations are approximate and country-level</span>
                 </div>
                 <div id="map"></div>
+                <div id="map-legend">Markers represent claims mentioning a detected country.</div>
               </section>
               <section class="panel">
                 <div class="section-title">
-                  <h2>Analyzed claims</h2>
-                  <input id="search" type="search" placeholder="Search claims or sources">
+                  <div>
+                    <h2>Analyzed claims</h2>
+                    <span id="result-count">Loading claims</span>
+                  </div>
+                  <input id="search" type="search" placeholder="Search claims or sources" autocomplete="off">
                 </div>
                 <div class="filters">
-                  <button class="active" data-filter="all">All</button>
+                  <button class="active" data-filter="all">All claims</button>
                   <button data-filter="corroborated">Cross-source matches</button>
                   <button data-filter="flagged">Potential conflicts</button>
                   <button data-filter="review_required">Needs review</button>
                 </div>
-                <div id="claim-list"></div>
+                <div id="claim-list" aria-live="polite"></div>
+                <div class="pagination">
+                  <button id="previous" disabled>Previous</button>
+                  <span id="page-info">Page 1</span>
+                  <button id="next" disabled>Next</button>
+                </div>
               </section>
               <footer>
-                DPWM classifications are automated assessments, not proof of factual truth.
+                DPWM classifications are automated assessments, not proof of factual truth. Similar domains do not guarantee independent reporting.
                 <span id="updated"></span>
               </footer>
             </main>
@@ -1136,118 +1031,319 @@ jobs:
           .live span{display:inline-block;width:8px;height:8px;background:#55bd8a;border-radius:50%;margin-right:8px}
           main{max-width:1200px;margin:auto;padding:35px 24px}
           .intro h1{font-size:32px;margin:0 0 10px}
-          .intro p{color:#9ba8b9;margin:0 0 28px}
+          .intro p{color:#9ba8b9;margin:0 0 28px;line-height:1.6}
           .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
           .stats div,.panel{background:#171e29;border:1px solid #283241;border-radius:10px}
-          .stats div{padding:18px}
+          .stats div{padding:18px;min-width:0}
           .stats span{display:block;color:#9ba8b9;font-size:12px;margin-bottom:9px}
-          .stats strong{font-size:25px}
+          .stats strong{font-size:25px;overflow-wrap:anywhere}
           .panel{padding:20px;margin-bottom:24px}
           .section-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+          .section-title>div{display:grid;gap:6px}
           h2{font-size:17px;margin:0}
-          #map{height:440px;border-radius:8px;background:#202a38}
+          #map{height:440px;border-radius:8px;background:#202a38;overflow:hidden}
+          #map-legend{color:#8e9aab;font-size:11px;margin-top:10px}
           .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
           button{background:#202a38;color:#cbd5e1;border:1px solid #354154;padding:9px 13px;border-radius:7px;cursor:pointer}
+          button:hover:not(:disabled){background:#2b394d}
           button.active{background:#34445c;color:white;border-color:#637b9c}
-          input{background:#101722;color:white;border:1px solid #354154;padding:10px;border-radius:7px;min-width:220px}
+          button:disabled{opacity:.4;cursor:not-allowed}
+          input{background:#101722;color:white;border:1px solid #354154;padding:10px;border-radius:7px;min-width:220px;max-width:100%}
+          input:focus,button:focus-visible{outline:2px solid #86a9d8;outline-offset:2px}
           .claim{padding:16px 0;border-top:1px solid #293342}
-          .claim p{line-height:1.55}
-          .meta{font-size:12px;color:#9ba8b9;display:flex;flex-wrap:wrap;gap:12px}
-          .status{font-size:11px;padding:5px 8px;border-radius:5px;background:#293342}
-          .flagged{color:#ffb1a8}.corroborated{color:#86dcb0}.review_required{color:#f2d18a}
+          .claim p{line-height:1.65;margin:12px 0}
+          .meta{font-size:12px;color:#9ba8b9;display:flex;flex-wrap:wrap;gap:10px 14px;line-height:1.6}
+          .status{display:inline-block;font-size:11px;padding:5px 8px;border-radius:5px;background:#293342}
+          .status.flagged{color:#ffb1a8;background:#482a2b}
+          .status.corroborated{color:#86dcb0;background:#203d32}
+          .status.review_required{color:#f2d18a;background:#403822}
           a{color:#9fc5ff;text-decoration:none}
+          a:hover{text-decoration:underline}
+          .pagination{display:flex;align-items:center;justify-content:center;gap:16px;padding-top:18px}
+          #page-info{font-size:12px;color:#9ba8b9}
           footer{line-height:1.8;padding:10px 0 25px}
-          @media(max-width:650px){main{padding:24px 14px}.stats{grid-template-columns:repeat(2,1fr)}.section-title{align-items:flex-start;flex-direction:column}#map{height:330px}.intro h1{font-size:26px}header{padding:0 16px}}
+          footer span{display:block;margin-top:8px}
+          .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#171e29;color:#e8edf5}
+          .leaflet-control-attribution{font-size:10px}
+          @media(max-width:650px){
+            main{padding:24px 14px}
+            .stats{grid-template-columns:repeat(2,1fr)}
+            .section-title{align-items:flex-start;flex-direction:column}
+            #map{height:330px}
+            .intro h1{font-size:26px}
+            header{padding:0 16px}
+            input{width:100%;min-width:0}
+            .panel{padding:15px}
+          }
           CSS
 
           cat > site/assets/app.js <<'JS'
-          const map = L.map("map", {worldCopyJump:true}).setView([20,0],2);
+          const PAGE_SIZE = 30;
+          const DATA_URL = "data/public/intelligence.json";
+
+          const map = L.map("map", {
+            worldCopyJump: true,
+            preferCanvas: true,
+            zoomControl: true
+          }).setView([20, 0], 2);
+
           L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-            maxZoom:8,
-            attribution:"&copy; OpenStreetMap contributors"
+            maxZoom: 8,
+            attribution: "&copy; OpenStreetMap contributors"
           }).addTo(map);
 
-          let dataset = {claims:[],articles:[]};
-          let filter = "all";
+          const state = {
+            dataset: {claims: [], articles: []},
+            filter: "all",
+            query: "",
+            page: 1,
+            markers: []
+          };
 
-          const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, c => ({
-            "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-          })[c]);
+          const elements = {
+            articles: document.getElementById("articles"),
+            claims: document.getElementById("claims"),
+            comparisons: document.getElementById("comparisons"),
+            conflicts: document.getElementById("conflicts"),
+            updated: document.getElementById("updated"),
+            list: document.getElementById("claim-list"),
+            search: document.getElementById("search"),
+            resultCount: document.getElementById("result-count"),
+            pageInfo: document.getElementById("page-info"),
+            previous: document.getElementById("previous"),
+            next: document.getElementById("next")
+          };
 
-          function render() {
-            const query = document.getElementById("search").value.toLowerCase();
-            const claims = dataset.claims.filter(claim =>
-              (filter === "all" || claim.decision === filter) &&
-              (claim.text + " " + claim.source + " " + claim.domain).toLowerCase().includes(query)
-            );
+          const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, character => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+          })[character]);
 
-            document.getElementById("claim-list").innerHTML = claims.length
-              ? claims.map(claim => `
-                <article class="claim">
-                  <span class="status ${escapeHTML(claim.decision)}">${escapeHTML((claim.decision || "").replaceAll("_"," "))}</span>
-                  <p>${escapeHTML(claim.text)}</p>
-                  <div class="meta">
-                    <span>${escapeHTML(claim.source)}</span>
-                    <span>${escapeHTML(claim.date || "Date unavailable")}</span>
-                    <span>Score: ${Math.round((claim.confidence || 0)*100)}%</span>
-                    <span>${escapeHTML(claim.reason)}</span>
-                    <a href="${escapeHTML(claim.url)}" target="_blank" rel="noopener noreferrer">Original source</a>
-                  </div>
-                </article>`).join("")
-              : "<p>No matching claims.</p>";
+          const formatNumber = value => Number(value || 0).toLocaleString("en-US");
+
+          function safeSourceUrl(value) {
+            try {
+              const url = new URL(value);
+              return url.protocol === "https:" || url.protocol === "http:" ? url.href : "";
+            } catch {
+              return "";
+            }
+          }
+
+          function getFilteredClaims() {
+            const query = state.query.trim().toLowerCase();
+
+            return state.dataset.claims.filter(claim => {
+              const decision = claim.decision || "review_required";
+
+              if (state.filter !== "all" && decision !== state.filter) {
+                return false;
+              }
+
+              if (!query) {
+                return true;
+              }
+
+              const searchable = [
+                claim.text,
+                claim.source,
+                claim.domain,
+                claim.reason,
+                ...(claim.entities || [])
+              ].join(" ").toLowerCase();
+
+              return searchable.includes(query);
+            });
+          }
+
+          function renderClaims() {
+            const claims = getFilteredClaims();
+            const totalPages = Math.max(1, Math.ceil(claims.length / PAGE_SIZE));
+
+            state.page = Math.min(state.page, totalPages);
+
+            const start = (state.page - 1) * PAGE_SIZE;
+            const visible = claims.slice(start, start + PAGE_SIZE);
+
+            elements.resultCount.textContent = `${formatNumber(claims.length)} matching claims`;
+
+            if (!visible.length) {
+              elements.list.innerHTML = "<p>No matching claims.</p>";
+            } else {
+              elements.list.innerHTML = visible.map(claim => {
+                const decision = ["flagged", "corroborated", "review_required"].includes(claim.decision)
+                  ? claim.decision
+                  : "review_required";
+
+                const url = safeSourceUrl(claim.url);
+                const score = Math.round(Math.max(0, Math.min(1, Number(claim.confidence) || 0)) * 100);
+
+                return `
+                  <article class="claim">
+                    <span class="status ${decision}">${escapeHTML(decision.replaceAll("_", " "))}</span>
+                    <p>${escapeHTML(claim.text)}</p>
+                    <div class="meta">
+                      <span>${escapeHTML(claim.source || "Unknown source")}</span>
+                      <span>${escapeHTML(claim.date || "Date unavailable")}</span>
+                      <span>Quality score: ${score}%</span>
+                      <span>${escapeHTML(claim.reason || "No comparison details")}</span>
+                      ${url ? `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">Original source</a>` : ""}
+                    </div>
+                  </article>
+                `;
+              }).join("");
+            }
+
+            elements.pageInfo.textContent = `Page ${state.page} of ${totalPages}`;
+            elements.previous.disabled = state.page <= 1;
+            elements.next.disabled = state.page >= totalPages;
+          }
+
+          function renderStats() {
+            const data = state.dataset;
+
+            elements.articles.textContent = formatNumber(data.articles_analyzed);
+            elements.claims.textContent = formatNumber(data.claims_extracted);
+            elements.comparisons.textContent = formatNumber(data.comparisons);
+            elements.conflicts.textContent = formatNumber(data.potential_contradictions);
+
+            const generated = data.generated_at
+              ? new Date(data.generated_at)
+              : null;
+
+            elements.updated.textContent = generated && !Number.isNaN(generated.getTime())
+              ? `Last update: ${generated.toLocaleString()}`
+              : "Last update: unavailable";
+          }
+
+          function renderMap() {
+            for (const marker of state.markers) {
+              map.removeLayer(marker);
+            }
+
+            state.markers = [];
+
+            const locations = new Map();
+
+            for (const claim of state.dataset.claims) {
+              const location = claim.location;
+
+              if (!location || !Number.isFinite(Number(location.lat)) || !Number.isFinite(Number(location.lon))) {
+                continue;
+              }
+
+              const key = String(location.name || "Unknown");
+              const entry = locations.get(key) || {
+                name: key,
+                lat: Number(location.lat),
+                lon: Number(location.lon),
+                total: 0,
+                flagged: 0,
+                corroborated: 0
+              };
+
+              entry.total += 1;
+
+              if (claim.decision === "flagged") {
+                entry.flagged += 1;
+              }
+
+              if (claim.decision === "corroborated") {
+                entry.corroborated += 1;
+              }
+
+              locations.set(key, entry);
+            }
+
+            for (const location of locations.values()) {
+              const marker = L.circleMarker([location.lat, location.lon], {
+                radius: Math.min(18, 6 + Math.sqrt(location.total)),
+                color: "#91b8e8",
+                fillColor: location.flagged ? "#d97770" : "#6b9fce",
+                fillOpacity: 0.75,
+                weight: 1
+              });
+
+              marker.bindPopup(`
+                <strong>${escapeHTML(location.name)}</strong><br>
+                ${formatNumber(location.total)} related claims<br>
+                ${formatNumber(location.corroborated)} cross-source matches<br>
+                ${formatNumber(location.flagged)} potential conflicts
+              `);
+
+              marker.addTo(map);
+              state.markers.push(marker);
+            }
           }
 
           async function load() {
+            elements.list.textContent = "Loading intelligence data...";
+
             try {
-              const response = await fetch("data/public/intelligence.json",{cache:"no-store"});
-              if (!response.ok) throw new Error("Data unavailable");
-              dataset = await response.json();
+              const response = await fetch(`${DATA_URL}?v=${Date.now()}`, {
+                cache: "no-store"
+              });
 
-              document.getElementById("articles").textContent = dataset.articles_analyzed ?? 0;
-              document.getElementById("claims").textContent = dataset.claims_extracted ?? 0;
-              document.getElementById("comparisons").textContent = dataset.comparisons ?? 0;
-              document.getElementById("conflicts").textContent = dataset.potential_contradictions ?? 0;
-              document.getElementById("updated").textContent = "Last update: " + (dataset.generated_at || "unknown");
-
-              const locations = new Map();
-
-              for (const claim of dataset.claims || []) {
-                if (claim.location && claim.location.lat != null && claim.location.lon != null) {
-                  const name = claim.location.name;
-                  if (!locations.has(name)) locations.set(name,[]);
-                  locations.get(name).push(claim);
-                }
+              if (!response.ok) {
+                throw new Error(`HTTP ${response.status}`);
               }
 
-              for (const [name, claims] of locations) {
-                L.marker([claims[0].location.lat,claims[0].location.lon])
-                  .addTo(map)
-                  .bindPopup(`<strong>${escapeHTML(name)}</strong><br>${claims.length} related claims`);
+              const data = await response.json();
+
+              if (!data || !Array.isArray(data.claims)) {
+                throw new Error("Invalid intelligence dataset");
               }
 
-              render();
+              state.dataset = {
+                ...data,
+                claims: data.claims,
+                articles: Array.isArray(data.articles) ? data.articles : []
+              };
+
+              renderStats();
+              renderMap();
+              renderClaims();
             } catch (error) {
-              document.getElementById("claim-list").textContent =
-                "Intelligence data is not available yet. Run the workflow first.";
+              elements.list.textContent = "Intelligence data is currently unavailable. Check the latest workflow run.";
+              elements.resultCount.textContent = "Data unavailable";
+              console.error("DPWM loading error:", error);
             }
           }
 
           document.querySelectorAll("[data-filter]").forEach(button => {
-            button.addEventListener("click",() => {
+            button.addEventListener("click", () => {
               document.querySelectorAll("[data-filter]").forEach(item => item.classList.remove("active"));
               button.classList.add("active");
-              filter = button.dataset.filter;
-              render();
+              state.filter = button.dataset.filter;
+              state.page = 1;
+              renderClaims();
             });
           });
 
-          document.getElementById("search").addEventListener("input",render);
+          elements.search.addEventListener("input", () => {
+            state.query = elements.search.value;
+            state.page = 1;
+            renderClaims();
+          });
+
+          elements.previous.addEventListener("click", () => {
+            state.page = Math.max(1, state.page - 1);
+            renderClaims();
+          });
+
+          elements.next.addEventListener("click", () => {
+            state.page += 1;
+            renderClaims();
+          });
+
           load();
           JS
 
       - name: Run DPWM Intelligence
-        run: |
-          python scripts/dpwm_intelligence.py
+        run: python scripts/dpwm_intelligence.py
 
       - name: Commit intelligence data
         run: |
