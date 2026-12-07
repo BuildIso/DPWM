@@ -496,6 +496,970 @@
     {
       "name": "CNA Singapore News",
       "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=10416"
-    }
+    },
+    {
+  "name": "ABC News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aabcnews.go.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "CBS News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acbsnews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "NBC News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anbcnews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "CNN (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acnn.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Fox News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Afoxnews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "NPR (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anpr.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "PBS NewsHour (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apbs.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "USA Today (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ausatoday.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The New York Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anytimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Washington Post (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Wall Street Journal (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Awsj.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Los Angeles Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alatimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Chicago Tribune (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Achicagotribune.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Boston Globe (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abostonglobe.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Guardian (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheguardian.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Independent (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aindependent.co.uk&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Telegraph (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atelegraph.co.uk&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Sky News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anews.sky.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Financial Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aft.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Economist (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aeconomist.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Bloomberg (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "CNBC (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acnbc.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Politico (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apolitico.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Axios (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aaxios.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Atlantic (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheatlantic.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Time (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atime.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Newsweek (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anewsweek.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The New Yorker (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anewyorker.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Vox (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Avox.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Verge (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheverge.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Wired (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Awired.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Ars Technica (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aarstechnica.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "TechCrunch (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atechcrunch.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Engadget (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aengadget.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "CNET (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acnet.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "ZDNET (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Azdnet.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Register (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheregister.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Mashable (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amashable.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Gizmodo (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Agizmodo.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "MIT Technology Review (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atechnologyreview.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Nature News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anature.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Science (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ascience.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Scientific American (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ascientificamerican.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "New Scientist (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anewscientist.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Live Science (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alivescience.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Space.com (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aspace.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "National Geographic (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anationalgeographic.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Smithsonian Magazine (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asmithsonianmag.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Al Jazeera (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aaljazeera.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "France 24 (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Afrance24.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "RFI (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Arfi.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Le Monde (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alemonde.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Le Figaro (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alefigaro.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Libération (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aliberation.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Les Echos (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alesechos.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "La Croix (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ala-croix.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "L'Obs (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anouvelobs.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Mediapart (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amediapart.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "BFMTV (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abfmtv.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Franceinfo (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Afrancetvinfo.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Euronews (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aeuronews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Deutsche Welle (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adw.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Der Spiegel (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aspiegel.de&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Die Zeit (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Azeit.de&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Frankfurter Allgemeine (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Afaz.net&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Süddeutsche Zeitung (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asueddeutsche.de&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Tagesschau (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atagesschau.de&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "El País (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aelpais.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "El Mundo (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aelmundo.es&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "La Vanguardia (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alavanguardia.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "ABC Spain (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aabc.es&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "RTVE (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Artve.es&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Corriere della Sera (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acorriere.it&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "La Repubblica (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Arepubblica.it&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "ANSA (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aansa.it&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Il Sole 24 Ore (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ailsole24ore.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Le Soir (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alesoir.be&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "RTBF (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Artbf.be&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "NOS (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anos.nl&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "NRC (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anrc.nl&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "De Telegraaf (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atelegraaf.nl&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Irish Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Airishtimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "RTE (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Arte.ie&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Japan Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ajapantimes.co.jp&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "NHK World (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anhk.or.jp&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Korea Herald (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Akoreaherald.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Yonhap (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aen.yna.co.kr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Straits Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Astraitstimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "South China Morning Post (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ascmp.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "China Daily (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Achinadaily.com.cn&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Global Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aglobaltimes.cn&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Xinhua (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Axinhuanet.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Hindu (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athehindu.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Hindustan Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ahindustantimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Indian Express (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aindianexpress.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "NDTV (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Andtv.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "India Today (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aindiatoday.in&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Times of India (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atimesofindia.indiatimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Dawn (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adawn.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The News International (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athenews.com.pk&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Express Tribune (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atribune.com.pk&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Daily Star Bangladesh (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athedailystar.net&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Dhaka Tribune (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adhakatribune.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Sydney Morning Herald (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Age (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheage.com.au&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "ABC Australia (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aabc.net.au&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "SBS News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asbs.com.au&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Australian (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheaustralian.com.au&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "NZ Herald (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anzherald.co.nz&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Stuff NZ (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Astuff.co.nz&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "RNZ (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Arnz.co.nz&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "CBC (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acbc.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "CTV News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Actvnews.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Global News Canada (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aglobalnews.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Globe and Mail (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheglobeandmail.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Toronto Star (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athestar.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "La Presse (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alapresse.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Radio-Canada (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aradio-canada.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Canadian Press (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athecanadianpressnews.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Mexico News Daily (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amexiconewsdaily.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "El Universal Mexico (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aeluniversal.com.mx&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Milenio (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amilenio.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Folha de S.Paulo (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Afolha.uol.com.br&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "O Globo (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aoglobo.globo.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Estadão (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "G1 (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ag1.globo.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Clarín (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aclarin.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "La Nación Argentina (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alanacion.com.ar&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Infobae (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ainfobae.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "El Comercio Peru (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aelcomercio.pe&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "El Tiempo Colombia (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aeltiempo.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Semana (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asemana.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Emol (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aemol.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "La Tercera (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alatercera.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Africa Report (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheafricareport.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "AllAfrica (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aallafrica.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Daily Nation Kenya (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anation.africa&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The EastAfrican (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheeastafrican.co.ke&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "News24 (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anews24.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Mail & Guardian (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amg.co.za&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Daily Maverick (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adailymaverick.co.za&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Citizen Tanzania (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athecitizen.co.tz&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Punch Nigeria (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apunchng.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Premium Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apremiumtimesng.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Channels TV (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Achannelstv.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Guardian Nigeria (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aguardian.ng&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Graphic Online (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Agraphic.com.gh&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "GhanaWeb (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aghanaweb.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The New Arab (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anewarab.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Middle East Eye (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amiddleeasteye.net&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Arab News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aarabnews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The National UAE (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athenationalnews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Gulf News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Agulfnews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Haaretz (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ahaaretz.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Times of Israel (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atimesofisrael.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Jerusalem Post (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ajpost.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Daily Sabah (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adailysabah.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Hurriyet Daily News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ahurriyetdailynews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Anadolu Agency (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aaa.com.tr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Kyiv Independent (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Akyivindependent.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Ukrainska Pravda (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apravda.com.ua&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "TASS (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atass.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Moscow Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athemoscowtimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Balkan Insight (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abalkaninsight.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Euractiv (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aeuractiv.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "EUobserver (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aeuobserver.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local France (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.fr&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local Germany (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.de&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local Spain (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.es&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local Italy (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.it&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local Sweden (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.se&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Politico Europe (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apolitico.eu&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "OpenDemocracy (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aopendemocracy.net&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Conversation (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheconversation.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Intercept (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheintercept.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Democracy Now (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ademocracynow.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Common Dreams (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acommondreams.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Daily Beast (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athedailybeast.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Semafor (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asemafor.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Defense News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adefensenews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Breaking Defense (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abreakingdefense.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Military.com (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amilitary.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Aviation Week (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aaviationweek.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Automotive News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aautonews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Drive (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athedrive.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Sports Illustrated (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asi.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "ESPN (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aespn.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "BBC Sport (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abbc.com%2Fsport&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Goal (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Agoal.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "STAT News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Astatnews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Medscape (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amedscape.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Healthline (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Medical Xpress (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amedicalxpress.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Inside Climate News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ainsideclimatenews.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Climate Home News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aclimatechangenews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Carbon Brief (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acarbonbrief.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Mongabay (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amongabay.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "ReliefWeb (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Areliefweb.int&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Human Rights Watch (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ahrw.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Amnesty International (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aamnesty.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Foreign Policy (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aforeignpolicy.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Foreign Affairs (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aforeignaffairs.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Diplomat (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athediplomat.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Rest of World (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Arestofworld.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "BleepingComputer (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ableepingcomputer.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Krebs on Security (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Akrebsonsecurity.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Dark Reading (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adarkreading.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "SecurityWeek (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Asecurityweek.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Hacker News (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athehackernews.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Tom's Hardware (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atomshardware.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "PCMag (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apcmag.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "PCWorld (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Apcworld.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "TechRadar (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atechradar.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Android Authority (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aandroidauthority.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "9to5Google (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3A9to5google.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "MacRumors (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amacrumors.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Numerama (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Anumerama.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "01net (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3A01net.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Frandroid (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Afrandroid.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Clubic (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aclubic.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Maddyness (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amaddyness.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Jakarta Post (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athejakartapost.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Bangkok Post (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abangkokpost.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Philippine Star (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aphilstar.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Rappler (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Arappler.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Wire India (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athewire.in&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Scroll.in (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Ascroll.in&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Quint (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athequint.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Print (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Atheprint.in&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Tyee (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athetyee.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Narwhal (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athenarwhal.ca&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Crikey (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Acrikey.com.au&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The New Humanitarian (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athenewhumanitarian.org&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Devdiscourse (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Adevdiscourse.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Economic Times (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Aeconomictimes.indiatimes.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Mint (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Alivemint.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Business Standard (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Abusiness-standard.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "Moneycontrol (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Amoneycontrol.com&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local Denmark (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.dk&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local Norway (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.no&hl=en-US&gl=US&ceid=US:en"
+},
+{
+  "name": "The Local Switzerland (Google News)",
+  "url": "https://news.google.com/rss/search?q=site%3Athelocal.ch&hl=en-US&gl=US&ceid=US:en"
+}
   ]
 }
