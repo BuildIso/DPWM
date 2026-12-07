@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10141c">
+  <meta name="description" content="DPWM monitors published information, extracts claims and detects potential disagreements between sources.">
   <title>DPWM — Detection Program World Map</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="assets/style.css">
@@ -19,36 +20,45 @@
   <main>
     <section class="intro">
       <h1>World information map</h1>
-      <p>Explore claims, sources and potential disagreements detected across published information.</p>
+      <p>Explore extracted claims, source coverage and potential disagreements across published information.</p>
     </section>
     <section class="stats">
-      <div><span>Articles</span><strong id="articles">—</strong></div>
-      <div><span>Claims</span><strong id="claims">—</strong></div>
+      <div><span>Articles analyzed</span><strong id="articles">—</strong></div>
+      <div><span>Claims extracted</span><strong id="claims">—</strong></div>
       <div><span>Comparisons</span><strong id="comparisons">—</strong></div>
       <div><span>Potential conflicts</span><strong id="conflicts">—</strong></div>
     </section>
     <section class="panel">
       <div class="section-title">
         <h2>Global map</h2>
-        <span>Country-level locations are approximate</span>
+        <span>Locations are approximate and country-level</span>
       </div>
       <div id="map"></div>
+      <div id="map-legend">Markers represent claims mentioning a detected country.</div>
     </section>
     <section class="panel">
       <div class="section-title">
-        <h2>Analyzed claims</h2>
-        <input id="search" type="search" placeholder="Search claims or sources">
+        <div>
+          <h2>Analyzed claims</h2>
+          <span id="result-count">Loading claims</span>
+        </div>
+        <input id="search" type="search" placeholder="Search claims or sources" autocomplete="off">
       </div>
       <div class="filters">
-        <button class="active" data-filter="all">All</button>
+        <button class="active" data-filter="all">All claims</button>
         <button data-filter="corroborated">Cross-source matches</button>
         <button data-filter="flagged">Potential conflicts</button>
         <button data-filter="review_required">Needs review</button>
       </div>
-      <div id="claim-list"></div>
+      <div id="claim-list" aria-live="polite"></div>
+      <div class="pagination">
+        <button id="previous" disabled>Previous</button>
+        <span id="page-info">Page 1</span>
+        <button id="next" disabled>Next</button>
+      </div>
     </section>
     <footer>
-      DPWM classifications are automated assessments, not proof of factual truth.
+      DPWM classifications are automated assessments, not proof of factual truth. Similar domains do not guarantee independent reporting.
       <span id="updated"></span>
     </footer>
   </main>

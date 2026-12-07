@@ -30,7 +30,7 @@ FEED_WORKERS = 24
 ARTICLE_WORKERS = 24
 
 HEADERS = {
-    "User-Agent": "DPWM-ResearchBot/3.0 (+https://github.com/BuildIso/DPWM)",
+    "User-Agent": "DPWM-ResearchBot/4.0 (+https://github.com/BuildIso/DPWM)",
     "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*"
 }
 
@@ -48,10 +48,7 @@ del los las una uno unos unas por para como desde hasta entre
 el ella ellos ellas que con sin sus su es son fue eran
 o os as um uma uns umas e ou mas se em no na nos nas dos das
 do da de para por com sem sobre entre foi foram será ser está estão
-es son fue fueron una uno los las del al en por para con sin
 y pero como desde hasta entre sobre sus ellos ellas
-le les des du de la et est sont dans pour avec sans sur
-il elle ils elles un une aux au par pas plus cette ces
 """.split())
 
 INDICATORS = set("""
@@ -59,26 +56,24 @@ said says reported according confirmed announced claims found
 shows revealed denied stated declared warned estimated expects
 believes suggests indicates proves discovered identified
 will has have was were is are remains becomes reached increased
-decreased caused signed approved rejected killed injured
-according confirmed announced claimed stated reported
-selon confirme confirmee annoncé annonce affirme indique
-déclaré declare estime estimee révèle revele avertit
-serait sera sont est était auraient aurait ont a été
-dijo dice informó informóse según confirmó anunció afirmó
-declaró indicó reveló advirtió encontró descubrió
+decreased caused signed approved rejected according
+selon confirme confirmé confirmée annoncé annonce affirme
+indiqué indique déclaré déclare estime estimé révèle révélé
+avertit averti aurait auraient serait sera sont est était
+ont a été deviennent atteint atteint augmenté diminué
+dijo dice informó según confirmó anunció afirmó declaró
+indicó reveló advirtió encontró descubrió
 disse diz informou segundo confirmou anunciou afirmou
 declarou indicou revelou alertou descobriu
 sagte erklärt berichtete laut bestätigte kündigte
-erklärte behauptete zeigte warnte fand entdeckt
+behauptete zeigte warnte fand entdeckt
 """.split())
 
-NEGATIONS = {
-    "not", "no", "never", "neither", "without", "denies",
-    "denied", "false", "incorrect", "non", "aucun", "aucune",
-    "jamais", "sans", "nie", "pas", "nicht", "kein", "keine",
-    "nunca", "sin", "ningun", "ninguna", "no", "sem", "nenhum",
-    "nenhuma", "nicht", "kein", "keine"
-}
+NEGATIONS = set("""
+not no never neither without denies denied false incorrect
+non aucun aucune jamais sans nie pas nicht kein keine
+nunca sin ningun ninguna sem nenhum nenhuma
+""".split())
 
 COUNTRY_COORDS = {
     "france": [46.2, 2.2],
@@ -131,7 +126,6 @@ COUNTRY_COORDS = {
     "colombia": [4.5, -74.3],
     "peru": [-9.2, -75.0],
     "venezuela": [6.4, -66.6],
-    "nigeria": [9.0, 8.6],
     "ghana": [7.9, -1.0],
     "morocco": [31.8, -7.1],
     "algeria": [28.0, 1.6],
@@ -199,26 +193,19 @@ def stable_id(value):
 def canonical_url(url):
     try:
         parsed = urllib.parse.urlsplit(url.strip())
-        tracking = {
-            "fbclid", "gclid", "mc_cid", "mc_eid",
-            "ref", "source", "campaign", "output"
-        }
+        tracking = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref", "source", "campaign", "output"}
         query = [
             (key, value)
             for key, value in urllib.parse.parse_qsl(parsed.query)
-            if not key.lower().startswith("utm_")
-            and key.lower() not in tracking
+            if not key.lower().startswith("utm_") and key.lower() not in tracking
         ]
         host = parsed.netloc.lower()
         if host.startswith("www."):
             host = host[4:]
         path = parsed.path.rstrip("/") or "/"
         return urllib.parse.urlunsplit((
-            parsed.scheme.lower(),
-            host,
-            path,
-            urllib.parse.urlencode(sorted(query)),
-            ""
+            parsed.scheme.lower(), host, path,
+            urllib.parse.urlencode(sorted(query)), ""
         ))
     except Exception:
         return url.strip()
@@ -233,10 +220,16 @@ def extract_date(value):
     if not value:
         return ""
     try:
-        return parsedate_to_datetime(value).isoformat()
+        parsed = parsedate_to_datetime(value)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc).isoformat()
     except Exception:
         try:
-            return datetime.fromisoformat(value.replace("Z", "+00:00")).isoformat()
+            parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return parsed.astimezone(timezone.utc).isoformat()
         except Exception:
             return value[:80]
 
@@ -264,7 +257,7 @@ def locate(text):
     return None
 
 def extract_entities(text):
-    pattern = r"\b(?:[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+(?:\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+){0,3})\b"
+    pattern = r"\b(?:[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+(?:['’-][A-ZÀ-ÖØ-Þa-zà-öø-ÿ]+)?(?:\s+[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+){0,3})\b"
     results = []
     for match in re.findall(pattern, text):
         if match.lower() not in STOP and match not in results:
@@ -281,7 +274,7 @@ def extract_numbers(text):
 
 def polarity(text):
     words = set(normalize(text).split())
-    return -1 if words.intersection(NEGATIONS) else 1
+    return bool(words.intersection(NEGATIONS))
 
 def split_sentences(text):
     text = re.sub(r"\s+", " ", text or "")
@@ -292,49 +285,44 @@ def split_sentences(text):
     ]
 
 def extract_claims(article):
-    sentences = split_sentences(article["text"])
     selected = []
+    seen = set()
 
-    for sentence in sentences:
+    for sentence in split_sentences(article["text"]):
         if len(sentence) > 900:
             continue
 
         words = tokens(sentence)
-
         if len(words) < 7:
             continue
 
         has_indicator = bool(words.intersection(INDICATORS))
         has_numbers = bool(extract_numbers(sentence))
-        has_entities = len(extract_entities(sentence)) >= 1
+        has_entities = bool(extract_entities(sentence))
 
-        if has_indicator or (has_numbers and has_entities):
-            selected.append(sentence)
+        if not (has_indicator or (has_numbers and has_entities)):
+            continue
 
-    unique = []
-    seen = set()
-
-    for sentence in selected:
         fingerprint = normalize(sentence)
         if fingerprint not in seen:
             seen.add(fingerprint)
-            unique.append(sentence)
+            selected.append(sentence)
 
-    return unique[:12]
+    return selected[:12]
 
 def analyze_claim(sentence, article):
     words = tokens(sentence)
     numbers = extract_numbers(sentence)
     entities = extract_entities(sentence)
 
-    score = 0.20
-    score += 0.12 if len(words) >= 8 else 0
-    score += 0.10 if numbers else 0
-    score += 0.10 if entities else 0
-    score += 0.10 if article["domain"] else 0
-    score += 0.10 if len(sentence) >= 80 else 0
-    score += 0.08 if words.intersection(INDICATORS) else 0
-    score += 0.05 if len(words) >= 14 else 0
+    quality = 0.20
+    quality += 0.12 if len(words) >= 8 else 0
+    quality += 0.10 if numbers else 0
+    quality += 0.10 if entities else 0
+    quality += 0.10 if article["domain"] else 0
+    quality += 0.10 if len(sentence) >= 80 else 0
+    quality += 0.08 if words.intersection(INDICATORS) else 0
+    quality += 0.05 if len(words) >= 14 else 0
 
     return {
         "id": stable_id(article["id"] + normalize(sentence)),
@@ -346,17 +334,16 @@ def analyze_claim(sentence, article):
         "date": article.get("date", ""),
         "entities": entities,
         "numbers": numbers,
-        "negated": polarity(sentence) < 0,
+        "negated": polarity(sentence),
         "location": locate(sentence + " " + article["title"]),
-        "confidence": round(min(score, 0.85), 2),
+        "confidence": round(min(quality, 0.85), 2),
         "decision": "review_required",
-        "reason": "Awaiting comparison with independent sources",
+        "reason": "Not yet compared with sufficiently similar claims from other domains",
         "matches": []
     }
 
 def load_feeds():
     path = ROOT + "/sources/feeds.json"
-
     defaults = [
         {"name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
         {"name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
@@ -384,15 +371,10 @@ def load_feeds():
                 continue
 
             url = item.get("url") or item.get("feed_url")
-
-            if not isinstance(url, str):
-                continue
-
-            if not url.startswith(("http://", "https://")):
+            if not isinstance(url, str) or not url.startswith(("http://", "https://")):
                 continue
 
             key = canonical_url(url)
-
             if key in seen:
                 continue
 
@@ -403,7 +385,6 @@ def load_feeds():
             })
 
         return feeds or defaults
-
     except (OSError, ValueError, TypeError) as error:
         print("Feed configuration warning:", str(error))
         return defaults
@@ -411,20 +392,16 @@ def load_feeds():
 def child_text(element, names):
     for child in element:
         tag = child.tag.split("}")[-1].lower()
-
         if tag in names:
             if child.text and child.text.strip():
                 return child.text.strip()
-
             href = child.attrib.get("href")
             if href:
                 return href.strip()
-
             if len(child):
                 nested = "".join(child.itertext()).strip()
                 if nested:
                     return nested
-
     return ""
 
 def parse_feed(xml, feed):
@@ -435,27 +412,16 @@ def parse_feed(xml, feed):
     ]
 
     results = []
-
     for entry in entries[:MAX_FEED_ENTRIES]:
         title = child_text(entry, {"title"})
         link = child_text(entry, {"link"})
-        description = child_text(
-            entry,
-            {"description", "summary", "encoded", "content"}
-        )
-        published = child_text(
-            entry,
-            {"pubdate", "published", "updated", "date", "datepublished"}
-        )
+        description = child_text(entry, {"description", "summary", "encoded", "content"})
+        published = child_text(entry, {"pubdate", "published", "updated", "date", "datepublished"})
 
-        if not title or not link:
-            continue
-
-        if not link.startswith(("http://", "https://")):
+        if not title or not link or not link.startswith(("http://", "https://")):
             continue
 
         key = canonical_url(link)
-
         results.append({
             "id": stable_id(key),
             "canonical_url": key,
@@ -469,72 +435,13 @@ def parse_feed(xml, feed):
 
     return results
 
-def load_state():
-    if os.path.exists(STATE_PATH):
-        try:
-            with open(STATE_PATH, encoding="utf-8") as file:
-                data = json.load(file)
-
-            articles = data.get("articles", {})
-            claims = data.get("claims", [])
-
-            if isinstance(articles, list):
-                articles = {
-                    item.get("id") or stable_id(canonical_url(item.get("url", ""))): item
-                    for item in articles
-                    if item.get("url")
-                }
-
-            if not isinstance(articles, dict):
-                articles = {}
-
-            if not isinstance(claims, list):
-                claims = []
-
-            return migrate_claims(articles, claims)
-
-        except Exception as error:
-            print("State loading warning:", str(error))
-
-    legacy = {"articles": {}, "claims": []}
-
-    if os.path.exists(OUTPUT_PATH):
-        try:
-            with open(OUTPUT_PATH, encoding="utf-8") as file:
-                old = json.load(file)
-
-            now = datetime.now(timezone.utc).isoformat()
-
-            for article in old.get("articles", []):
-                url = article.get("url", "")
-                if not url:
-                    continue
-
-                article_id = article.get("id") or stable_id(canonical_url(url))
-                article["id"] = article_id
-                article.setdefault("first_seen", now)
-                legacy["articles"][article_id] = article
-
-            legacy["claims"] = old.get("claims", [])
-
-            print(
-                "Imported existing data:",
-                len(legacy["articles"]),
-                "articles and",
-                len(legacy["claims"]),
-                "claims"
-            )
-
-        except Exception as error:
-            print("Legacy data import warning:", str(error))
-
-    return migrate_claims(legacy["articles"], legacy["claims"])
-
-def migrate_claims(articles, claims):
+def migrate_state(articles, claims):
     now = datetime.now(timezone.utc).isoformat()
     url_to_id = {}
 
     for article_id, article in articles.items():
+        if not isinstance(article, dict):
+            continue
         url = article.get("url", "")
         if url:
             url_to_id[canonical_url(url)] = article_id
@@ -551,32 +458,71 @@ def migrate_claims(articles, claims):
         claim_url = canonical_url(claim.get("url", ""))
         article_id = claim.get("article_id") or url_to_id.get(claim_url)
 
-        if not article_id and claim_url:
-            article_id = url_to_id.get(claim_url)
-
         if article_id:
             claim["article_id"] = article_id
 
         if not claim.get("id"):
-            claim["id"] = stable_id(
-                str(article_id or claim_url) + normalize(claim.get("text", ""))
-            )
+            claim["id"] = stable_id(str(article_id or claim_url) + normalize(claim.get("text", "")))
 
         claim.setdefault("matches", [])
         claim.setdefault("entities", [])
         claim.setdefault("numbers", [])
         claim.setdefault("decision", "review_required")
-        claim.setdefault("reason", "Awaiting comparison with independent sources")
+        claim.setdefault("reason", "Awaiting comparison")
         claim.setdefault("confidence", 0.2)
 
-        if claim["id"] in seen:
-            continue
+        if claim["id"] not in seen:
+            seen.add(claim["id"])
+            migrated.append(claim)
 
-        seen.add(claim["id"])
-        migrated.append(claim)
-
-    print("Migrated claims:", len(migrated))
     return {"articles": articles, "claims": migrated}
+
+def load_state():
+    if os.path.exists(STATE_PATH):
+        try:
+            with open(STATE_PATH, encoding="utf-8") as file:
+                data = json.load(file)
+
+            articles = data.get("articles", {})
+            claims = data.get("claims", [])
+
+            if isinstance(articles, list):
+                articles = {
+                    item.get("id") or stable_id(canonical_url(item.get("url", ""))): item
+                    for item in articles if isinstance(item, dict) and item.get("url")
+                }
+
+            if not isinstance(articles, dict):
+                articles = {}
+            if not isinstance(claims, list):
+                claims = []
+
+            return migrate_state(articles, claims)
+        except Exception as error:
+            print("State loading warning:", str(error))
+
+    if os.path.exists(OUTPUT_PATH):
+        try:
+            with open(OUTPUT_PATH, encoding="utf-8") as file:
+                old = json.load(file)
+
+            articles = {}
+            now = datetime.now(timezone.utc).isoformat()
+
+            for article in old.get("articles", []):
+                if not isinstance(article, dict) or not article.get("url"):
+                    continue
+                article_id = article.get("id") or stable_id(canonical_url(article["url"]))
+                article["id"] = article_id
+                article.setdefault("first_seen", now)
+                articles[article_id] = article
+
+            print("Imported existing public dataset:", len(articles))
+            return migrate_state(articles, old.get("claims", []))
+        except Exception as error:
+            print("Legacy import warning:", str(error))
+
+    return {"articles": {}, "claims": []}
 
 def download_article(item):
     text = item["title"] + ". " + item.get("description", "")
@@ -616,54 +562,36 @@ def collect(state):
     feeds = load_feeds()
 
     with ThreadPoolExecutor(max_workers=FEED_WORKERS) as executor:
-        futures = {
-            executor.submit(fetch_feed, feed): feed
-            for feed in feeds
-        }
+        futures = {executor.submit(fetch_feed, feed): feed for feed in feeds}
 
         for future in as_completed(futures):
             try:
                 entries, error = future.result()
-
                 if error:
                     errors.append(error)
 
                 for item in entries:
-                    if item["canonical_url"] in known_urls:
-                        continue
-
-                    existing = candidates.get(item["id"])
-
-                    if existing is None:
-                        candidates[item["id"]] = item
-
+                    if item["canonical_url"] not in known_urls:
+                        candidates.setdefault(item["id"], item)
             except Exception as error:
                 feed = futures[future]
-                errors.append({
-                    "source": feed["name"],
-                    "error": str(error)[:250]
-                })
+                errors.append({"source": feed["name"], "error": str(error)[:250]})
 
     new_items = list(candidates.values())[:MAX_NEW_ARTICLES_PER_RUN]
     downloaded = []
 
     with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as executor:
-        futures = {
-            executor.submit(download_article, item): item
-            for item in new_items
-        }
+        futures = {executor.submit(download_article, item): item for item in new_items}
 
         for future in as_completed(futures):
             try:
                 downloaded.append(future.result())
             except Exception as error:
                 item = futures[future]
-                errors.append({
-                    "source": item["source"],
-                    "error": str(error)[:250]
-                })
+                errors.append({"source": item["source"], "error": str(error)[:250]})
 
     new_articles = []
+    now = datetime.now(timezone.utc).isoformat()
 
     for item in downloaded:
         article = {
@@ -673,7 +601,7 @@ def collect(state):
             "source": item["source"],
             "domain": item["domain"],
             "date": item["date"],
-            "first_seen": datetime.now(timezone.utc).isoformat()
+            "first_seen": now
         }
 
         state["articles"][article["id"]] = article
@@ -699,13 +627,8 @@ def comparison_similarity(first, second):
     union = first_words | second_words
     similarity = len(shared) / max(1, len(union))
 
-    first_entities = {
-        normalize(entity) for entity in first.get("entities", [])
-    }
-    second_entities = {
-        normalize(entity) for entity in second.get("entities", [])
-    }
-
+    first_entities = {normalize(entity) for entity in first.get("entities", [])}
+    second_entities = {normalize(entity) for entity in second.get("entities", [])}
     shared_entities = first_entities & second_entities
 
     if shared_entities:
@@ -721,35 +644,23 @@ def compare_claims(claims):
     for claim in claims:
         claim["matches"] = []
         claim["decision"] = "review_required"
-        claim["reason"] = "Awaiting comparison with independent sources"
+        claim["reason"] = "No sufficiently similar cross-domain comparison found"
 
     for claim in claims:
-        words = tokens(claim["text"])
-        useful = {
-            word for word in words
-            if len(word) >= 4
-        }
-
+        useful = {word for word in tokens(claim["text"]) if len(word) >= 4}
         possible = set()
 
         for word in useful:
-            for previous_id in index[word][-MAX_COMPARISON_CANDIDATES_PER_CLAIM:]:
+            for previous_id in index[word]:
                 previous = claim_map.get(previous_id)
-
-                if not previous:
+                if not previous or previous.get("domain") == claim.get("domain"):
                     continue
-
-                if previous.get("domain") == claim.get("domain"):
-                    continue
-
                 possible.add(previous_id)
 
         ranked = []
-
         for previous_id in possible:
             previous = claim_map[previous_id]
             similarity, shared_entities = comparison_similarity(claim, previous)
-
             if similarity >= 0.22 or shared_entities:
                 ranked.append((similarity, previous_id))
 
@@ -757,9 +668,7 @@ def compare_claims(claims):
 
         for similarity, previous_id in ranked[:MAX_COMPARISON_CANDIDATES_PER_CLAIM]:
             pair = tuple(sorted((claim["id"], previous_id)))
-            if pair not in candidate_pairs:
-                candidate_pairs.add(pair)
-
+            candidate_pairs.add(pair)
             if len(candidate_pairs) >= MAX_COMPARISON_CANDIDATES:
                 break
 
@@ -774,15 +683,13 @@ def compare_claims(claims):
     for first_id, second_id in candidate_pairs:
         first = claim_map[first_id]
         second = claim_map[second_id]
-
         similarity, shared_entities = comparison_similarity(first, second)
 
         first_numbers = set(first.get("numbers", []))
         second_numbers = set(second.get("numbers", []))
         numbers_differ = bool(first_numbers and second_numbers and first_numbers != second_numbers)
         opposite = first.get("negated", False) != second.get("negated", False)
-
-        related = bool(shared_entities) or similarity >= 0.40
+        related = bool(shared_entities) and similarity >= 0.22 or similarity >= 0.40
 
         if not related:
             continue
@@ -790,39 +697,32 @@ def compare_claims(claims):
         conflict = (
             opposite and similarity >= 0.35
         ) or (
-            numbers_differ
-            and similarity >= 0.42
-            and bool(shared_entities)
+            numbers_differ and similarity >= 0.42 and bool(shared_entities)
         )
 
         if conflict:
             status = "potential_contradiction"
-
-            if opposite:
-                reason = "Different polarity detected in related claims"
-            else:
-                reason = "Different numerical information detected for a shared entity"
-
+            reason = (
+                "Different polarity detected in related statements"
+                if opposite
+                else "Different numerical information detected for a shared entity"
+            )
             first["decision"] = "flagged"
             second["decision"] = "flagged"
             first["reason"] = reason
             second["reason"] = reason
-
         elif similarity >= 0.52 and shared_entities:
             status = "similar_claim"
-            reason = "Related statements detected across independent domains"
-
+            reason = "Similar statements found on different source domains"
             for claim in (first, second):
                 if claim["decision"] != "flagged":
                     claim["decision"] = "corroborated"
                     claim["reason"] = reason
-
         else:
             continue
 
         if second_id not in first["matches"]:
             first["matches"].append(second_id)
-
         if first_id not in second["matches"]:
             second["matches"].append(first_id)
 
@@ -875,7 +775,6 @@ def main():
     previous_claim_count = len(state["claims"])
 
     new_articles, errors, feed_count, discovered = collect(state)
-
     new_claims = []
 
     for article, text in new_articles:
@@ -885,10 +784,7 @@ def main():
         for sentence in extract_claims(temporary):
             new_claims.append(analyze_claim(sentence, article))
 
-    existing_ids = {
-        claim.get("id") for claim in state["claims"]
-    }
-
+    existing_ids = {claim.get("id") for claim in state["claims"]}
     added_claims = 0
 
     for claim in new_claims:
@@ -896,9 +792,6 @@ def main():
             state["claims"].append(claim)
             existing_ids.add(claim["id"])
             added_claims += 1
-
-    current_time = datetime.now(timezone.utc)
-    cutoff = current_time - timedelta(days=RETENTION_DAYS)
 
     state["articles"] = {
         article_id: article
@@ -913,36 +806,26 @@ def main():
     }
 
     retained_claims = []
-
     for claim in state["claims"]:
         article_id = claim.get("article_id")
         seen_date = article_seen.get(article_id) or claim.get("date", "")
 
         if article_id and article_id not in valid_article_ids:
             continue
-
         if date_is_recent(seen_date):
             retained_claims.append(claim)
 
     state["claims"] = retained_claims
 
     if len(state["articles"]) > MAX_STORED_ARTICLES:
-        ordered_articles = sorted(
+        ordered = sorted(
             state["articles"].items(),
             key=lambda item: item[1].get("first_seen", "")
         )
-        state["articles"] = dict(ordered_articles[-MAX_STORED_ARTICLES:])
+        state["articles"] = dict(ordered[-MAX_STORED_ARTICLES:])
 
     if len(state["claims"]) > MAX_STORED_CLAIMS:
-        valid_ids = set(state["articles"])
-        ordered_claims = sorted(
-            state["claims"],
-            key=lambda claim: (
-                article_seen.get(claim.get("article_id", ""), ""),
-                claim.get("date", "")
-            )
-        )
-        state["claims"] = ordered_claims[-MAX_STORED_CLAIMS:]
+        state["claims"] = state["claims"][-MAX_STORED_CLAIMS:]
 
     comparisons = compare_claims(state["claims"])
     articles = list(state["articles"].values())
@@ -955,8 +838,9 @@ def main():
     result = {
         "generated_at": now,
         "engine": "DPWM Intelligence",
-        "engine_version": "3.0.0",
+        "engine_version": "4.0.0",
         "external_ai": False,
+        "analysis_type": "multilingual_heuristic_cross_source_analysis",
         "collection_mode": "incremental",
         "feeds_checked": feed_count,
         "feed_entries_discovered": discovered,
@@ -989,7 +873,7 @@ def main():
     }
 
     atomic_json(STATE_PATH, state)
-    atomic_json(OUTPUT_PATH, result, indent=2)
+    atomic_json(OUTPUT_PATH, result)
     atomic_json(REPORT_PATH, report, indent=2)
 
     print(json.dumps({
@@ -1003,8 +887,7 @@ def main():
         "potential_contradictions": contradictions,
         "errors": len(errors),
         "duration_seconds": round(
-            (datetime.now(timezone.utc) - started).total_seconds(),
-            2
+            (datetime.now(timezone.utc) - started).total_seconds(), 2
         )
     }, indent=2))
 
