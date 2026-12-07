@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T15:03:15.367906+00:00",
+  "generated_at": "2026-12-07T15:34:06.072199+00:00",
   "feeds_checked": 365,
-  "feed_entries_discovered": 604,
-  "new_articles": 604,
-  "total_articles": 34518,
-  "previous_articles": 33914,
-  "new_claims": 452,
-  "total_claims": 33940,
-  "previous_claims": 33488,
+  "feed_entries_discovered": 566,
+  "new_articles": 566,
+  "total_articles": 35084,
+  "previous_articles": 34518,
+  "new_claims": 552,
+  "total_claims": 34492,
+  "previous_claims": 33940,
   "comparisons": 135,
   "potential_contradictions": 69,
-  "errors": 80,
+  "errors": 30,
   "error_details": [
     {
       "source": "Reuters World",
@@ -18,9 +18,9 @@
       "error": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
-      "source": "World Bank",
-      "url": "https://www.worldbank.org/en/news/all?format=rss",
-      "error": "mismatched tag: line 63, column 4"
+      "source": "NASA Breaking News",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Scientific American",
@@ -28,9 +28,19 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "source": "World Bank",
+      "url": "https://www.worldbank.org/en/news/all?format=rss",
+      "error": "mismatched tag: line 63, column 4"
+    },
+    {
       "source": "OECD",
       "url": "https://www.oecd.org/newsroom/rss.xml",
       "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "IMF",
+      "url": "https://www.imf.org/en/News/RSS",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "UN Security Council",
@@ -38,8 +48,8 @@
       "error": "no element found: line 1, column 0"
     },
     {
-      "source": "IMF",
-      "url": "https://www.imf.org/en/News/RSS",
+      "source": "ESA",
+      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -73,11 +83,6 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "ESA",
-      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "source": "Excelsior Mexico",
       "url": "https://www.excelsior.com.mx/rss.xml",
       "error": "HTTP Error 404: Not Found"
@@ -88,14 +93,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "Manila Standard",
-      "url": "https://manilastandard.net/feed/all",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
       "source": "El Universal Mexico",
       "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml",
       "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Manila Standard",
+      "url": "https://manilastandard.net/feed/all",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Swissinfo Switzerland",
@@ -113,304 +118,49 @@
       "error": "The read operation timed out"
     },
     {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03966-4",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-04002-1",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03960-w",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/s41586-026-11515-2",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03967-3",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03963-7",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03990-4",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03901-7",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03764-y",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03814-5",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03964-6",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
       "source": "El País Spain",
-      "url": "https://elpais.com/us/2026-12-07/the-new-york-times-compra-la-red-social-de-cine-letterboxd-por-330-millones-de-dolares.html",
+      "url": "https://elpais.com/elviajero/2026-12-07/pedro-oliva-kayakista-la-relacion-con-la-naturaleza-a-traves-del-deporte-es-la-mejor-herramienta-de-educacion-ambiental.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/nguoi-dan-ong-dap-nhieu-oto-tren-pho-ha-noi-5153355.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/em-thuc-su-muon-co-anh-trong-cuoc-doi-nay-5153227.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/regulation/court-battles/6263150-scotus-denies-madigan-appeal/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/nguoi-da-chet-bong-xuat-hien-o-tiem-tap-hoa-5153102.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6263164-bipartisan-snap-reform-delay-farm-bill/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/tang-tien-thuong-huy-hieu-dang-o-5-moc-tuoi-dang-5153155.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/regulation/court-battles/6143898-supreme-court-mit-lawsuit-antisemitism/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/ban-trai-huy-hon-truoc-le-dam-ngo-vi-da-yeu-me-don-than-5153302.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/campaign/6260120-dsa-targets-white-house-2028/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/tp-hcm-to-chuc-hoi-nghi-thanh-pho-hoc-tap-asean-5153376.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/em-van-tin-minh-gap-duoc-anh-5153223.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/thai-phu-mac-thuy-dau-5153339.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/bi-thu-tran-luu-quang-tp-hcm-phai-chuyen-dai-hoc-benh-vien-khoi-trung-tam-5153315.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/lo-thung-tren-chiec-o-an-ninh-cua-trung-dong-5153084.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/dan-tiem-kich-uav-tai-trien-lam-hang-khong-lon-nhat-trung-quoc-5153193.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/be-gai-14-tuoi-bi-ep-phuc-vu-khach-trong-quan-karaoke-5153343.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/khu-trung-bay-wuling-hut-khach-nho-dan-xe-doc-dao-tai-vnms-2026-5153344.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/than-tien-ti-ti-vuong-so-nhien-mac-ton-dang-5153290.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/5-thuc-pham-tot-cho-mat-khi-lon-tuoi-5153144.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/vet-tim-den-o-goc-mong-tay-canh-bao-ung-thu-5153125.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/sinh-con-sau-5-lan-thu-tinh-ong-nghiem-that-bai-5153266.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/1c-viet-nam-ho-tro-doanh-nghiep-chu-dong-kiem-soat-du-lieu-5151949.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/oto-va-xe-may-lao-vao-nhau-kieu-mac-ke-doi-phuong-5153216.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/phong-thi-nghiem-tren-dia-quay-5153308.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/doanh-nghiep-dia-oc-lien-tiep-sang-nhuong-du-an-5153297.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/xuat-hien-anh-ve-tinh-trung-quoc-sau-khi-danh-chan-ten-lua-5153101.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/bo-cong-an-nhan-huan-chuong-lao-dong-hang-nhat-5153283.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/vinfast-nhan-vinh-danh-hang-xe-co-dich-vu-hau-mai-tot-nhat-5152981.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/runner-phun-nuoc-vao-tinh-nguyen-vien-5153318.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/khi-hai-nguoi-cung-mo-long-moi-thu-se-nhe-nhang-va-dang-quy-hon-5153225.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/noi-so-tren-thi-truong-bitcoin-len-cao-nhat-moi-thoi-dai-5153296.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/co-phieu-ngan-hang-nho-nhat-san-tp-hcm-tang-gap-ruoi-trong-nua-thang-5153241.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/co-gai-an-do-gac-bang-cu-nhan-sang-viet-nam-hoc-y-khoa-5153243.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/one-era-khoi-cong-cum-truong-hoc-lien-cap-hon-2-2-ha-5153129.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/chuong-trinh-western-mba-hybrid-ket-hop-dao-tao-truc-tuyen-va-truc-tiep-5152736.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/nha-dau-tu-duoc-loi-gi-khi-pho-wall-giao-dich-ca-dem-5153256.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/mot-phan-van-ly-truong-thanh-dang-sut-lun-5153274.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/visit-vietnam-tro-thanh-ung-dung-dong-hanh-apec-2027-5153006.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/ho-ngoc-ha-hoang-thuy-linh-se-lan-dau-trinh-dien-ca-khuc-moi-o-vietnam-icontent-2026-5153185.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/ngon-ngu-co-the-tiet-lo-ap-luc-tam-ly-nang-ne-cua-jensen-huang-khi-dieu-tran-5153258.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/chi-nguoi-tinh-te-moi-thay-co-bao-nhieu-nguoi-trong-hinh-5151024.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/xa-thu-trinh-thu-vinh-vao-chung-ket-world-cup-final-5153286.html",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/ky-thu-12-tuoi-hai-lan-khong-bat-tay-carlsen-5153278.html",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "Philippine Daily Inquirer",
+      "url": "https://globalnation.inquirer.net/351656/icc-told-dutertes-drug-war-killings-appear-under-centralized-control",
+      "error": "HTTP Error 403: Forbidden"
     }
   ]
 }
