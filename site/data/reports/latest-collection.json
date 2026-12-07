@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T23:40:05.527547+00:00",
+  "generated_at": "2026-12-07T00:18:23.931061+00:00",
   "feeds_checked": 124,
-  "feed_entries_discovered": 26,
-  "new_articles": 26,
-  "total_articles": 4484,
-  "previous_articles": 4458,
-  "new_claims": 72,
-  "total_claims": 12016,
-  "previous_claims": 11944,
-  "comparisons": 156,
-  "potential_contradictions": 83,
-  "errors": 24,
+  "feed_entries_discovered": 63,
+  "new_articles": 63,
+  "total_articles": 4547,
+  "previous_articles": 4484,
+  "new_claims": 213,
+  "total_claims": 12229,
+  "previous_claims": 12016,
+  "comparisons": 195,
+  "potential_contradictions": 111,
+  "errors": 27,
   "error_details": [
     {
       "source": "Reuters World",
@@ -23,14 +23,14 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "UN News",
-      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
-    {
       "source": "World Bank",
       "url": "https://www.worldbank.org/en/news/all?format=rss",
       "error": "mismatched tag: line 63, column 4"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/nature.rss",
+      "error": "HTTP Error 406: Not Acceptable"
     },
     {
       "source": "Scientific American",
@@ -43,13 +43,18 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "IMF",
+      "url": "https://www.imf.org/en/News/RSS",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "source": "UN Security Council",
       "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
       "error": "no element found: line 1, column 0"
     },
     {
-      "source": "IMF",
-      "url": "https://www.imf.org/en/News/RSS",
+      "source": "China Daily",
+      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -68,8 +73,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "ESA",
-      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+      "source": "TRT World Turkey",
+      "url": "https://www.trtworld.com/rss",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -78,29 +83,19 @@
       "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
-      "source": "TRT World Turkey",
-      "url": "https://www.trtworld.com/rss",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "China Daily",
-      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "source": "Excelsior Mexico",
       "url": "https://www.excelsior.com.mx/rss.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "ANTARA Business",
-      "url": "https://en.antaranews.com/rss/business-investment.xml",
-      "error": "Remote end closed connection without response"
+      "source": "ESA",
+      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Swissinfo Switzerland",
+      "url": "https://www.swissinfo.ch/eng/rss",
+      "error": "HTTP Error 410: Gone"
     },
     {
       "source": "ANTARA Indonesia",
@@ -108,9 +103,9 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "Swissinfo Switzerland",
-      "url": "https://www.swissinfo.ch/eng/rss",
-      "error": "HTTP Error 410: Gone"
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "El Universal Mexico",
@@ -128,8 +123,28 @@
       "error": "The read operation timed out"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "source": "El País Spain",
+      "url": "https://elpais.com/espana/catalunya/2026-12-06/octavi-vila-un-cisterciense-para-recoser-una-diocesis.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://cebudailynews.inquirer.net/791735/yemens-houthis-strike-skyscraper-in-center-of-saudi-capital",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://globalnation.inquirer.net/351562/duterte-trial-enters-second-week-with-new-expert-testimony",
       "error": "HTTP Error 403: Forbidden"
     }
   ]
