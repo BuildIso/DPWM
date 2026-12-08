@@ -1,21 +1,36 @@
 {
-  "generated_at": "2026-12-08T05:42:36.002325+00:00",
+  "generated_at": "2026-12-08T14:02:38.593809+00:00",
   "feeds_checked": 365,
-  "feed_entries_discovered": 3442,
-  "new_articles": 3442,
-  "total_articles": 41803,
-  "previous_articles": 38361,
-  "new_claims": 4262,
-  "total_claims": 43069,
-  "previous_claims": 38807,
+  "feed_entries_discovered": 3771,
+  "new_articles": 3771,
+  "total_articles": 45574,
+  "previous_articles": 41803,
+  "new_claims": 5418,
+  "total_claims": 48487,
+  "previous_claims": 43069,
   "comparisons": 135,
   "potential_contradictions": 69,
-  "errors": 269,
+  "errors": 142,
   "error_details": [
     {
       "source": "Reuters World",
       "url": "https://feeds.reuters.com/reuters/worldNews",
       "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "source": "NASA",
+      "url": "https://www.nasa.gov/feed/",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "NASA Breaking News",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "World Bank",
+      "url": "https://www.worldbank.org/en/news/all?format=rss",
+      "error": "mismatched tag: line 63, column 4"
     },
     {
       "source": "OECD",
@@ -28,14 +43,9 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "World Bank",
-      "url": "https://www.worldbank.org/en/news/all?format=rss",
-      "error": "mismatched tag: line 63, column 4"
-    },
-    {
-      "source": "IMF",
-      "url": "https://www.imf.org/en/News/RSS",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "UN Security Council",
+      "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
+      "error": "no element found: line 1, column 0"
     },
     {
       "source": "The Indian Express",
@@ -43,28 +53,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "UN Security Council",
-      "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
-      "error": "no element found: line 1, column 0"
-    },
-    {
-      "source": "Arab News Saudi Arabia",
-      "url": "https://www.arabnews.com/rss.xml",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Kyodo News Japan",
-      "url": "https://english.kyodonews.net/rss/news.xml",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "source": "TRT World Turkey",
       "url": "https://www.trtworld.com/rss",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "China Daily",
-      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -73,13 +63,33 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "Arab News Saudi Arabia",
+      "url": "https://www.arabnews.com/rss.xml",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "IMF",
+      "url": "https://www.imf.org/en/News/RSS",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "source": "The Independent UK",
       "url": "https://www.independent.co.uk/rss",
       "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
+      "source": "Kyodo News Japan",
+      "url": "https://english.kyodonews.net/rss/news.xml",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "source": "ESA",
       "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "China Daily",
+      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -93,24 +103,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "El Universal Mexico",
-      "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "source": "VnExpress Vietnam",
       "url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "Manila Standard",
-      "url": "https://manilastandard.net/feed/all",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "CNN (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Acnn.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "El Universal Mexico",
+      "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "Swissinfo Switzerland",
@@ -118,24 +118,14 @@
       "error": "HTTP Error 410: Gone"
     },
     {
+      "source": "Manila Standard",
+      "url": "https://manilastandard.net/feed/all",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "The Sydney Morning Herald (Google News)",
       "url": "https://news.google.com/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en",
       "error": "URL can't contain control characters. '/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en' (found at least ' ')"
-    },
-    {
-      "source": "The Express Tribune (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Atribune.com.pk&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The EastAfrican (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Atheeastafrican.co.ke&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Jerusalem Post (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Ajpost.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "CBC Canada",
@@ -143,1218 +133,593 @@
       "error": "The read operation timed out"
     },
     {
-      "source": "The Standard Kenya Politics",
-      "url": "https://www.standardmedia.co.ke/rss/politics.php",
-      "error": "The read operation timed out"
-    },
-    {
       "source": "Nature",
-      "url": "https://www.nature.com/articles/d41586-026-03928-w",
+      "url": "https://www.nature.com/articles/d41586-026-04005-y",
       "error": "HTTP Error 406: Not Acceptable"
     },
     {
-      "source": "Le Figaro",
-      "url": "https://immobilier.lefigaro.fr/article/meilleurtaux-et-ses-franchises-pourquoi-sont-ils-aussi-a-couteaux-tires-sur-le-partage-des-prospects-20261208",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03965-5",
+      "error": "HTTP Error 406: Not Acceptable"
     },
     {
-      "source": "Science Magazine",
-      "url": "https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04006-x",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03961-9",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03618-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04008-9",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04007-w",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04011-0",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11508-1",
+      "error": "HTTP Error 406: Not Acceptable"
     },
     {
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
       "error": "HTTP Error 401: HTTP Forbidden"
     },
     {
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
       "error": "HTTP Error 401: HTTP Forbidden"
     },
     {
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
       "error": "HTTP Error 401: HTTP Forbidden"
     },
     {
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26?mod=mw_rss_topstories",
       "error": "HTTP Error 401: HTTP Forbidden"
     },
     {
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
       "error": "HTTP Error 401: HTTP Forbidden"
     },
     {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/deportes/2026-12-08/florentino-perez-operado-de-una-rotura-en-el-tendon-de-aquiles.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/internacional/2026-12-08/un-temporal-inunda-de-nuevo-los-refugios-de-los-desplazados-en-la-franja-de-gaza.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/internacional/2026-12-08/una-psiquiatra-belga-en-prision-por-el-asesinato-de-su-esposo-huye-tras-cambiarse-de-ropa-con-su-hija-menor.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/gente/2026-12-08/el-principe-enrique-expresa-de-nuevo-su-deseo-de-reconciliacion-con-la-familia-real-ojala-no-tenga-que-esperar-10-anos-y-haya-paz.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/quadern/literatura/2026-12-08/les-latituds-de-la-veu-a-eleusis-de-miriam-cano.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/espana/catalunya/2026-12-08/illa-elogia-en-nueva-york-el-legado-de-pau-casals-hace-falta-reivindicar-nuestro-derecho-a-expresarnos-educarnos-y-dirigirnos-al-resto-del-planeta-en-catalan.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-08/mas-de-500-tortugas-gigantes-regresan-a-su-habitat-en-dos-islas-de-las-galapagos.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/planeta-futuro/2026-12-08/el-supremo-de-kenia-anula-el-acuerdo-de-financiacion-de-salud-con-ee-uu-porque-abre-la-puerta-a-compartir-datos-confidenciales.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/cultura/del-tirador-a-la-ciudad/2026-12-08/andre-ricard-lo-tiene-usted-en-su-casa.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/gente/2026-12-08/the-princess-diana-museum-inicia-una-colecta-para-comprar-el-vestido-de-la-venganza-de-lady-di-en-subasta.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/gente/2026-12-08/daniel-radcliffe-se-reencuentra-con-su-doble-de-accion-en-harry-potter-quien-se-quedo-paralitico-durante-el-rodaje.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/economia/2026-12-08/bruselas-impone-reglas-mas-estrictas-a-los-servicios-en-nube-de-microsoft-y-amazon.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/gente/2026-12-08/mindy-kaling-revela-que-usa-medicamentos-para-adelgazar-tras-meses-de-escrutinio-publico-ha-sido-muy-liberador.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/escaparate/comparativas/mejor-estufa-electricas-de-exterior.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/nvidia-accepted-non-public-conditions-with-china-to-secure-key-deal-testimony-12432447#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/a-helicopter-dropped-the-bait-in-a-rs-150-crore-fake-india-us-defence-deal-12434800#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/ajedrez/videos/2026-11-30/videos-de-ajedrez-una-maravilla-que-los-chips-rechazan.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/ahead-of-tata-sons-ipo-group-firms-may-sell-stakes-what-we-know-12432459#publisher=newsstand",
+      "url": "https://www.ndtv.com/world-news/german-state-elects-far-right-premier-for-1st-time-since-world-war-ii-12434801#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/nvidia-shareholder-sues-board-over-jensen-huangs-reinstatement-as-ceo-12432367#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/delhi-liquor-price-hike-liquor-to-get-costlier-from-april-1-as-delhi-approves-new-excise-policy-12434803#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/bangalore-news/called-to-check-back-pain-assaulted-doctors-statement-against-karnataka-bjp-mla-ck-ramamurthy-12432318#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/cars-vandalised-massive-protest-in-ayodhya-over-akhilesh-yadavs-visit-12434102#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/irans-peace-offering-to-us-with-a-nuclear-fatwa-reminder-12432328#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/pm-modis-shraap-twist-to-aap-at-punjab-rally-attack-over-drug-menace-12434842#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/telangana-news/telangana-secures-rs-1-35-lakh-crore-investments-proposals-on-day-1-of-global-summit-2026-12432307#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/danav-rakshas-asura-akhilesh-yadavs-donation-theft-attack-in-ayodhya-12434926#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/chennai-news/tiger-that-escaped-chennais-vandalur-zoo-returns-to-forest-after-road-sighting-12432268#publisher=newsstand",
+      "url": "https://www.ndtv.com/opinion/rahul-gandhi-has-nothing-left-to-lose-and-that-may-be-his-biggest-boon-yet-12434534#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/ajedrez/videos/2026-11-23/videos-de-ajedrez-faustino-oro-se-entrena-con-estas-joyas.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/upi-quick-commerce-cashback-how-indians-changed-spending-in-2026-12432004#publisher=newsstand",
+      "url": "https://www.ndtv.com/world-news/donald-trump-waives-off-benjamin-netanyahus-call-in-big-snub-what-white-house-said-12434687#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/no-new-terror-recruits-309-kashmir-youth-join-indian-army-12432172#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/nagpur-cop-run-over-dragged-70-feet-by-bus-he-tried-to-stop-12434526#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/video-deomali-angry-arunachal-mob-sets-rehab-centre-on-fire-man-nali-wotey-goes-missing-12432259#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/symbol-frozen-meghalaya-trinamool-leaders-look-to-exit-before-2028-polls-12434350#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/escaparate/estilo-de-vida/marron-chocolate.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/filmmaker-vishal-singh-arrested-in-maoist-case-dies-at-lucknow-hospital-12431166#publisher=newsstand",
+      "url": "https://www.ndtv.com/world-news/indian-envoy-visits-myanmars-border-town-putao-interacts-with-locals-12434411#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/nestle-probes-suspected-cyberattack-as-hackers-demand-80-million-ransom-12432010#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/adani-green-energy-crosses-10-gwh-battery-storage-in-gujarats-khavda-12434045#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/ahmedabad-news/24-hours-after-hospital-escape-ahmedabad-police-re-arrests-drug-accused-12432167#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/insulting-karnatakas-cultural-icons-to-attract-up-to-3-years-in-jail-under-new-bill-12434301#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-8-december-us-fed-policy-oil-prices-12432099#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/dont-politicise-sabarimala-pilgrimage-kerala-home-minister-tells-bjp-12434214#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/tejashwi-yadav-should-have-apologised-over-mps-cross-vote-rohini-acharya-12431434#publisher=newsstand",
+      "url": "https://www.ndtv.com/india-news/live-work-shop-near-metros-delhi-clears-9-projects-with-1-850-homes-12434163#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/india-issues-travel-advisory-for-nationals-in-sri-lanka-amid-adverse-weather-12432022#publisher=newsstand",
+      "url": "https://www.ndtv.com/world-news/2-500-garment-workers-fired-or-suspended-after-bangladesh-wage-protests-12433784#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/delhi-news/missing-delhi-teen-found-dead-in-drain-after-14-days-3-arrested-cops-12432066#publisher=newsstand",
+      "url": "https://www.ndtv.com/business-news/stock-market-this-defence-stock-gets-drdo-tech-boost-do-you-own-it-yet-12433780#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/business-news/accenture-fires-americas-ceo-john-walsh-over-affair-indian-origin-manish-sharma-returns-who-is-he-12431957#publisher=newsstand",
+      "url": "https://www.ndtv.com/business-news/christmas-new-year-rush-5-ways-businesses-are-preparing-for-more-orders-bigger-crowds-12433925#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "NDTV India",
-      "url": "https://www.ndtv.com/world-news/14-us-sailors-died-by-suicide-across-navy-carriers-since-iran-war-began-report-12432021#publisher=newsstand",
+      "url": "https://www.ndtv.com/jammu-news/border-security-force-personnel-open-fire-thwart-infiltration-attempt-in-jammu-and-kashmirs-samba-12433719#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "NDTV India",
-      "url": "https://www.ndtv.com/india-news/congress-to-start-up-poll-campaign-from-mathura-rally-on-december-11-12432039#publisher=newsstand",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/2026-12-08/la-legislatura-empieza-sembrando-desconfianza-institucional.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/sociedad/2026-12-08/la-familia-de-la-moderadora-de-contenido-de-meta-que-se-suicido-apunta-a-las-tecnologicas-le-hicieron-perder-su-vision-inocente-del-mundo.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/catalunya/2026-12-08/adios-a-la-casa-de-la-pradera-mitico-bar-queer-del-raval-en-barcelona-ahora-solo-se-pueden-divertir-los-guiris.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/2026-12-08/una-historia-de-exito-mas-de-200-teletrabajadores-de-medio-planeta-revolucionan-benarraba-un-pequeno-pueblo-de-malaga.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/progres-en-negacion.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/gastronomia/2026-12-08/casi-un-80-del-contenido-nutricional-en-redes-sociales-es-desinformacion-como-podemos-identificarlo.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/gastronomia/el-comidista/2026-12-08/fridgescaping-la-moda-de-decorar-la-nevera-que-dice-mucho-y-nada-bueno-del-momento-actual.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/mi-bola-negra-la-sensibilidad-no-se-debe-confundir-con-memoria-democratica.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/economia/2026-12-08/la-reserva-federal-se-dispone-a-subir-los-tipos-mientras-trump-vuelve-a-la-carga-para-que-los-baje.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/economia/2026-12-08/la-justicia-da-la-razon-a-una-huerfana-que-perdio-la-pension-por-haber-cobrado-el-plan-de-jubilacion-de-su-madre-fallecida.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/madrid/2026-12-08/la-camara-de-cuentas-alerta-de-la-urgente-necesidad-de-vivienda-protegida-en-madrid-y-pide-medidas-extraordinarias.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/madrid/2026-12-08/el-asalto-a-tiros-en-casa-de-eddy-el-senor-de-65-anos-del-compro-oro-de-la-popular-calle-de-madrid-bravo-murillo.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/madrid/2026-12-08/revelaciones-de-una-victima-de-los-trinitarios-en-el-juicio-me-dijeron-baja-patria-y-conteste-yo-no-se-bajar-eso-y-me-machetearon.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/internacional/2026-12-08/la-vida-bajo-el-asedio-de-los-drones-en-el-ultimo-10-del-donbas-en-manos-de-ucrania.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/estilo/2026-12-08/el-lujo-cambia-de-reglas-el-relato-historico-vale-mas-que-una-etiqueta-de-seis-cifras.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/el-relevo-de-netanyahu.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/television/2026-12-08/quien-mato-a-la-viuda-del-banquero-buen-documental-sobre-uno-de-los-grandes-crimenes-sin-resolver-de-espana.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/el-roto-vecinos-e-ideologia.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/cainismo-y-dirigentes.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/smoda/placeres/2026-12-08/de-los-bikinis-ursula-andress-y-halle-berry-a-los-combates-de-ana-de-armas-las-25-chicas-bond-mas-iconicas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/que-superioridad-necesita-negarle-a-las-afganas-el-derecho-a-un-nombre-pregunta-una-lectora.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/humanidad-constitucional.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/don-huang-tenorio.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/opinion/2026-12-08/ese-miedo-tras-el-29-n-es-puro-horror-blanco.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/salud-y-bienestar/2026-12-08/el-dolor-lumbar-afecta-a-635-millones-de-personas-y-se-ensana-con-las-mujeres.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/planeta-futuro/2026-12-08/prohibido-predicar-en-el-autobus-en-nigeria.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/videos/2026-12-08/detenciones-drones-y-vigilancia-informatica-asi-reprimio-europa-las-protestas-de-2026.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/internacional/2026-12-08/las-minas-vuelven-a-las-guerras-y-a-las-fronteras-de-europa.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/madrid/2026-12-08/el-asiento-verde.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/economia/2026-12-08/el-coste-extra-de-fabricar-los-chips-que-sostienen-la-ia-y-que-hacer-con-sus-residuos-peligrosos.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/us/2026-12-07/acusan-por-asesinato-al-joven-de-17-anos-involucrado-en-la-mortal-paliza-a-un-migrante-chino-en-el-metro-de-nueva-york.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/rosebud-la-iconica-tienda-del-cine-de-valencia-echa-el-cierre-por-la-presion-inmobiliaria-35-anos-despues-de-su-estreno.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/economia/negocios/2026-12-08/armando-albarran-responsable-en-espana-del-bufete-gibson-dunn-crutcher-el-salario-medio-en-espana-es-bajo-comparado-con-la-ue-hay-que-subirlo.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/espana/2026-12-08/carlos-elordi-el-periodista-que-siempre-estuvo-donde-habia-que-estar.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/cultura/2026-12-08/mauricio-garcia-villegas-ensayista-la-verdad-esta-siendo-capturada-por-la-militancia-los-moralistas-y-los-politicos.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/babelia/2026-12-08/reaccionarios-amigos-rivales-la-correspondencia-entre-ernst-junger-y-carl-schmitt.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/television/2026-12-08/cupertino-el-traje-nuevo-de-los-creadores-de-the-good-wife.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/deportes/futbol/2026-12-08/rodri-mas-pausa-que-liderazgo.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/deportes/futbol/2026-12-08/rayan-cherki-sintoma-de-convulsion-en-el-manchester-city.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/planeta-futuro/2026-12-08/la-utopia-afrofeminista-de-blick-bassy-para-nosotros-dios-es-una-mujer-negra.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/deportes/futbol/2026-12-07/el-sevilla-destroza-al-colista-malaga-y-pone-en-peligro-el-puesto-de-funes.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/gente/2026-12-08/the-holiday-20-anos-de-la-pelicula-que-se-convirtio-en-un-clasico-navideno-sin-pretenderlo.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/icon-design/2026-12-08/chillida-no-era-un-foodie-pero-le-gustaba-el-arroz-y-otras-cosas-que-comen-los-artistas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/gastronomia/2026-12-08/lomo-migas-huevo-pimiento-chorizo-y-morcilla-el-contundente-plato-de-los-montes-de-malaga-que-hay-en-todas-las-ventas.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/us/migracion/2026-12-07/estres-postraumatico-depresion-y-lesiones-fisicas-el-costo-humano-de-las-deportaciones-de-trump-a-terceros-paises.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/eps/2026-12-08/la-falsificacion-como-una-de-las-bellas-artes-bienvenidos-al-museo-de-obras-falsificadas-de-avila.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/cultura/cine/2026-12-07/ian-gibson-celebra-el-exito-internacional-de-la-bola-negra-si-gracias-a-ella-alguien-se-adentra-en-lorca-le-puede-cambiar-la-vida.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://cincodias.elpais.com/companias/2026-12-08/las-tecnologicas-reclaman-que-la-transformacion-digital-sea-una-politica-de-estado.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/veinte-libros-para-terminar-el-ano.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://cincodias.elpais.com/companias/2026-12-08/los-tribunales-ponen-coto-al-negocio-de-costas-que-rodea-las-reclamaciones-masivas-contra-la-banca.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://cincodias.elpais.com/companias/2026-12-08/ee-uu-amenaza-con-restricciones-en-respuesta-al-blindaje-de-la-ue-de-sus-satelites.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "El País Spain",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-para-lectores-navidad.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Africanews Africa",
+      "url": "http://www.africanews.com/2026/12/08/haiti-residents-flee-as-anti-gang-forces-continue-operations-near-the-capital/",
+      "error": "HTTP Error 406: Not Acceptable"
     },
     {
-      "source": "El País Spain",
-      "url": "https://elpais.com/escaparate/estilo-de-vida/probamos-almohada-cervical.html",
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/mother-of-henry-nowaks-killer-set-to-be-released-from-prison-today-13621434",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Sky News UK",
-      "url": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
+      "url": "https://news.sky.com/story/far-right-party-to-govern-german-state-for-first-time-since-second-world-war-13621391",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Sky News UK",
-      "url": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+      "url": "https://news.sky.com/story/grocery-inflation-surges-above-3-as-big-christmas-shop-looms-13621299",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Sky News UK",
-      "url": "https://news.sky.com/story/government-urged-to-intervene-after-serious-failings-found-at-uks-most-violent-prison-13621380",
+      "url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/6264914-trump-attends-kennedy-center-honors/",
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/police-scotland-officer-who-raped-teenage-girl-and-woman-in-shetland-jailed-13621431",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/house/6264883-nvidia-counsel-huang-affair-testimony/",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6258129-us-civicspace-score-downgraded/",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/newsletters/healthcare/6264684-congress-health-package-provisions/",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/edb12fca-f58b-43ff-a5d4-6df387aa4862",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/regulation/court-battles/6264845-federal-judge-blocks-trump-from-releasing-more-unredacted-usaid-documents/",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/policy/sports-gaming/6264584-dolan-gifts-trump-nba-ring/",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6264571-trump-adds-empty-portrait/",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Hill",
-      "url": "https://thehill.com/newsletters/energy-environment/6264577-bipartisan-farm-bill-allows-e15-sales-delays-epa-reviews/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6264496-trump-tiktok-settlement-arch/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6264661-mullin-dhs-training-controversy/",
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "New York Times Business",
-      "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
+      "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "New York Times Business",
-      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "New York Times Business",
-      "url": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+      "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times Technology",
-      "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/08/aoc-2028-senate-new-york-01197823",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times Technology",
-      "url": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "New York Times Science",
-      "url": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
+      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times Business",
-      "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "New York Times Technology",
-      "url": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/what-to-know-about-a-ceo-and-their-general-counsel",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "New York Times Technology",
-      "url": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest",
+      "source": "Politico US",
+      "url": "https://www.politico.com/video/2026/12/08/nancy-pelosis-farewell-2250206",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "New York Times Science",
-      "url": "https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html",
+      "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/judiciary/supreme-court/6263715-supreme-court-ar15-ban/",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6264853-live-updates-trump-congress-government-shutdown/",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "New York Times World",
-      "url": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6265230-alexandria-ocasio-cortez-announces-ny-senate-run/",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "CBS News (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcHFER3I2NlFuVV9TdGdWMHRuZjAzaTIzb2RSeEVVaXdhS1lWVDE5RXBGMlhNUWc1WG1Xak9QclZzRkRDa2t6N3RXVkNpV3MxTDZUQ2hxOU1SaFEwU0JQYTRPa2NhdlBIX3VzclA1MXZUVnpRcWUya2NNQlE4MTdsUVJqVk5FVEtSbWdCSHVNaVNnRVhXUzI2NFZwd29wZ1hHYjlDajRqVQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6265132-alexandria-ocasio-cortez-jacky-liang-chef-murder-brooklyn/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "USA Today (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZlVLXzFSVy1wR0YtSThjOXlPRUViemhLdUFhdlR6b3VNSGM2aWNwbXR4LVFRNllGTnAwM3daMldvaTdBbllleEg4enJKZ2lVQjRreEd4Xy1JV3FXR0ctTWFvSW1BUHBUX1kwV3RoZXZ5VmRFMUFGN3ZEbmJVbl9yWkh2bVlmcGN0ZDlFOFB0eUlEd2dSYi1KM1EzVWZGT2JNNmhKZXAtOGtlN05UcDFIbDZZUzNhQQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/criminal-justice/6264275-nidal-hasan-army-execution/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "USA Today (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1YyQnpCQW9ZekVMSWNPZGd2c2Q1V3g0N1lnblBhZGNBMDctZFpTQng2T3BYM1VxUWJwZDk4bHJ5T3hyNWg0ODl2Qlc5bm9GZHY5cHZ3Q3VXWTcyb0lMVHN6RGpCM2wyY3JibGphejl5YnNEOFBlT1ZJZnhtd3dRR2JFZmJRUFZPcEdHSThMczJqUDlTMUNqbFBQLXhtaXZXSWhhd3BnQUpxUjFfaFNKd0lQbnRfa1NOWi1waGQteldvYlhoRU1ZczVn?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/newsletters/the-movement/6264877-the-gop-faces-existential-questions-about-who-runs-the-show/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "USA Today (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjVxUE84cjhEWE5CQWhZYXdDVGlZVFR4SWlTLXdfV1Y5Q25yNnFUcjJtaDhMSS11Y1diZnhhSTZ2WWF0bnluSUtpVTJlWURxb2k1cEVETEpkSjNlcWNfd1FObV9nV3h4WDM3ZWtJX1ZzcFNxRVNTdGctQXJGeXF4cUFZWW9rMFZBdG9FdDVkWVY2bFRLU2tSeXhrLXpzbDAySHl2SmZxTm5WWWJMcDdwMHYwOHl3SkZVOXpz?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/energy-environment/6263658-democrats-win-midterm-impact/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "USA Today (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU2hYQk56WUFrVEdxWlZ0bC1pc3lfUHFYeWVGbFpIQk1pWXFEU0pKem1qWlZjMmFiR0V6ZHVjanUxYW9INngyYjlNc0wydEhKTjRSZ05Ua2lDV21uUTRZSlhZcnBSZkRxYllIc2Z5Ym9OWTd0YTZiV0I1b0tZOHBpMG1CZjlNUHhqc0tMaVFPUXlaVDZXZklQMzNIMm4yNXJfZENPbkZhWkIxVTg3UUpIRjlSX1EtdGZWY3NQeDFCekkxYkRxMG5BSlRlTUpUYUFB?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/campaign/6264566-can-jd-vances-2028-agenda-win/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "NPR (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KX0FnS04tWmU0RVdod3ppUzNvVzFXc3FleFltUlZRTGpUUnJydkFIWkZ0a0N2TkREMEVucDVxa1o5QWlOTzlnWi01enRZMGE1VFZjSXN0dS1hdE5vVzlOODc3OHZxNlFVZHkyMGdiUEZLNE5yeXlYbXJaTQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/newsletters/morning-report/6265119-congress-government-shutdown-supreme-court-voter-id-mississippi-redistricting/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "PBS NewsHour (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXh6TmYxS0JsQm9FRi1jX0xwekFZYlVSVko5bWh3NWNIbGVXRDVRQXpsUU1McjZHZF9IZWtZa1ZKX2J3bVlKUElGWVIxVUZ0WXA0UnhzQ1ZST0VubWM5M3g1QjMtS2JvaUlJc25fMEdIdnoxT3VfeXUwQzRUdG9uS0hMR1lxbXUxTnBvX2o2TWlYSnpjcjdvNEdQQ2wtMksxMkZoYWRfaVB2YmR6M1lmalZ5YlhsSlR1bUFjR25R?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/6263772-democratic-nomination-2028-white-house-contenders/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "NPR (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDNfdlV3OUNmcjkxTWs2MlhHZU1BMk4tWEFPdnZ1NmtlX0VkdEpheVRVd3NDdTJBYW5lQTdmNTBsb0ROWFdMcGZrMW1OcWxvcjNiekpuVXRxcnRoRm5BM3FwczJkaFJHcDNkalVZTnB2VlczTFZnWVNoTXEwVkZEZG1pMzhjZjhSREJpSTYwUGNKV0VuMFZqbnN6MUpzNjZaVHA3Vk5jREFHT05V?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/opinion/national-security/6264223-house-must-renew-select-committee-to-confront-rising-threats-from-china/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "NPR (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdzBkTHcyckxXX2wxb1FnWG5aSmhqZHdVVk94YXAtWG1UUkZNMWZMM2Z0Y2FSS2Rjcm9kS3NUS1JQcDhBdEdIRVp5MVhVR1k1U2ZRNmw2NmZXVDZDeU55R3lFeDRrM292eEVUWTkwRl9YbXVJeF9NZk9JbjVxX3JxQjF2Z3hHT2Vla00wWERMZ0JmQXpuM2JtNVNYNl8xQm96OU5NdVNod2dMSENlSndwNDdxOThyenVoM2c?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6264361-senate-gop-megabill-push/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "PBS NewsHour (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2w4RmVISWwybWkxVDBQTjlHQmplYkFCdS13Q1ZXeWtFZl9xSHRtd3VUQlMtNllMN25LWmhtVUFrZ0ZMME9xWUR1bGNydExpRW1rTkhtVEhPcDM1RUQ4OVQ5RXBTMkpUc2tDMWtPcWw2WlRTNi1lOHVCRVcwRko3SFlVSVlNRDg?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The New York Times (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSVl0aWJYcnBKX0pwX0s1SW5rVkZWZFFHc3BwVXZGWVQ3MHZQdHJGbVhvMWpleW5pN3VQcndRN0ZPVnhTYmFSN3k5Q1AzaUdINVlqV2Jhb3ZJUU1Gck5kMXVqVDVoRDNSMnlrVXlnZEc5SUV4aXl2NDlpWFB3UGlYR2hyQVlRUUFaZGpYejdFYjBVdw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710454/nba-nets-post-win-streak-for-first-time-this-season-beat-bulls",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/analysis/6264560-gop-voter-loss-analysis/",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710463/pba-fines-nlexs-enoch-valdez-p30000-for-punch-escapes-suspension",
+      "url": "https://globalnation.inquirer.net/351850/ilocos-norte-fisherfolk-group-hits-presence-of-chinese-ship-off-burgos",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710460/nba-steph-curry-scores-47-in-return-warriors-fend-off-pelicans",
+      "url": "https://globalnation.inquirer.net/351845/icc-trial-witness-quizzed-on-alleged-data-errors",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/351757/south-korea-to-allow-visa-free-entry-for-filipino-group-tourists-in-2027",
+      "url": "https://newsinfo.inquirer.net/?p=2354327",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693273/charlie-fleming-admits-she-gets-scared-easily-despite-horror-film-role",
+      "url": "https://globalnation.inquirer.net/351817/dutertes-counsel-flags-killed-twice-entries-in-icc-witness-data",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693282/mariah-carey-john-legend-join-super-bowl-music-lineup",
+      "url": "https://entertainment.inquirer.net/693318/cindy-crawford-asks-for-space-as-she-grieves-death-of-her-son-presley-gerber",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693278/julia-roberts-hunts-masked-cyberterrorist-in-panic-carefully-trailer",
+      "url": "https://sports.inquirer.net/710477/alex-eala-edges-janice-tjen-in-thrilling-homecoming-exhibition",
       "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/351752/houthis-say-9-killed-in-saudi-airstrikes-after-riyadh-skyscraper-hit",
+      "url": "https://globalnation.inquirer.net/351807/duterte-trial-at-icc-up-polsci-faculty-staff-stand-with-sol-iglesias",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710451/nba-scottie-barnes-equals-raptors-record-with-54-in-win-over-hornets",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693262/thea-tolentino-gets-married-to-non-showbiz-bf",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710448/nba-says-it-was-unaware-of-jontay-porters-gambling",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "The Wall Street Journal (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXNNNWVjSFhJX2VxWW4tNXlrb0Z2dnpmM3MyV2JlRU53a2pJZkt0OHpBLVBDVXZPdUwzRVhieTYtaXZ3RWRUTXNqY0dUcTlCZi1wTWRvN3RfZkdBajdsVzhwVGRIcU9LaUlqMkowNEdpSkEwNzVNNzNiVjE1MklZLXdiNjQ3QkVzcjVqU0FoUW41NXM?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Wall Street Journal (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVRQLWRqSGVuNW00d3FRV3dkVHdfTlNycTAwbFpEMnpYbUNxX0hNX2syRnZrV2FTR2E1OERPcGxNd1FHSURCVzE5UmZ0b2U0SHJtd0t1NUd0TWlINXZpV3lxUFM5c213TkUyQlVmalpfN2QtZnc0SEdxdTA4ZGN0QTI1SEM2Sl9SV1Z0LU5rQlZhUjl3NEVMa0doaEJ1eUhfUThfS2lfV0VkM1I1WEVhSkNxeF8zcElMNjBr?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Wall Street Journal (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQlczeE4zdlo5YlJNSHFkUkJ0a2VMdjMxQmh0VS00V0FFLVF5aXF0cDhvX084TW9tWXY2OER4UnBWcDBZTmhVTmh5Q2RLZ0xBdVpnOHdRNV82NzRqRHMzNmJycGFGV1lIdHYyalkxTXNjYTBRRlVuQzljazE1MG5NNHd1X1BlVm5pTXZseEdSRjlqTTloNG9maU5KYVRVZw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Standard Kenya Business",
-      "url": "https://www.standardmedia.co.ke/business/article/2001563829/ambitious-gen-zs-skeptical-about-economic-system",
-      "error": "HTTP Error 522: <none>"
-    },
-    {
-      "source": "Los Angeles Times (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc2Ezd0Jrb0JiUXNuZ0ljLVpnYnljVGQzaDdCSzdkU3NkV3NSUENLcG9iX3pjTGRaLXloaEpmdUZfWXh0Vm0wdFBXd05obXVuVGZ3cEg4Um5DYjRqMjhMV05LMkg2bGhVQk1SeFpDUXNUekg2c1pyVnBpRVpyZGIwTXQxeGYwNXdycHpHYnR3VGk2MFdSLU1kaDhxTV9RWmd1MU9nZVFGUi0yR1habE5fQTdJMnBzdw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Standard Kenya Business",
-      "url": "https://www.standardmedia.co.ke/business/article/2001563815/devki-ramps-up-electricity-plants-to-cut-reliance-on-costly-grid",
-      "error": "HTTP Error 522: <none>"
-    },
-    {
-      "source": "The Standard Kenya",
-      "url": "https://www.standardmedia.co.ke/article/2001563841/commander-sebo-suspected-chief-goon-at-the-centre-of-multiple-criminal-investigations-enjoying-warmth-from-murkomen",
-      "error": "HTTP Error 522: <none>"
-    },
-    {
-      "source": "Sky News (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR20tMGtxQk1LLW83S2J0ZDNEbXI5X1Q0ajB5amF5dmlaOGtmdngxa1FJUzBEUFlXV3pGSXVLOHNjdk5kT25hcEZQcWNnRl85c2VCWXA4bGdxZmNudnktYWpZMnNMYTg5a0V4YThtM1ozMVpCOHpiZ0tfSjB0ZHUxcUtMMzRNckFtRDhaQVYyTHIxcFJUQmt6TmZydGZpQQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Independent (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSk1saTV3LTYwMjNSamZBQXFFZm5kdHdVeTFqQlZwdlg2S3RZRk91WW95bjQ3aUJmLS0ySDhOeURHbGc2bXRlRW1TaG9DVmlvZGJIZDFUaTFGWUxvY0Z3RFUyZDdfQThOVnd4eXhUMUVWaGNuS1hKMi1lZ05Tbk5kMGZJbGlJdHhmSG8tcGZ4VkZoVXlteWt6T0ZZaGI?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Standard Kenya Business",
-      "url": "https://www.standardmedia.co.ke/business/article/2001563834/m-pesa-bets-on-credit-investments-and-global-payments-to-unlock-growth",
-      "error": "The read operation timed out"
-    },
-    {
-      "source": "Bloomberg (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0ZIaDJWdThUTTYteDlFLUpGZlVQSXR2THlPRkw5RFBHTW9HcVRkUm16X3lCWTdXc3ZSWDFKUWhzTHZNTVc2LUkzTHNwaVdIOFFRZDhEbDBkbG83cEg5NWlnUjlqUnl1OUhpbEFqUnZ5WEZsUU9ka3ZsVFhPaFpwSG11RWFzbXRIQVoxV3FRazlsdXJDMXNaR2dQV2pwX1dLVVBnbWZYeHVnY3Jy?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Bloomberg (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkJwUW93S0NuS0RBSHpEYkZNdVFpcDBJNU9ZQjVEczYwUHJwZDNKUXI4ZHdoZjM5ZlkwcDJScWxNTEZiNVBLeElCNzRLZ0NleHN0MkNseERqamYwM0VEajQxQi1EV3l2RjRBWURKTko2N1NYbk9kdjR0Ml9yNTNva2o1dHdwNUZ5UWNuY2lyOEZWUm00RDZyazFYU2Q?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Bloomberg (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0ZTV0RjSGpaRzh1SlRNYkdNM1VOMnNfNEhwXzROZVBJMlBvMVlyU2h4cE9RcGMyUEpBa1BXQ3R6ajZmeE05dXFYSHhlRmpBWUNZZUtvMDhGVndNbXp4ZnMydGx3bURETmFkS1BVX29zOG5kQ0lYTy1JZ2lCa2hQal9TZWpPaWZ3cXVDeXNnN0RnX3FZUzI0RGloc2tRc0lvVXktUWc1NTFNQXc1UUozNW5DWQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Bloomberg (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0lzajNrOHl4bTNWcHh5THNONUZCcEFGVjFNTFlqU1lPT3VUbC13Y2FkdGhnbE1BN0NXVEdqZ3RubDdzX0ZzWEk0LXNlT3o2ZVBfV3ZhVk1IejhHRUxrSDBvYjVQSHUtYXRzQnV6WUx4Nkp0MTQ1NVp3akRidGx5RjBqOE4yTjJpdFl3bHlVUGVQdGtFOS01QkNXZUVGZTJnNUE?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Verge (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DLTI1eTFYMjF4THM3UVh6RVYtR25NdlFLZHoySmxCcGtmZDcyMTVtTUxVWTdCTHVNWDJmRHdnYUhuQ1hVUmx2VEc3NkdvMTNUZkxYcEJiQ3VxSlBMcnRtb1pZUmJMamtPTkZaaXdkNzlDb1V6dHZNaHNVUjEzaXM?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The New Yorker (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYV9NOGRNTnp2R1BZaEhqQmpGMExWVG1pY0YxcmhORlRzb09ob25QRXJUdHo0aHFMVmpkVGVNdE5lUE5lTUlnaW54SVpsTEk0Y3BLS3ZvbjBpb3ZBUjRTdXV1QTI3aTVleG11emVUTS1QWmpCNGZMeWNIa2JfUUR2WHNR?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Vox (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQXpkd1BXRGREQ0tqVkFRZ0V4VW9ZUVJuX3k5TVFkM2JibDlOSjhOTmliWlRXeEpJMXhkRlVDU1ZWTFlULWgyaV90aGhUaVRkR2d5NjB6OC1jRXNYQ2ZZNExCWUIxbUpidmhoOWxaZ00ybmQtaW5pQm5LUmYyUU9kdDJmOGZXbGhham9N?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Newsweek (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEQ0aE9GYnRNcHNEVmlUV1F6eWw5eEFISHZZVUxoWU16aHJ1TldMTWNqcXlUdVB6UUhwcWtyUGNHOW5HMWxGbjh0YVctN3NuYjdfX3phbE5GODVZQjExdml6V3VJZ1F1bmQzaWFmZndCb0RSeHFqVFUwR1NiRkJXZVUxTmlfamlUdkFqeWxReXZkWTlpQkRzT0NRQUlnakxOa0YxTTdhaWtMUQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "ZDNET (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVViU2x3R2RfOEVlNmY0dWJsUkZobFhKUnJhempmYWF2Rk1faFh5V1hUZmR1ZGdHTmV5bkhJSkhld1R3XzVwUE0yTmcxaHRacUpyWU5nZWtMX0x4bnFRakUzME42dW16NjBIU29KNmNpajBMR2tJRnZUWVhwXzBxRTZyRGU1T1RjUjU0?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Engadget (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQXhWRVVWTkpjVExMdlk1QVBfTlc3OUx5amVXM0huTThhcW9iNzhvWFNDa1J2NXloYVBxVTU2aDJvS2lTS3l0R2tWUGZXdzhwcDFjNkI3bmJGaHpsNFZrM2FzS0dCWENtR2RUVTY4b2lTSVNrbGF6LUlGRTdQNXhIdHNxT1U?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Register (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbElMUlZzT0RoY1ZWYUo3a2NfcWE1ZGZJdFRyTEZCVTdHWlp3QWkzN1B5YUpJOFBLN1puZE41dWtnVTM1VXJ5bzdidTdjbkhWWlpBVm15ME02cXpEaE82NzUzYUNWTVphVXFfaDlmUzM4Zkd3Z0dzamFCaFpxYWl4YVo4OElmNGZJTUVqUVkxSl93S2JfOUdoWDhTaHRGRXlpalJ6RFNDZjFNeVB1T3dMOGhvSXYxaFRpcHNnb1g5cTNIUWR3WDJnTWQwWQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "New Scientist (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDNWaEJUd0w4UzhCa1htSUJUOXNxUkZuSGc0Y0dPR1BxN010WGZVOXNtaGw4UFlSSVpzSXRpaVVXSllCZFdsaGdHWDBWZ1hmTjB2NVNkOTV1OVd5UEd3dEwwYXltNXd0SFBoRkVZRDlYV1VLTUJVRFVsM1UzWkxzM1B1dWZ3TUlDM0I1ZVVxSE40UFhmYnhvVUp1QUVNcEJaOVFLVm5DNElobkdG?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Scientific American (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjVOVUhhY2ZKN2F3bjI0ZW5HUWtkSjU5WEVCVnlxRnN6Y1lESEFvRVlpVmJURHdqVUlrM0R2UzRqaEUtczNEdFVkdWNZTEgtWnhydldSb1ZsWGtZdzk3QmRlNFBxOTN6enJMTzdjbElBdzZNdldSZTZJQ094aXpHRFFXOUg1S29KMGVuaE1oYVJ3bEs0Y0ZWSmwzWU5BOUlqRjNjQUZ6V18wdXpPVDhKeQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Science (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UFU1UXk0a1FyemdNc3U4RVo2MTlQdEd4cnkySTVSNEFTWjBWZk1zOFZ3U3pXbTAwaDFUUm5RUExIc1NrbjRyMEEwemV2UW53VUJBYUM3TDNNXzJmWE00SQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Science (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfOUUtTTg1ZnFrVlRmUkhEVHdRaUtSUk5vZl9rekJCdGoxdUR2MHdkWnFZc2lwMmNySGhMMXkyaV9WcmhjanVudnJqVUltUk9IYlpET1hqeVRaaWwwRDVSbzZmaUtQUQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Al Jazeera (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVwZmM4aF9UR1dPZjVPVkNBTS1GaGtJQlZ6dHlaS0lnSjJtR3ZENmh0T0ZQaTYwbHhUZjFmWW5Ha0dUUU54MF9pdVBib050T3RON1NDbEkxQnpDZGJaUHcxbTN1Y290cTJTYVhra1M3WWROZWMyTzFGcE9Nbkk2S3V6WHVmdEZsUVhnQUEtOWs0OG9MMkFQVTVuV05WQjNmSENtUG9pZDlzR2s10gGyAUFVX3lxTE9Xd0d1ZWdqejVpNkgxNkU0dE1WX0p0VU9QOVRGWW90eXFCZGI2T0xVR19manVjM1NTT3d2MjJQU1hWUElwM3Y2dm1hemp0T19CNjVuNTBNcUZZYmFOVHVYazYtenBFRnNGTENuOEQ3ZUZjVmZrWlFScE94N254MDJqZ0UxUGcyYk5IMlBRQTFfaU5nbWctTWFiN3FodVpEeWJhTGc4cjhUbkZtaTZrOWQ5c0E?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Euronews (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUDJ2X2hHaFBITHVmUjNTX2dSS01pc2pLQjdaR2FXakc2eVlKMlYxSmxKNG5VWjhtbEprMGs5UnAzSDNXRGl6NnhSV0JkS3lPS0s3UktXQktvUDA1OEkwOVZTZ0ViY2RmTm9Sck91dUNaZ3g0UTZ1cFJTMDZDY0RPanYwZlo2ZjVZckVVeWctMC10YmJEbEFqdVBUZ0lhcEpQQS1fNWhxcGZPXzFrMVpuVw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Euronews (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDA4VVBRTnE0TWxpNkNrSFR2OHBkYnZPUTltSGNDbGYwRVlGeC1HT01HTXJFWDFxS0RCR1NkWVgyeEJaMlZzMzN4SFhxT0VBZWZxU1dZRnZ0WERRZVpScWd1SzdHWUVGdzl3dkdVS0lmMDFaUnJqZHVGdXZaRndCWmhzVDRQUEIyYzg3cEJiQS0wWHJIYU8xcU9ENmNmaDNTckl2YnN2MUo3Tk5ROGFUSUpkcw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "La Repubblica (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVU9ubFhoem01YWlYWkpwSENqdXBEb1AzeGNxYjZyeDlXUDRLXzlmVFpBUktocjAzbXlwaTA3Zmh0d2dERW9jV3A2eTVCdWQyWHVaOVV1OEJBTUhHU1B5d2xIRG52TnBhbHRuWlNNNjltSzhuWDNrdjhQcV9hVTBUUUxuSks4bTJXVXZHXzVtX2h3WllmRC1hX2tQaV9na1pMVkJnaXBpdm5fNHJRWmxCcXplem5JX0diTkdZR2NOQkdQWlZ0V0pEcjdPSGxLS2hzNnZveVZGOWZHaVRoQW91TTJaUXAxc2dOQmFzbEFB?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Il Sole 24 Ore (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nQ0x3WEhSU3R5TU9JVlZndWt6elJlZU9ncjYzdlEzY1gzYmp3d2dkTTF0N1BrYUxJWC14aGVFeUhLZ205NTRIODl4MWxEZHhLVlR1dmphM1VzblF3XzZPRA?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "La Repubblica (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQUdpcExfa29vOGlwUUl4VGtQS25la0UwNnI4THB4TG11SldISVNUQUJxUC0tWHM2MmFCaHpUZXkzM2JxSXdsRWt5ZFE0R1FUeFpETTAxX0UxbWgyUnQyQVBqb1RjTHJfbVNjRVF2d3UzZTBvZ2U1QTFsNHNjOG5NcmJVWEdmOS1tZkFEeDNxTktfbTBlSjJEYWtzY0ctRVBSbTRqYUNLc2c5cUNIOEZ0VHFJWGlrSkduZFlCQ2ZXdU44Um4tLUszNkxxQVJMa2FHVC0wRXhmcWQ4c0xEV21ZcndRMHlWR3laWU9xYlVaQTB2N05VNlcxSndHRHRQSFBMbGlNRURR?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "ANSA (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPak5LQUpqQVF4bktZRWQ4Yjd1QnVUUngtUTA5SkYtaEEzdG40a1h0VGliU2poMEEwRDhjVmlrSUw2Yi01cUVkZ3dMWURSa0twNGhnOGwzUkd0ZkJ6c2dPcFE2YVJXMW5vbGlSUS1SVENlc2FSY2JLdklIUkEtSWl3QnlIRGpWRGhjS3FlSDBjSWJ0cjVrdXZBRzJaOVVVR1lRZGE1SEdKbi16WlhkckRxUVdxVkszZE9QTjZZNXBTVnZLVG9ZMFAzalRnV0p5bTJQbFQxYWxEdHRFUi1zZnhfeE9KTFFOa1ZtMVF4bklEWdIB9AFBVV95cUxOYXV2Ym9tWW5WY0ZaZDVWNC1JdGNyVk13bmdBT3JXY2xCQkw1WnUtY1hVVnlnekh5NFI0NEhuM0hFU2szNWlyeFhBQmo0bDdwVDBXWUk1SUdQUlZtV3FkS21WdnJUMjNNT3cxbkwxUWVRTkVkdmNzTUQ3T3Rva1UtTlVuSkZyMEttRm5uMzlwdk9oMzBWci1Jb1hVNTlIUDdQUWNnUTZYRVEtN18xaDduQXVWdXdMYW9sY2NrRGlIT2d2anpGU1ZaZGtzVnVxSTcyUW1tc01CM1VITi1WelI1SmFVQldUbWQzb2VhX2pkY3R0RFM0?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "ANSA (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPRWhOQXUwaktja1FhOXYwVXEyQVdKZVZ6TndsZWluUXc5eDFaU0QyRTdKaFgxRG53bXJ2UVFtV1BqZUZJSFVpUkFweVlzUkcxZ1phcUtVMnd3M0RrVFdwTC0xVVNxeEQwTTBJUVEtVVZSUGNhbUUtRjA5YS1MWjc2bXFsTkpMSGdyLVdqZDhkb0xneFRndjBIckRUNUs0MkgyWXFtaEc2Uk5ZQy04UGw1ekZFRHgzemplRXZFY25PQ05yOGdzcVllU2VEdGZaVGtORk9WcVBYNHBYVWJaT1dkZGhZTlBFWWlHOUw4NEtUWWRIMkR0d2c0anFfdzFPSGtHdTVxZ1NoNG1IeDVU0gGSAkFVX3lxTFB5QXJHQlgwZWlPaGc4WTdsbVV6dlZxV0QyQWJLMkdzSUtEeFUzQkZMbzJMTUk4YnpKVzk4ZFM5dHhMZDFudW9tekNzMGVQVjR2S1BBdjd6dXFpdVF1eG43czdCbndzTERsRnp3aDB5UVFwa1hIYXNGRk51MThJYWdiWUNXai1OMTdCSm84a0p1Z29xeDRsZlFtS0VOeWxTNUhNTUlZMWRtTUMtcmNmSzZDc2JYcUVxdWlmOEl3YlE2cXpvQkJGM2s5NU9MVWl2V184U0dVZS1weUNpX2JCQ0R3aVpGRndubDF0QXVWUWd5eEhvSGxyZnRwakpYNGFZODltUXRHMFRTUXgzb2t5UF9WRUE?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Straits Times (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRm9nTkhvWmlzWjE2QmlMTjE3M3pra19CeEN2amVWakhRZWhDMWQ2eXBoZml5TjVUbHFCQnQyMXlWaGxESW16Y2w5bWtQeU5GZ01Ya3Nabkw0YVRyVEg1OHAwR01aQzBjTzVKaDl3N3l4cVJra2oxQWkzZzRRRjFhc0xqTU1jOXlvV2RLd3U4RTJRaUFGMzhoN1FqVnpiUFZFY0d5MUN6a3N2TVJKLVE1dEhEckozWFdW?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "South China Morning Post (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVTlZMEFwVWpJQkpLbkRGd3dRR0RMczhPZWhiTl9heDVkRG1LckxsZThiZXFTWDRRVVpoc2l1UlBkamRqVlRnc29wWVlsbFhQdEJPekx4UlRKT2QyVktBZnY5TmU5NmNOVXNQQWVCbnRwMVRNa09Oenp0aUJ0WkxhWjEwUndzaU9scm5yZnRpMy13VlFOSU9MSGgyWGlYakl6TUhoYlRuWVBjVW9vUUhJb2lqcjc5S0MxZ2ZWQ0pOZlM2Y2lCWEV5a1hzZzdCQk9TTlBhOHFIRHlGejlyb2Q4NXVWTnVRMmZmeTI3N3pmNC3SAfABQVVfeXFMTUZSMFJ0WlB6RTVvZFVLbFU3c0xVTDVXRTlKeHZRbDlmbWcwLXVyY1Y0LWtJQ3VhMHJUMzJQTXVraFBudWNZYjlCcjgwVWNpQzlLRWR4TGZNUmpKWWJuZTk3ZnM3YUJVT1Y4d2h6Z21pV1U5NEl3Rm5TQTN1Z2p0Q1R1cnFJSDFNRnVEdVJxYWJJWFpnM3JkcTBEdzM0RmZCMnBBbkJSMFNzOXd6Z0R6eEZlOGdOSW9ra05aNm9pZmNBUlFjdGw0TXJfX1ZUcG55RHJaWDFfYmpzX20tSkhyNnhWcDVjMXlINkxZQjZ6dUkz?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "South China Morning Post (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzdWR2ZDMGI3YWwxMTV5ekFRX3QyN3g3NlRfaTZLZmpMN1pDWF9SSTFFd1FPbXZweGJSSm1FZlY3dURtUnlZbUJUZjBGa1U3cHhBbU5Ra0QyazBUalM3VFk0Wkxab2FES0hHZXg3Yy1aUDZVbEliNnExTUUwNl9MWG5XcTlGUFNLVmNUWDRHY0JKUDNiNi13UGdYaTZDSHlBWlF3cWl6azgxME1TZWFPcV9CVzUydG9G0gG4AUFVX3lxTFAxWFRfVmZIb1pfN0txZ0Jjdi1va2dTYzRnTC1zNV9ka3NXMVhHcTVZYnVLY2M0b1IwWU5BeDFISE41SzRXa1o1cFo5ZjM1YU54RFRwMkphV2xVRHdkMkQ5R0ttRWtQSVJyTFhaOEZnNlBJOVhtN0N6VDExd2F4Y1hPYngtMnRSQmw4cWpjYmFMa0g2RXBCZ0dRUk01V05OeDRaMmE4QzV6YVpPY3F6dWZnVWpDOW9EeUk?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Indian Express (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQb2NKVkJkYWxYV2MtOF93S2dfMndhNG9vbWdPV2JqU1duNHJmR2lHTU56blA4dXFWVkE0NzJubWIzYnhTcGxENm1Kd1R3QzlQR1lTRVU5c3BTQjRkb0dxUkFlcWRRSDZiTnh0UE9BV2Z3WWgwa1QzTS13eXllaVNBVHZGQXRLQ3l4SmkxdHhzR01BQkNTQWU1S2RIbXdZQnJtem1XYVYzcFZFSjhkaEZRblQ1WmFKWUM1dWg4S3YtZlltUlJaSGZpT2hrS19lU0hYN1pGZ1pZTkZuWU1jUGllaG9mZDFneXdVUnJieFo1MUNxcm02aWlfQTY1NHY0Yk9ZQ09F0gGKAkFVX3lxTE1UVEdFcmxxY2NZWUpDM1lsRXVfWW8yNElfZ1N2dUIxNGZhbXFCZ2Y5RmpLZF8wdkVyTGc0QVV4dUpvTXB3NW9BZDlnUUpiNVZWQjNJa3plSC1CRjJzQ2xhazF6eHZjc0RCaXFFajFfTEZoaGJfb2FxMUFaeGRYVWlmQUlqZUJ6QkphN08xQ3RGbG9feTZyQXJQczNTcGNXQV9aNzhpS2tXSk44Vzl3WUhIcEVrdVZ2Q0h2SUZwTW5SSUQzdnJub0FhTG1UM2lEUm5vSHRmMU56UFdnVGgwaDZpSmxKcjQ2Q3F0bjQtT3dSekhSNlBUSGFlM29nQ0dGYVV0aWNzbkx5NWpR?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Times of India (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObXJubXFPdDktaFBVNWtObXJ5QUlQU0xNcE1jdG9QOE1PTkxXSlhBNkpzV2JHU2NVckRHbjR5dkxFczNRd1pLT3ZMSG1jQ0Z0Tm9BNjdwRVJjb18zQ3Y3Zkozb1I2WFdJUEJ6MkZxMlYtQ09yQ01nUEFqUkt5M0NfZGVWWDIwZE43ZEhLeUVXX09wUFk5Vm15d3NJT3FfZllqZXhIbkdvX25DaVp1Mjh0a2pId190aXRsblZJbjR3RWFjNTdpM2t3WTQ4YmZzNWNzOXNGY2ZtVEpUSGd5MXRZaGxKNGJFZ29LTzlHQjd1MzBtWGpfVmlKalRvS2ZheThiUFZ6SjVCX21VT3VrclZJYWpBYmNCZ1Nz0gGeAkFVX3lxTFBPcnE0amprQ3hldDEtbzNmTEx4YzFaOVozU3hzN3JrUDVKcUpmOUpOMWFPb0JvaWd2cE5PeElfNVY2SmthR3ZER1F1YkxiMUM1dk9DdUxEbWtyUThMV3FRRjJmUFJTUjFKT0h1eVg4ckVkS2R4bXgySElFN25IdzZrT0o0S2V0N2JWM0ViWk9mUU81Y25WdXFwZ29INEJIY3FiN1BIM0VDVUhxMEJ0WXE2Q2tZVUxsZTVvaTV0Q0tiMnJFbGFtcW1JWHpzSkJGd1l0SlNSV0lWZjd2djNpNFJpY042MERVZzhGbG5jYWUyaHJNc0tNcGxYWkRaX053ckNWT2swMG8zQTVGT2lrb0IyM2RPMXozWmV3T3R6cVE?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "NDTV (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaVZXdzlYTFNuSGlrWDR3Szg2T3pnaDVqZTc4U0xRRmlxVXBMdHd6ZExkdHlZMEFTU1hVeHRvUFFzLXN6TFkwZEZ0RWR4QU5NNThTUUtnZXhoOGh5aW5XUmNiWFM0aGUxOS1wMzZZOHVwb3lKSWxveVhMV2J0TkpPekNCQTY4bkJwLWVuRFdUXzRRZ0xvSXRLcmdRQ0JDQXhlSDBHaWpGZ2xoUHYwMjJIZ2pVOEhGV09NbkZDdTdINTM0WVhRYVYyYWR6LXFiaUlXc3Vla2hR?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "ABC Australia (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZS1uTlRELXFaVVZnSXVkVkxfeDc2YTdpeEh1UXl5elJtR0YzVUc0azYzOEozR093c1dxMkRDaHd5TmVqeUVIQ3FTbUFKbHRyUk1rY2hvWnV2dUt4ekdQUGFFb2R5WDhrbGFHb2s3RVprYUdOZkxxS2IwT0pnNUVSS1ZFTzMxMklKeWVHbzVyWTMyR3M3?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Daily Star Bangladesh (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQVV0UUo0dV9Zd0Jxa2wyRjRQTUlZdmJGdkVhN3ZMdmZ1RENCcTVXWWJCN0VSR2tTU1RCUGRuajNGb0NIVXNrTDVmRE1LS3hFeEN3dElLbHNpeVpjWnVoSGNOcG8yMmIwbDRSQ0I2OEVsbE50UWFQOC1uaGRrRmJEN2hLV0FIUkk2eVRUME1qeGNRU1ZCRjZTeXAxRXJIU1lIdTQw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Daily Star Bangladesh (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYnl3ZnVfZU9kMGFYU3NaRVNUMFdHS0pzWExDZ0RoQVBFM295akUyRlJodEZrX2hVRmhiUURpWjN4em5IWmdLcmxNU3pTUzRjcUt5SkVDbVNjc1R2bUFFNjBfVjBKX2FwSUJ1LWpiOHBQUVBkUFZ1SHpiM0RzNXZ1U3FKanA4NHlMbXdpWVREQXlkT3MwdXpJSXBKRlFvVUhCVG9XWWJEV21wTDZTajNYenZiRGNEdkpiVno2Mml3?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Age (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeXZXS2E5N0p3Y0M2czlwajgyYUNycVoxVmdqeFFwVHBXRUZieVNwV0NBZXE3cXV6WWNSeklGSW1tckgtSWdpNktTZXVqeV9qUWVubFIyMlZMLVZSbzd5MGJGSlNzVTg2dENvaHJna0V6RHR1WEtYWTN3WWZxcldCQmoxRzBseFA0RU1WNWlLMDh1NDhhOFJMbk9Ra01Qb016Zk56TGxIcDItRjlwZ0NpTEVoSUMtQ1FOcTMxeEdBQWZmTUdCeGN1eHNtclp1eE9fQ1RuQ3BiSTk1ajFsWGVhTVozbnF2Zw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "CTV News (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM05yMDBrQmJEa0p2dXhuYzFKakgyZm4tRy03ZkZPVlBkZDdvVGhmZ3NyLUo5QjhndzRwdl9TeV8tN3VsZG04SGpRQUV6TWxDQzRNR25DLTJoSHBPUjZOcHVqYzRYdU5mb1BBWFJYdFhUeFR6LWZtQ2VCeFBZbk1EN2NFenR4ZWhUNGJFZFdkb195bTNySGdEckdiaHAxVTRxeEpxQkNLb0owalJnRUFj?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Stuff NZ (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNktUM3U4S2E1cnhpTno3cnBMRURCTGVtNmRiR0JWREFBY1MtM0k0anNYczNzQnNWZDROa2hFbElNRzBfbzFxVG5NQnZ0WnZKaXFNOUV2eTdUU015cDl4bk55SkszMURsek42aXlMNkhfYW0zVmVGYmhtUWpYMnRyRERITEZ6N3Z1QlVON3l1UE53eXNXRjg0OThhSXAzU2JwYjJOcTZST0JCRkNTUkoyU1h4cnFabHEyTktUZQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "NZ Herald (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU28tT1FHQ0RZaUlObzR5Q0ZZbVd3ekNDb0hPQ0szX1Bya2JZLXFpZGt5dUFQQV82dmVlYzRTalYyS2l1MnRmTzRweVp4YW9JRXZGdVF1UTlGcHRhYkgtQVlKeWZTMGd2WnZSSGJkdGxYTlRkR2otLWVaOHZLSWE3NWlBYTMyY1pVd0g5VzVKQ3pNWXltS2FhaFJlTUR5c2tPeXh1RDZSTEU5cWl6ZmNGVXpzZWtEQnFDVjlDaDNQT0F0ZUd1eFM0UzR6Z25vN0prMmp1bm5GUUs4SFk?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "CBC (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVdZendRXzAzR1otVzIwQkNkbV9VWUZUSWJ2UXpjc1F6a0lxbllrRW5fU0k5dmlWeDR5X2w1dS1vVjBUQXlXajZ6OTloZEQ3MGZLRDkwMUM0Yk12TFF2czZRcmFMcDdORTRjVDZaTXpYRjNpaWY2XzdHZUlaQ0pPSFhGemlKZDdfckh0bnQ4T2x1S3BFOGRqY24wOA?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "SBS News (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU2tMWUYxdFR4dFIwbGp2T1lYUjVuejRodEFHRDhNTXg5UlJSSlc1ZmVzaENZdElHRFM5eEZub09TeVI4MExUa0FPZERGMTllbno4b2JpeGZPR1BWUk1qV0dnaUxQTDB3cjdBR1pfeTltazd5amNHUEV1aDZPbGF5YW41VmpMTEtpU2o4UWZfRmtqVlJvVFJGM0JXci00ZHdfaDJrSmh6eWRNOEd0VkdjZg?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "RNZ (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYlRKSFRIRm1rNG9sWVpUbmxCUENuUUJwOVpGNUZDSk5jT3hlNWRwdmotRnpRSTQyR0lhQjJ3Q2RyQTBlYlBNZU0yUHNrUVFJVThETWhSejF6eDRDcGY0MWJySC1HZHVtNS1WOWpfNjZBaEFiZ2hkVmFqQldaOGpmTXd4cDFTWVlnek91WlpPdE4?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Global News Canada (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXdMOEVpc0gtY1dobGtxYmpfTFVIbjM0NmF5QVJRQ2NCNkxjWFFYOEIwdGpxaGxIYVZJc1hGSlNnUU0xdGVoQnlPNmFQR3V2aTNMNm9ERy1HR2xkUGd5cDYxeWY0RDhZcHNXU0xZNGRJQ2VUbThveERSSUxpQ3ZCMnJzMkhvOTBEV29JUEQtSmJ3Y0Rw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "RNZ (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1Z6MWJRT3hVOXJIX0wzVnhsNmkyVktZX2hvRUNkUjdlWEh1MGxOWWpZazFWTmpTcVdwVEg3UnhiQUdSZTU0Y0hKUGJGc0RhZnFSc1YyaHJDcmdKNVM2N3p3dVhPaEthbDREYTdGLWRKcGpNZTVXUTVVWmZMdmdPZW8xaldFdFAtY2wydTVra2dYNkVUY0lWcFFpSWs0eGd4SEhabmJibmROZm1XdkNiT0VhcDItSGJiemVMQTUxY1VKMWxqSUE?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "RNZ (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVnkzOVY0ZGhBR1UyaGZXR0h3UVJrUHBGTllSMXFDUGV2SklLSm9jdFg5M1ZXVFpxQU0xU19Ha0xCUXhZdEcyVWZZejJ2Umk2N2NzT3Q5eEtaUVV0eHdQSkx6RDZRUXpTMktJMm1lbGR4alF2Zy0xQ3pGdWNRcUswWXZUNWxkQjk3VWI2WlFTQ05FZENieVFNbUhiWUY3SUs2QVdzS1NQUHpqRlRrLTVUV1dEOTRfNGQ4M1FUY0xZVXc5UnlrMnk5ZQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Toronto Star (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ0d4SzJWdWw4T3B6eS1EeVgwSk1nc1IzbGJRSnRPQjJTUDBjaG4xOFJsaU9ZeWxFN0ViWXd6MXVXYW1jUVU1cldqQVdKTUE3MDBJNS1lREJYUi1EaEJMTE15SzFGSHdIeTFvZDBEVWl2VThScmh0WF9CQkJfZFlTVGVMNVNJU1ZON1l4ZXBjM3p2N1NUS2JYZ3d6UU5uN2xhcy1xeFZXeVdReGZoSURNN3JaaGgzUVAtTVItRF81UjJJVkN5SjIyRjBCRlZaZmVMTnNOS1BNZllqMGpKQUE?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Globe and Mail (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQanQ4OUdQWTBZRFVyTFRGS3JuNlZHOXE3b0lBdml1anVQaFVrcXlRNVdoRTlKQXZZZ0kxZTR3NkItcUlVOEZLbmJYQ2NtZlhJZlVWY1V2NmR5NUxiemVpS01JMUNBRUN1dzNPeEY5bHh6QWZ0eGZhdHZ5cV9xaEdnVmNUSEhkVnJCcEFHa29zNEo?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Canadian Press (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR0dDeVRLX0tNc2p0ZFQxMXdjbW1YZWphOXJDNmh6WElBNDBRMFdva19FY05oSlY1LW5vVGwxNWpkUnlHVG1YMGlhV0ZLVWZBNlJHQW1Zallzb3VIRkxjN1RwMGs1dnQ5eDhwN1BPM0ZZb1dqWmVuTzFQQ051c0tmTFlGM3BTSmhJWWZ4ZlBCcll5WHBIeDRYWlhzdnM0TXc0WXh6dklSYUNjV08yNUtaNXZIcXFCMDBQRWxnSTdYaGhZTG5ER3ZjY3A3ckxXM0ZFZk81NVNKcmRCVkx5RG51MXZfZTNyWWJObkJzODI0YmFCS3NQMVFrWkRVTDI3SWQ1?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Mail & Guardian (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1VPNjN6X0w4cDJiLThvUXI2c3dnamdkS3IzM1gtb3VwMzZ3WUZ5UW5OZXFEX0JENEhPbUludmV4VjBkYXk0Q29USEVvMkJnX2hRbDJ5dXhRUHJXTTFPY05yN3M1LXUtQjRpNFJ3YTRENy0xZWJIcEl0SHA2WG41Mkp5X2dDOVNXZFE?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "AllAfrica (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxQVlDWVpQLWM5b0dPYmlZYU14VFJmNVh5dGsyb1BkTFE2SUpDYzFNSlZ0OWhlYVY0MTd0M01VWGcxZ1ctQ3dYQVZpTi1QMVRFTEJnUVFYVkhSM3M?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Canadian Press (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMDF6UC1YSHhZM0xKbkR1OFl2eFRDOFMzM3lsekdfaWNSQ3IwSlM1ZmFjQjRDc2hQX20zQlZqUFpWZlA5bWQyOVRqREtjY1piZEd6bVRUYUtpenl1U0JydmhVUGpTa3NHb1hFMURzR1B3SzB5NjFDR2JiTUYtcG9qTi1xZFd1UEJBSjFOUGFCSjgwSS1KOUFuY2JYSzRMTkQwLXg3cXhIRXA0MHJ4SVNLRVZROGQtVWpHRmtWaTNPdGlHWDNzNlRzOXFVUURwYzh0OWtqMEo3YUhTTDBxRHpkUnE5T19NNE00bEpUci0yNmRRcEpjbUxWWE50cnQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Emol (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZaFdNQ1NJcVNzUzdWaVpseUQ5QkdhZDFzM2k1MER6eV9ieWd1WjA3cWpaQ1BnSDZ5VVp0eEFGUTRDMEt2OEJwNkk1ZG56MThfUjlUUUpuVDkwTlhvTFNsc251MFE4SjQwSmthanFxQ2FocVBu?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "AllAfrica (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QeFIzNjViSUVMNXhCaVRYUEg5SkwzNHZhYmVyR2o2dkNJTHk5RnlWVFRJbzBLUTZ3WFVFZFhDUlNkQ3p6STBrRWZHZWM5alROLThEd2E1ckgyZHM?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Citizen Tanzania (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQmhLaW1hamRMUmlVc3BSNVhMc3d4azJrUWJnMF9lWTBFUDROWVh5WTZRR3JpZ2IxVjZsV2hkOFFyUTBWZWZ3NUI3OWY5UnRXdW9kc2FlLWk0Y0VKcTBONjhfWnppcS13Y2xjcWFxOG5TZnZ2cDRoRmxPSmVzUVNRRFlldURZTlExV1M5WkZPOEFKRndjYnBJU1RnYm4zYi1sbW5YcE03Y3JaOXdsdEdZ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The New Arab (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45anZ6WUhlZm03dnBPTjdSb3JQbVVVYm5zWW13a2xUa0hiOUI1NElXZTBUZjNheWNTZDhKblhrYnhudVVHODJUaFNiQldVYi1uWnpXVzlXSnEtNkxZMmRLdnVLR2pfNi1DZkQtZjFFcWRWaVlQR2JlLWdfMlhHQ3PSAYQBQVVfeXFMT3pMTF9aU3g4MkxGeFZZZ2tIUER5QVBjS3NaWjBVNlcyZ0RSY0NwWkI3eE52c0w0X3BIS3JMSTRCVVJ6LVBQZmJXMHNmSm04dU0zZ1JXMWEzdzc3RWdRTW9ZYXZUM0NKME5JeG9UT3lKTVBQcFFnWlhYZ1A2ZU5udFdlUlly?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Guardian Nigeria (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdkJOVTEzU01pTUhtM3RfWG1wYV9CVDVuWnR2QUhiaHlIb0VsRWV3MFZnSmh2UXdOSEg4M1lNMVdoOWhadVl4NG9aLU9SUThVM3M4SGp2NU1EWXNIZlNwLW1KVkxwaHM5WlJPZUhXVnhwMzZrOV95eFc5dVRjVFMycC1n?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Guardian Nigeria (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUG5VTV9kMmJWNzFzaDFmclZITEtscFpaNVU5VEZvZ1ZDNTRhd2FuOGh5WFJqNTVBN3VFSVp4VHgxOHZOYXlkTzRJVVVBajRxMENGZzJBUjRYSnFVWEdpcWx0ZWJZSkJRa05WelBEeUZsS01vM1NfWXRudzIxNDVsanhB?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Gulf News (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbF9hNERkRWtHbkNqVllQYmJObnFFVXB1dUdCXzJFX0JES2YwVm04eV9sd1U2eVpfWTZ4UnZmdTIwaklSWGFVRDFIQk9aa3pheUZKQTFoeF80WUloaElKaWJBOTczTEVUbEVOMXlwT3AtVzlteURialpfV1d2c1RWMGVPSlN1bTFscmt5V1hUQV9PaWd1YS1hMVZ3NjVJaWZTdDQycWpCX3QwdGY5TXBvNXBwZTJpSHpyendOdWd6azXSAdMBQVVfeXFMTU1rUkpCR09IV04zaXVHb1dwSEZQaVdQU0hWbGl1bHNyNl85RHZDbzVoV3ZUajRPeFhKYjdOTzVlU0RpU1dCQWNuNm1TUzgyUDhiR3lkLVdFVGVkSFdSaHpNTENqZUlYSHhjRjlyd0NmTEloSDhMLWFXbEt3VkZfR0xUazE0OGlQSlhvZl9jbVZRbVNFWExfNmV2X2ZqclJiaVVwczRyVjRuZXA3TUwyWU1OV2ZvVFA0QjIzN0RhM2xwakZwZWU5QmVlbHQ2eTYxTUo4VQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Anadolu Agency (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSHpqeDRiU0RFamFmZGtmNW9xV0lFelpURlFfRTAxdXA5Z1VNVHoyXzRaaDNKc05XZzBxX2RISFV5VV9TZFJ1VkNzVk9XUzRIY1pSZU5fSWQxVDJ3MTJPX013cFlaTUJ3T3hoTjFWdU9PRHBQX1hBOWFYYUd0UlJVdmRFWS1ieWJ6djNzc0doUEhyaW1mVWpRUkhfREVabkFpZTFjeWdDY010aFdwZFJwZWhCVFBTV2I0T25Zc29uSWxZdEJKNXd0NA?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPTWN6ZUI4bl9mUEdFMUFiZEV4Z1RvU1Q0SHA1Qno5eklPWG9yd2xENC1CZXJ6dS1kY0ZobklzaG90WkpqWHBKRHFJdFhUYTNuZXJOUXF2YVZEWHRhTzBMWlNtMmt1UU5meVB4alpUSVZOaTBTaXRxdl9FQnZ4TWw0dm9ZVExyOThVdl9WcmtxcFJzbEozZWFhNloxdENCVzJrZWhQdUZwaXhvU0pwVVExZVNmbzBZSF9FMjBWeUEzQ0dQd2hNQUZPWENBVTJ6WXdJMVNzZktsQUtta0E3c0RsSzMyNURicS0zSUxsMHF2QnVWdUF0SkViSlhJVEpjN3ZlZGJiX3hXSnE0VEpmd2FQMXRJWVc0allLMjZrbC1YUk9mYUs0a2VlX1ZLdW4zUHdURS1qWDVpWkRNcFJuT0d4QnFZaXcyXzFTZGF3VzVkVjJCQ2dsako2VVBKdzREU1E?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQRi1nbk9OLS1yM2ZDck1pUEZRc21xeWZfYXhLYmR6c0lUY3lwUUtaRXVRWkhtNFNjeTFXNU9wbTNSbDRacDFSb2VGdU1lSFNJUk9HQVI1WG1UemMyZWUxbmV2b3V2NTVtVmdZMVNraE1qTm5PWXZhRUZlMnkyenZPUGpEckpHazFTUEgybXJ6M0VKWmJWblhBWlV5OTZMbFZncFgwSG80M1h0dFZZLWhaYktpVGVwOE9kYlcwMEphMjNnTE1lakZpSjJ2MUVKUjlaZUxUOFpkMkwwM3pEZGR0MzV0bXhabXk3LVhhRzBoRFQwbmViX09IcGxvdEVDUXlLVFFGbFl1N3BPRl9oZ3c0UXRkVldFRVdNWlZ4cUVQRHV1N05hbmM4SzJDdlNtbzZwcHV5OS1tZUFpT0U1MkpkTlhGYlludEREc3IxUTV6Qks5N0t5R09wYnVTblJ0RUV3T1BTX01kZzF6ajl5YUhQNDBwdVVwbE5mdTRlVFRLWXFzRVFsXzNtYkpZRUhYMkRJb2FGX2JQZ1lJaVM1MG85VWExQzE1a2MxbjBMVFU1Sm9rbURLeWZocw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNWDJQQkM0Z1hIMnE0N1psb280a3QxSU85NUFrbGNJc01ac1FHTzkwdFJnRVZLVWdVUWtkNTJWVDljWWJLb0NKcjkwMXM1cW1iQU1lampldUNGN2htUHpOdGRjRTdyQ3dsYkFTWGxkVlBmR183a0ZoaHVMZGdWZjlxUU5XTjlQVk1fckE3Tm45cGpzSUNFMnpNbFBlTjllSjBxVk00UHZ6OFFzRGhJdFFCRS02UHpMY1M3S3BTRWtNR2dhMGd3WnNrekt4WWxvRUZfRU82U0JGTzA1MnJ2cmJybEZjblNqcWVLU1llQnp6TTZJUFlrcFI0Q1lqZnMyYnF0X2hpTkQ1dFpGNVZCYVFRdlloVUplVEoxeTJSb21ZaGt3a0R3dElyZ0F4ZUcwaEVOVmhsY2NDTV9taUZIbEU4NkY0TEFVdzVvM2E5cUpRbkRnX0JaOHhXakdnVFdveGtaUTViaS1kNWd6eVNBQmtEY1ppNW5fX0hMdWJPM19fdE1lNkl5cmUtWHRORjBqUUNIcUE?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOZ1MzLVYtNzVjekVNSnJrNXk2TGFuU3ZxNERMbUhIdmNjRXIxekc1ZEZ1Y3FHRDB6SHh5ai16U0RTd3A2VzhzcW5xRmFZQ1Vrc3ZBR3YxUXpJd0NqX3Rkdk5Hck1JX3dPdWJ3dWZoY3hRcmd4a2VzbkdTbDdLeTdXTy1sRHhNbGt3VDg5R0tySUNmM0FrSGJuSVQ2OFBxNy1kNEZWYjFGa2h0NGozZENseVVqVG9WUGZHalh1MW45b0QwTTVSV0pzRUNydnFvOGd1eGMwVjNscExLOExfSkNPRUNCWjg0UktCUE1WSmVXdzl4VlN1bDJLRC1DbkJmTlU0aFlUaE42azhNYThTY3lwVnZHQWRzMTUycW9leXBzdFZNYmp3VWZxQnpnYWVQNjItNldFbFozdmQtcnNscTZSZklFbE9BTjVlZWVUWkFaRTVTTC1TOW5HQlA5MUxpR0pSN2hXWFpobzE5YnRrU3JTODUwOUZQaVhaMXBjcFlWNFF2ZEg0Zi1lVGtDbXFtTnBLR3NJN1NjWGl1WFNSY1E4eTBiTXA?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Local Germany (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnRmOVY3dFBVMVRETWJyekNuRzdEaFlLMjZWUG5MOTdRY1ZKejlOZDhoNm5RR0RqN3ZZRFhCTWh3bDFUV2oxUjFjOGVZOWtUbE52eUxpNmhNQ2RIYWtWc2RsQWV0bHpqdWFoRGdLeHdIbGUxU1JndEFqcXVrYnp6eXVQaTROcVJLNzZ3YW1wWndTempUQnExc0tvVQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Conversation (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbkgxMnBlNkFhNXdObmVPdUozTmlJZUNNQl81NEJEb0JLUTU3OW14UVoxRTZqbloyMTBjSjJhLWp3dk1LTVl4UTF0LXFEQmM3TGVublN4T25iXzFqWS1PNnJGXzJWY0tTZG5Ya1o2WFBySFVPM2lyZDZJWDdRaDdETklhLUdmbzRhUWZkclVRSUtiUlhrS2lqbHBFR0VKSTJHejhtRUZYdno4azNMQ29OY0dCR0l1WTl4YjhwUU95ZFRYSXRNTFBRUWJ1YkxvbjNBNTFFOUxLMVZ1elFsQll2em5LN0JOZFc1N0ktLWRjRHg4TDVpVGJlbTFLRkgyakJfTlhNblJR?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Conversation (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWnA2ZWVMU3llYUpuejFIbnV1bGJ4QXQ4cHl2YUFVX0wyaXpIMUN4NFA2QXdxSmx5S2ZuR2pMMzJqYjJkbm1XTnBZMGo4T0s3Y3F4RFBaZFR0cjJid1hUMkoyWE43VElzc2plOS1NaFBXLTlHTnRCbTFWRUJUZV9pZjZ1LW5IQ0NoZU1RVGVWTGZWYUxUVEQ0a1pVaTNZZG55T2JFYUJHbWt6QkQ2TmRGaF9Daw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Daily Beast (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemhJSEpXb2xKWjYzcDlaQS1JWmpua0hkVXItTGVvaGhNQnNiLU96R3ZJcmhxcHZpNUFCd0NIZXJnR0xGSHotbGw2RGZyYzhpYmxVdnlldGpLVncwU1dFZ2JtVE43TWQ0eHFkLUxfWFNqSjRfdExNZ0FRNWtaN3hLTFRHaDl1WlA2UUFWT3liRU44TWNvUDVHMjl3?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Military.com (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pWTc3ZHcwNHlEVkRad2ZIa3pYWWZQZmJUclljMkNaMkRCOHNKTnJNelBLZVcyT0hHYjA4S3JvTmc5VG1TNHBuN0pmOS1UcG8yTVZ1ZFp1OENucmZWbW5naHEyNA?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "BBC Sport (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sVEZtcHEwUzNFeWpISDZDcG4tYWhtLWhmZ204MzR0TXZuT01jT2VTV1gxUHpndHFZWFR1NHVxWnpZbzN2R2xsOTd3Y000RlBreVBpWVNYT0l5VWR6ZDZnT2F6ZWsxSTA?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "BBC Sport (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3Q1NBUFdxTjd2RUtkbWUyVl9ZSWN5RkRMaVhrQm10SWl1MkxUei1LTVJLUlh4LUs0cmhzc3ZhekwtWE9MMS11QnpoVzNIRG1zQXNNbmxMTUV4S0R5UWNGa3ExLXlDZHdr?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "ESPN (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdG53aUotMTczME5KVkxKTFpjckpvMkZTZlBXMHB5V1FyNThwbHB2czlqb2d5dzIxUHUzRVd3YjZGTm5ZWTdrUkIzY1FIQXVQZEF0U1VnSTFQdzBzNktrQ2ZRTzVnY1JDODhJcmVFRHh5VFRuQmtTd1NkRHpISF81Ul83Nm01OVVvcjdWZ0tUbjRBQjBjelQyM1ljbVJGOUxlNm5ZYlVGdw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Goal (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdXFIUUhlSVdxTnZ4Z1BiLVNsb2lTaTkzQmRQWmdJaHRSR2h0ODFhVXhkT3ozcnhGbUpvZFltSVJJQWFhV3pfMG9wQWZRNnRfd3FTQ1lNU3ZpdW5MY3F4OTF2ZXlXcmtRSnpEeFg1MXlpRzhEdzF3NFUza0ZtSWRvOXlzUnIxbDIwaFpWRklNZEgzUnBjN3A0SmgyOVh1Tm1lbnpGY191cm1XYzlJNERTUjJqQ2ZjcTMteWlrY19zZFoxX3B0YkZFag?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Medscape (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTF9aMmpsSHVRZ29ralc4VTd4OHkxMlhaQnlkT0JSdGhGOWdOQzVGTlFEeGtRcHJXbWhqcXdwTUM0bHdNVFhoTzN6LXNGZGpIY2hhbVVhYUExRFNhaHh6X2kyZGQtbVBRR1QyYzFiUklKeUk3Z044eW95Vi1KU0FGQVd4OS1CWVk?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Sports Illustrated (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU3o0Q1pYRmdidHR5Y3pDUWJFX0lrWU95OVkySXV6NWFJLWxITW1SWGpFQ2sxVldJUF9LaVFlS0J4OUZBZDV5RnpLcHhyVzBOcXFRR1hKZ2lOZlZTZ3JuTXZrSjhTQWF2WGpibzczelZFcjdOUmxRN2VJbVB3R0NETHNhV1JNTDRZQmcxdUhwdWFrTzRLZjBGNXQtRUM?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Sports Illustrated (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN2NGdTd3bmFNQ1ZhdjZKYmRYQmhqUGw0Y0hfSWlCU0wyWnItTTc0NFM2Ul93OTFoRmUwZHdXczBnLUFfTTRHa1E1bUZRMlJxSzVtRDVrbm5Sd3dhbkJOdHM1SWlWZTFwQjJpSFhRLV9yNXhmbm1lbnZ1UFl2TjE2bDVEWXlmME41ekRXYU1WVmxYZkJGVVA2dm53bUV4cHVlOFdwMFUxUWdJSGph?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Sports Illustrated (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOF9xVkwwbHVDb2swblcxVWc1ZzZGNGc1c1U4bmRZdVBKcUl2OEJLSGxjcHVrTFR6WUZQZVpwRU9DM3Axel9OMjRxZ3lZN0ZjNERPcEhkekFOWmFZWTBUUDR0ZHdpU09KVjMxSWp0SHNXUmxnRXE1ODdVSEMtbHNQZGxEMHNIUmdDdDE1bmo4Q0YtTkY1bXhxUWVoUHhUalo4amZV?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Sports Illustrated (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSkVra3VyZ21FbC1pSGo3LWI3QmRWTXZuYi1TT0dwRkNJR3Rpd2FiREJwRjY3NVVWcTJsZ29HM0l0THpLSzg1WDF2cldEeXp6R3p4d2VjWk45NkU2MVpDWlduVzFETGNYTVFvU3JrNGQwT3JmWDdUSTNnOHNnVTNzMldtSDZjdzZTdzA2eGtuZF9oRzFGcHcxOUI2Tk9hdjB2SjRWUlV1d1NJYkJtQld2YkJYWUZsZExtQTRfblBueFFzeGc?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "TechRadar (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHBLT1JWQnUxc2l4aFJiN19STWNoV1RfM1c3Qkl2U2FzMjNSaHlaUlhzYTBRMkN3ZnRJQk1DU3pCbUlvTWdwTGw1ak5sc01mSVVsa0F5UDlKOVY4a1VOektTdWhaalVCd05pdnV6UFBmelVERzZzbm1YRWpCYjRSTFJzV3YtUnd6OENqV0FJNkV6NDluZzBFV0NTUkYzdDZfeGMtNklrSERNbjYxbk5qOHl3bW5mNkM2clpnTDJOVVZiMmQ4Y25MVg?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Philippine Star (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmRmejlRbVA4SWxORERxdzRaSGZSOXJDRWxydmJNVFVBVnlUamE4cUN4MENXaFAtOFZuTlZLVTFjUkxyMHd5aVFpSER4a1lMejIzcU5PQVFvOWlPNHR2WjZwVXNxbmx0UUI0allFWnVxTWZ1SXV4VHV3R2VxcXlaNjlEbW9JWGRuOGJXVnNXeGMyb2hobmFDRkRLNHR1Sk3SAaYBQVVfeXFMTnZ6ZHdkeURvU0Z6VnFkZEF4WTZkUU12ZnhPbVY2U090VEtPa0RKcGpkMXZxLVhmNXgwLXJqbWhBSV9QM2hpREF0ZTh4UTYzcWJxd04zZDh2cEVkcm9KTWp0MHRSTnJEN3FQakQySExEa2NpYmF1clNPM0xFOTRoU2dFajU1Z3VTRVBteDVRTVlhMzRSQlRzTTUzQzFVZWRZZWxvV05aUQ?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "Crikey (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRnVYSEZrZDRFMXVicmsyS3VNYW5JVzA4Q1pIbnA2SmdJTnpmRHpIYjl0NFV3RmpKb2lZWUcwY1VwVi1oRTVDRnJaV2FreUhtOENMeEFuaDNUQllDT21fN3BkUFRSZVduVnU3cDNzT05MZWdiZ3RfZE9LMFlJeVRhVnZxU09KdEg3WXh6c1ltREZkUE0zVmZsRTRJOA?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Washington Post Politics",
-      "url": "https://www.washingtonpost.com/politics/2026/12/07/dolan-gives-trump-knicks-finals-ring-players-set-skip-white-house/",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/",
       "error": "The read operation timed out"
     },
     {
       "source": "Washington Post Politics",
-      "url": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/us-fails-monitor-deportees-languishing-third-countries-report-says/",
       "error": "The read operation timed out"
     },
     {
       "source": "Washington Post Politics",
-      "url": "https://www.washingtonpost.com/politics/2026/12/07/schumer-sets-democratic-agenda-economic-populism-with-middle-american-flavor/",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/senators-jockeying-succeed-schumer-democratic-leader/",
       "error": "The read operation timed out"
     },
     {
       "source": "Washington Post Politics",
-      "url": "https://www.washingtonpost.com/politics/2026/12/07/democrats-vow-investigate-trumps-use-tiktok-funds-his-projects/",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/one-mans-journey-around-world-trumps-deportation-machine/",
       "error": "The read operation timed out"
     },
     {
       "source": "Washington Post Politics",
-      "url": "https://www.washingtonpost.com/politics/2026/12/07/get-ready-more-shutdown-battles/",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/democrats-last-had-nominee-who-was-governor-1996-what-about-2028/",
       "error": "The read operation timed out"
     },
     {
       "source": "Washington Post Politics",
-      "url": "https://www.washingtonpost.com/politics/2026/12/07/chuck-schumer-lays-out-democratic-majoritys-agenda-next-congress/",
+      "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/",
       "error": "The read operation timed out"
     }
   ]
