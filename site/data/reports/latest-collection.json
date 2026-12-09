@@ -1,27 +1,17 @@
 {
-  "generated_at": "2026-12-08T21:40:53.539298+00:00",
+  "generated_at": "2026-12-09T04:09:36.528445+00:00",
   "feeds_checked": 365,
-  "feed_entries_discovered": 312,
-  "new_articles": 312,
-  "total_articles": 50749,
-  "previous_articles": 50437,
-  "new_claims": 280,
-  "total_claims": 54510,
-  "previous_claims": 54230,
+  "feed_entries_discovered": 2558,
+  "new_articles": 2558,
+  "total_articles": 53307,
+  "previous_articles": 50749,
+  "new_claims": 3528,
+  "total_claims": 58038,
+  "previous_claims": 54510,
   "comparisons": 135,
   "potential_contradictions": 69,
-  "errors": 46,
+  "errors": 117,
   "error_details": [
-    {
-      "source": "Scientific American",
-      "url": "https://www.scientificamerican.com/feed/",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "Nature",
-      "url": "https://www.nature.com/nature.rss",
-      "error": "HTTP Error 406: Not Acceptable"
-    },
     {
       "source": "Reuters World",
       "url": "https://feeds.reuters.com/reuters/worldNews",
@@ -38,18 +28,38 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://feeds.marketwatch.com/marketwatch/topstories/",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/feed/",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "ESA",
+      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "IMF",
+      "url": "https://www.imf.org/en/News/RSS",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "source": "UN Security Council",
       "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
       "error": "no element found: line 1, column 0"
     },
     {
-      "source": "The Indian Express",
-      "url": "https://indianexpress.com/section/india/feed/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "IMF",
-      "url": "https://www.imf.org/en/News/RSS",
+      "source": "China Daily",
+      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -63,8 +73,8 @@
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "TRT World Turkey",
-      "url": "https://www.trtworld.com/rss",
+      "source": "Kyodo News Japan",
+      "url": "https://english.kyodonews.net/rss/news.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -73,18 +83,8 @@
       "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
-      "source": "China Daily",
-      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "Kyodo News Japan",
-      "url": "https://english.kyodonews.net/rss/news.xml",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "ESA",
-      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+      "source": "TRT World Turkey",
+      "url": "https://www.trtworld.com/rss",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -93,24 +93,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "BusinessWorld Philippines",
-      "url": "https://www.bworldonline.com/feed/",
-      "error": "HTTP Error 503: Service Unavailable"
-    },
-    {
-      "source": "VnExpress Vietnam",
-      "url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
       "source": "ANTARA Indonesia",
       "url": "https://en.antaranews.com/rss/latest-news.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "El Universal Mexico",
-      "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml",
-      "error": "HTTP Error 404: Not Found"
+      "source": "Philippine Daily Inquirer",
+      "url": "https://www.inquirer.net/fullfeed",
+      "error": "not well-formed (invalid token): line 191, column 18"
     },
     {
       "source": "Manila Standard",
@@ -123,9 +113,9 @@
       "error": "HTTP Error 410: Gone"
     },
     {
-      "source": "Yonhap (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Aen.yna.co.kr&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
+      "source": "El Universal Mexico",
+      "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "The Sydney Morning Herald (Google News)",
@@ -133,114 +123,479 @@
       "error": "URL can't contain control characters. '/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en' (found at least ' ')"
     },
     {
-      "source": "Clarín (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Aclarin.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "source": "The Conversation (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Atheconversation.com&hl=en-US&gl=US&ceid=US:en",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
       "source": "CBC Canada",
       "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
       "error": "The read operation timed out"
     },
     {
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "error": "HTTP Error 401: HTTP Forbidden"
-    },
-    {
-      "source": "Politico US",
-      "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/new-york-city-has-300-million-methane-leak",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710489/hataws-east-asia-cup-defense-off-on-right-foot",
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/nih-moves-cancel-controversial-research-agreement-defense-department",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710493/alex-eala-janice-tjen-exhibition-match-leaves-lasting-mark",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04018-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/tripuras-tiprasa-accord-back-on-track-after-amit-shah-steps-in-12437412#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710494/chot-pushes-unwanted-memory-off-his-mind-as-tnt-goes-for-jugular-vs-ginebra",
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-9-december-oil-prices-us-fed-12437290#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/351890/drug-war-orphan-hopes-duterte-stays-healthy-for-prison-life",
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/khisiyani-billi-india-foreign-secretary-vikram-misris-quip-at-ex-pak-diplomats-remark-over-g20-grievance-12437286#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://lifestyle.inquirer.net/587924/the-last-minute-host/",
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/4-rajasthan-women-threaten-suicide-over-kidney-failure-after-c-sections-12437201#publisher=newsstand",
       "error": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "The Guardian (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTdiQ0MzVU1KZTQyRzl1ZzZXZUktbDg4cE1lZjVzalY2Zzg3dGdibGpxRzd1T2lqMmFMWmRxTnhRdDBWU25DTjlKMUhHUkNmMVNZYjd3a0lpNGxQQU5CTGN2RG9lWk1XQ2pBRURtNUM5b1lDV3lGMlFyaUhyVk5mWGZpZzZpR1k3MndnVHlfb04waXc4Y1BMV3dqY1pQS1k?oc=5",
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/saudi-coalition-says-intercepted-2-houthi-missiles-fired-at-riyadh-12436948#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/akhilesh-yadavs-convoy-attacked-in-ayodhya-during-ram-temple-visit-12434321#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/lawrence-bishnois-father-dies-his-brother-anmol-bishnois-plea-to-attend-funeral-rejected-12435272#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/janhvi-kapoors-pali-hill-home-theft-man-poses-as-story-writer-to-enter-janhvi-kapoors-home-steals-clothes-worth-rs-50-000-12437370#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/cyclone-kaani-over-indian-ocean-likely-to-intensify-today-12437226#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/donald-trump-calls-fort-hood-shooting-act-of-terrorism-revises-death-count-to-14-12437270#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/dangerous-ai-systems-should-not-be-left-in-private-hands-microsoft-president-12437191#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/business-news/swiggy-instamart-layoffs-cut-340-jobs-exit-10-cities-what-we-know-12437177#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam-12437074#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/afghanistan-says-it-targeted-paks-balochistan-in-retaliation-for-airstrikes-12436897#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/up-man-beaten-to-death-2-others-injured-over-love-marriage-dispute-12437166#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/business-news/apple-outage-app-store-apple-music-tv-services-down-december-9-what-went-wrong-12437249#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/us-senate-turns-away-effort-to-reject-trumps-nuclear-deal-with-saudi-arabia-12437096#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/us-intelligence-chief-says-world-does-not-need-iranian-oil-amid-fresh-iran-sanctions-12437046#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/car-driver-jailed-for-2-years-for-injuring-3-year-old-in-faridabad-12437141#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/uk-urged-to-invest-in-second-nuclear-deterrent-as-threats-rise-13621764",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/uk-troops-dig-trenches-on-estonias-border-to-counter-possible-russian-attacks-13621621",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/dozens-of-universities-at-risk-of-closure-leaving-students-with-debts-and-no-qualifications-report-warns-13621765",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/phim-ngan-ai-ve-nguoi-dan-ong-cuu-nan-truoc-mui-tau-hoa-5153539.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "CBC (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSHlTM0ZpSFpzbnlWR2ZvOFJBZXM3cmNER1lYZFltZ1pyV1lpNHNYSzdodWY4X0Juc3FnR2tVYWtHZVdHNkdYNXM5UDRmWTU0dmJ0cmd6U3dyallmc2otVmh6YjZPQ19iQzNSaDY5UzBfUWlCaE5pTk5ueXd4ell0akZn?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/bi-duoi-viec-vi-dung-ai-lam-bao-cao-nhan-vien-kien-cong-ty-5153694.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "AllAfrica (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZ0VFdWFZcGJPSGJNOGNBWmVMUEgtSEgweHlrdXhLWjl4Tm1wMTh5ZEdqMHFBZWZHTG9UV2hoMWFFeXZYNHVGM183dGxOcllILVVrU2FiZk5TVXM?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/nhung-hoat-dong-noi-bat-tai-techfest-2026-5153399.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Graphic Online (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkdQUjZIc2xyUHkwRUlDRTF1ZUs0Y3o1Z3NZQ3p5MGdPZUwzaGt3UVRjeVhHeWhDcGNpVEdVN3prX205SmZKQVdFSFFkdGU3ZVVTTEhRdWN4U2tLN0Fjb3lJTzJ3aXdyM1JQd09aOUZyRlBqWlk5bFNUT0NqbFVna2FoUTVWRHl6T3luMVJXckdKaGZ3VjBXR1VCRnp3Z203MUk0TGNn?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/dau-quan-bung-dot-ngot-do-benh-gi-5153587.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Daily Maverick (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMEZQWW1WNGlKSmhZVWVNSUZMSHVISFhIQ0VQS1d5VXlFbnREN2JXSXFwd1BQY2RzVk5CNkxZLWUwcUZybG5veFYwd3ctTlVscVdJUmZSNDJDRnpYdFp5U2s4QVRLTGZibHhTNThIbnVyWHpCUlJXUnVWVXhMRm5JeHhQWHFWZGZwc3BUNUUyRlJxOGxiNTMtUEY2WGlBVTRoUTBkTFkydDFnMmNQdUcxSFN1NGRVZV82TFg2a0VqMk1qdkFXMVVja2dRTVhxeXp0RVB4cHM1M3VTQ0xVXzBiZmxvV28yRzJnVkFwYVFjcw?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/scg-trao-hoc-bong-hon-2-ty-dong-cho-hoc-sinh-sinh-vien-5153718.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNcmZpUGtaQTQ2MWNkTXlmdFVwa0FZSXdrNWpTTjBPdENiX1F6RkR6SFUyNDdHcGhMckNwZ1pvRFBfWGlJYUd3WkMtUUdTemx1WUdmZmctbVk1OHNQeDJpVHhBdWhKSXF1eVN2UFBGRmdDeFk5NFMyVC1JSGRURUx2eV9TVERWamR6ODdTam1hcVU1dmZkOGtKVGtlTjNQU0xmemcwMFNsV2RxSUN1dU1CNWFUSVNlRXpnVGlLclhHck54Y3RsakNnN0s2cklPcUhrUVJkWlhzQ2F4R1RWakVEN2d1S1ptTElsQ2xFQV9SV2JSUVFGaHVUYzROa3VqUkszdUhuUWlYdGZxcFh3T2pJZzQ5cHFhMWpmYWRWby15MG5FcXc3SjhHS2dRQlpvZnJlMm9Hc1J1REM1Tk1xdEdjeGs4VjREaTdXX3l3cjlDNWZ0MThPdFdaT3M4dUw5VkpzTkZFejRFRU90ZzlSc0NBLWNMSk1fYnZQd1ozME5LdUNrTmItZ2tVY0lhWFhxLU5NOWJDQWstOUozOXFNZ3c?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/ung-thu-vu-di-can-nao-sau-ba-nam-khong-tai-kham-5153505.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNR2x2S0hjSlh3SmstYTdmMllPNHFkckd5a2JMM0ZWdVZTZ2c4Q2MtaXFINF9WTG45M3BubU9oMjUxX05OVjNEV2NpbHhhWXFobE53bnhGRUVNVmk5WFVhSExld1FpaTFvRW5hcW1EMHpFUzI1V20zRWpTVzNkWHFEQWVXeHNwWWpQcnF5Ynh3R1pyaTFPMTVvYkktY0RrY2hYWVU0OGdtcVo3WFFSN3RkOXBLYzBia2pmcS1MQ0hNaFVick1pZW5XSFRieWtFWTRuaE92TFJtbk5RQWQ0WnEtREc4d2RNVV80XzVpckFid2hJOERIbDNXVUdpbkhXcmZ6aDF0Y0xvZ1FNSlpBU0t4cENmMDNWYkt5NGY1aUJlQUwwSnBVUlRpbzZDMkFXSkVvS0ZhcGZMcEV6Y0t2NGZNalA0UmdsYjRaQmloWHZKN004VEJ1ZnRWUnVQbzk5NE1YSEhpdU9aQldERU45MTJCaEloQjhYUmJ4cUU1VFhaeXBMLXQ4dXBhMzNvRjRBN24xRDVWS0M2c0RKTm9yZW5HNFdNZHNIdGZpS0VYRWRPZmdYN2hZWFBlQkxYVQ?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/geely-ex2-la-hatchback-co-nho-cua-nam-2026-5152399.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQTTJSS2JDdDBjVnUwb1d0N0ExUzFwSW5SaVBFZzVVX3JkdV9XZ194aGh6anJpZzU0YWFScUxRRlRWQTFhbEluMVJtNWtfbXcwUmFvLXJieE53ZGNadXdSYzhBUmlFaHozbWhRUU5leDVMX2NUWEloZEo5VFgzRHcyd1VTeUVyS0JmdFVmQ3RJelB3T0NicjhNRUYxcHQ5UmF5am8xX1duaENqekZFenNJRkYtZExCV0N2OU1kd2c5LUV4a0FudGZsOWt0M3p6Z1hCd1NyUlNzVTJ4czJLOXM4b2dNcGlrTkZSanljUnZleWo3WV81c21mb1N3ZkMwZFFCTjN0Zm1CWmp0LUQ3ZVFQeGE2a2FJZjNWdzRPczZEWFdKY3JTT3lXRUNScVdHeDFidFhnS1NuY2FHZlNwdEpzQThDYlVtMXFnZWUzRFZqZ1JvbnBobmp6VExHbFNBSDNBS05uM0g2TnNnVThQeHNPdm1SSG1Hd2VRaVNrUlhEcVhvMkZQUVhvRTJKaEo0RTFLb3VMRm16ckx2cWlZQjZOUWtVbVd2LTgzTFMyODFIbw?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/nato-canh-bao-nguy-co-bi-ai-pha-ma-quan-su-5153582.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQdE9LTDdiTkUwekduWmFXeTZWNFFZYUREeFN2U0F2bjVnQl9Md2Y5RF9ONVNQOEpmMkhKTE5zV0Z5S0FkbWtrTUtLZVZTdUNjdVZ5a2tYYnl5NUE3ckZXUlJoWFMzMXpRbXUycDk0WkZ6VzBlaDJ1ZEwwMnFCR19KbGhrN05NMHpheDZtUU4zYUFEbG9VNXdHdnJsSTQ1bVgtU0c5WUYxZnBpZExtRjJQb3drajFxOWdWVFlXSHA0WkloZHFCV1N3UlRfbm15NjJFRlVLcVFsbWhpWkJzMkFlZjVsSVVVdl9NeUMxZDlfdFJZazdzRWdqSWQ4dWdXZ0NaRE5qWFJvS2RkVElEcTVrc0xOWUktWTFHTHUyZjJLS3lJVkdiSjVQR05vU2dFR0JRQy01bElhTUM1Q3JhZno1ZzBLRUViWVByMmxfcGhCbWZuVHRSRTkzTExISjlLeFBQMVVhMHUybmVEMVV5ajJVSDJoZ1NQaWhxcEFjaVhfQXNoWnNfczU5NUJNaHczcFpHRDJlbWtjd0FRSEZtZE95VElJVjRfQm82UU5UZXln?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/messi-toi-kho-tim-lai-niem-vui-choi-bong-sau-khi-cha-qua-doi-5153570.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Scroll.in (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQkU4Y25WcS1nNWJzN0VKY2l3UFNfUzNTNWRYMGFKMWFad0tuSlROWWppcjVMTkVvTlRDSEZpU3V0dk12MW1VNlJLUkRSbjVGU0FyOWFuOGxjSUx1bTRoUEl2OGV6SElrV3VXOHVUcUFDQXNwd1BhRW9ieFktQU5vVXRJbkhDYTZRRUpRZFR6X0JDdVV2eXpYRllFeXAzUXV3Mjdzbm9EOE9qV2twSGlRaUZKZk5ocXJMSTFHVjFqbGV5UTBa0gHKAUFVX3lxTE8xQWhjVEY3ZmhkZ09UZGFTeWxwVThHYWpvcS1rbGlXTE1OT0VoUkQ1ZWtVUU4wSnBHS0hhZTRpa2JISXRrMGZGLWZWOVJqU25WM2F1ZmRzUlVVUXFyUjNCbUFNZnJzNUJEZEVCMF9jUUlwZHpqeFRGUHhJWE9zaHktWEdzSWJQOHNiQjNUQ0RLcHJYdHpYc3ZfZkNpV3JBMVd1NDJ2V1p4aTU4OU10MlVTTlhKSHZNbFRIdmdlbWZXblczdjVhd1U1T0E?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/co-gai-nhung-khan-vao-ket-nuoc-bon-cau-cam-cu-mot-gio-cho-cuu-ho-5153697.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Moneycontrol (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaWQwR3JEb2lMaF94bXJKYTBsc1dYM1E5ckZ5T21DSUI2X1JvT1lhZ3MtQWNjeG95N2hzYnQ1SF9WdHRvRkVzZ0FHTTUwcXdTem9QVGNmRk5oWVpWTjYzbS02ZkhPUU51UkMyai1NSVZkZ3ZYSWl4MW5iaFZYbmtEeWtyRE5LUTE4c1hNVTJWc2NwTUx0bnZIWUFQMFdhajV0VWc1YnNYdDVSNkh4T2tWaGFoWDQydlQtVlBGbEYwbjVlRzI4TEVhajNHM3F4RXpkaVJaQtIB2gFBVV95cUxOM3lDeGxSc2xRcEsyR1lVaTNBWFhaZ21FaEdCYmhBM2ZtSmRkYWh2UzRhYTVmZDlUMEZKOE13aW92eXdLXzgyaFI2OE10ZGpDam5jNXVqcHJ2NEh2SWZGNDJzYkh4akxRME14WTlENTNRcjdWYmp4a1pWV08wMEktcFhEaW9nWWd3TGFYbTdyNlVmTGpDYVhmLW1PY0RpWjdVb0N2eHZFalQxckp0X3N5U2RHUGppX0FDb09EeTlaMmlBX2hlMWdSV0didUc1QldqV1hudWRtb1ZzZw?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/pochettino-man-utd-bat-dau-song-nhu-mot-clb-5153513.html",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Moneycontrol (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdURTX1dkelBHZ1dLSzlUSTBWb1kyVy1fS0JvMzZqUjFsNVVYbFBEbldranNNT01PSzFuUk1URk84ZkxPRUZIcnd6R3U0QXo0Xy1sb1pHMzRhb0d3bUF6TklocERXemVUYTdjT093d3JVc2RlNzJ5VHRzSDk4U0pENWxRZDAyZkZNaktHUmprSnkwQTRKMjVEYVhBdXh6RERJMllNTlBHSVptWWJ2Uk9jeWc0WnZZOUp1WExITzBON0FId2FPN1N5NjB2RGNXM3ExcTY0Ykp5Q193Wk5XMG9VdzdOT3o4LWpJbFlQVXFSemptZXdkTDJNV0Y3YkZxejVJTTVZZU5XOV9lRTZ6dklvadIBlgJBVV95cUxQZEdkRVJmaVhpMkIyTWpPN1J4NGFlZy1zWGhyU0tDcUxHTW5UY1V6Nk5NY2V2aGYybkNIU2JvQ1pKRm5pbnlNQ3QzNUpIQzQ2LVdmUmpaVFFpUXFFQTk5RFpyNTFYTmxxREZXWUMyOWYwSWkyQ0ZJaUo3NjFnRE5vUHFvNFRxTFNiaFVCYjRkRWNETUFKZHhiRXpZQ3Q5MDAtalh5U29kazRZS3FCQ3hEaWJiejNJa3pvMElKMmMzcDI2ZnBhZGZ3NUVwNFEyeVhVbDdHTklwQmE5V0NvbGh0ek0wY0tpVU5xbDZXUFNGZU9PRGpYU2hUc052WWRzNmZqWWtMQ0tRRDB5MmNXN1Q1MmNWTGdTZw?oc=5",
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/hon-130-quoc-gia-ky-tuyen-bo-cam-ket-ton-trong-luat-chien-tranh-5153526.html",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/oto-trung-quoc-ban-chay-nhat-tay-ban-nha-5153514.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/du-an-khi-ca-voi-xanh-tren-10-ty-usd-co-the-tai-khoi-dong-tu-2027-5153650.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6267709-wilmington-library-biden-center-opposition/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6267631-gop-defense-bill-war-department-renaming/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6267708-pelosi-farewell-speech-ai-warning/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/newsletters/defense-national-security/6267594-trump-declares-fort-hood-terrorism/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6267558-ocasio-cortez-seeks-schumer-seat/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6267443-el-sayed-shuts-down-2028-white-house-chatter-i-dont-want-that/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6267492-fetterman-urges-ossoff-presidential-bid/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/newsletters/energy-environment/6267495-military-moves-some-wind-projects-forward/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/newsletters/healthcare/6267472-former-fda-head-makary-leads-call-to-pass-hospital-price-transparency-bill/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6267436-house-races-senate-stopgap/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6267290-rand-paul-predicts-crowded-gop-field/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6266744-watch-live-nancy-pelosi-farewell-speech-house-floor/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/nghich-ly-con-gai-cham-cha-me-con-trai-chia-thua-ke-5153060.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/toa-thay-kiem-sat-vien-tai-phien-xet-xu-vu-ma-tuy-co-hai-cao-trang-khac-nhau-5153673.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/vietjet-hop-tac-f-air-phat-trien-chien-luoc-dao-tao-phi-cong-5153723.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/trung-quoc-dua-chuot-cay-chip-nao-len-vu-tru-5153493.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/ban-co-doan-duoc-cau-thanh-ngu-quen-thuoc-nay-5151579.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/vi-sao-uong-nuoc-dua-tot-cho-huyet-ap-5153090.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/loat-truong-o-hai-phong-qua-tai-vi-hoc-sinh-vung-ven-do-ve-5153576.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/da-nang-thuc-day-mo-rong-san-bay-ben-cang-trong-nam-2027-5153689.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/barca-qua-manh-hay-la-liga-qua-yeu-5152919.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/xay-dung-bat-dong-san-trien-vong-tang-tuyen-dung-vao-2027-5153210.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/noi-dung-dong-doi-vnexpress-marathon-hai-phong-co-21-doi-5153425.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/khu-tod-ga-thu-thiem-duoc-quy-hoach-thanh-do-thi-124-000-dan-5153633.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/ceo-cong-nghe-mat-chuc-vi-quan-he-bi-mat-voi-cap-duoi-5153652.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/duong-di-cua-18-tan-thit-bo-gia-o-tp-hcm-5153662.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/ly-hoang-nam-lan-dau-du-giai-pickleball-app-5153748.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/nuoc-tay-rua-ban-vao-mat-nguoi-phu-nu-gay-bong-giac-mac-5153469.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/khu-trung-bay-honda-hut-khach-tai-vietnam-mobility-show-2026-5153684.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "VnExpress Vietnam",
+      "url": "https://vnexpress.net/uong-nuoc-chanh-xong-hoi-co-lam-sach-phoi-5153638.html",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "CBS News (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIWEZxb0VHRkJucnhwYU9Fd25LMUlSTy1DdXB6d0lQVkpvUkc2MHdkWEs0d1pfaE1BU0ViVU11N05oSGZSbUdLa04yTVByUDZHcG0tSEFIT2JudFVYQy1ac3J6MTIteEJRSUNrRkQ1aHFJMGJuYmoyN2ZR?oc=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "NPR (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FVjRtVFhFRDFOSG1vMm9BY0p1Q3lPSEFVMlBGWTZtLUgxZHZ6NDhQMGxuSGZwTkdvZTNpVlhnZzR2bEJ1ZFNST0QzcUVyTDV2bDVBSVBIbTN0eGx5YzVWUVoxUFNvbUwxbU1vN3Nrbw?oc=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The New York Times (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWdILTdyUnpnTWRjd3pXTEVweWxhbHc5dVF2RTQ1S0dMbTFYMzFLUlNmZHdMQUh2LXBsNzljWXNOZm5HZVBfR1JVTUxsYzhOVWdNMEtBcUdPUlRlcG9lMzl2ME1FaWl4cGFQNEpfR1NYNUEwM2hlendSU1BVYmlKMDdvS0ZjU201eWVDN0NlMVVaWjgzb0l5NGM1ZGx5NFlLazh6Y3VJSQ?oc=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The New York Times (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkRmOUZrZGYxTHJMSUdSZjY1cm9hWEg4cU5xZkRDaUpDSWlqRVp2dDVTaDhZVmZZNzVsLXBZbFlweU90bkhOSzYtM1RhTlNsc0dnZ21tNjJOaTVZZjZ2RzBlcmlUbDlDb2QwUDh4eW4wYm5rWGNvaDBEbE9fZ014ZlJNWGdZNTh6RUdlSTNWcG5aYzl1MmR2bkJ4Z2hmam1qTjhhMi1lR2ZqUmNPRWhaZVZ3SzViUXNHTGRzVHVkWQ?oc=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Wall Street Journal (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbkJGQV9fV0RPZmtYWGZyalg0NlM1SXlPclc3YVRFcGxUeU5RMlZIMHVzeTdPcVM0ZldzS3dpRHJSUjNtanBaanNYV1IxYW5aaXgzbnJSZzNkWTktOHJ5cUExdXNONVBWaW5fQThPajJ4N3dZXzJnNnV1alozeWlueUtjQlF2aXRvTklBUTFTUnh5ODVEdGFobThYbXI4eXJTR29pSVdMcXhrQQ?oc=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Wall Street Journal (Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT1JRcWhtajdoeUs5NTRkYmw0MDNNbDZjdDNHTHBqX0p4Q1JHUGNHV3hESFkzRnFIUmpudW1sbEE5RXRidnVCMTM2SDdsTnhPbExKMFl4eklVV0dneng5dVJZOEpWOEU0a3dtRkdTZ1JiaWNDTVJEbEYwWmFGNGhwbzFvcEp2S2d2RlA5czVWNXN3dUQtak04MkV5TFA4bngwLWtPbjI3T2RmQm5EOTZr?oc=5",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/pelosi-bids-farewell-congress-after-nearly-40-years-house/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/justice-dept-moves-wipe-peter-navarros-convictions-over-jan-6-subpoena/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/all-three-black-women-senators-will-be-senate-democratic-leadership/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/trump-headed-florida-longest-stretch-his-tenure/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/08/supreme-court-grapples-with-arizona-voting-laws-that-have-2028-implications/",
+      "error": "The read operation timed out"
     }
   ]
 }
