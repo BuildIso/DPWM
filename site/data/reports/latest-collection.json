@@ -1,21 +1,26 @@
 {
-  "generated_at": "2026-12-10T07:42:25.672580+00:00",
+  "generated_at": "2026-12-17T10:00:51.002793+00:00",
   "feeds_checked": 365,
-  "feed_entries_discovered": 905,
-  "new_articles": 905,
-  "total_articles": 64135,
-  "previous_articles": 63230,
-  "new_claims": 1331,
-  "total_claims": 72482,
-  "previous_claims": 71151,
+  "feed_entries_discovered": 3119,
+  "new_articles": 3119,
+  "total_articles": 67254,
+  "previous_articles": 64135,
+  "new_claims": 9906,
+  "total_claims": 82388,
+  "previous_claims": 72482,
   "comparisons": 135,
   "potential_contradictions": 69,
-  "errors": 36,
+  "errors": 709,
   "error_details": [
     {
       "source": "Reuters World",
       "url": "https://feeds.reuters.com/reuters/worldNews",
       "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "source": "France Info",
+      "url": "https://www.francetvinfo.fr/titres.rss",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Scientific American",
@@ -33,9 +38,9 @@
       "error": "mismatched tag: line 63, column 4"
     },
     {
-      "source": "UN News",
-      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "source": "UN Security Council",
+      "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
+      "error": "no element found: line 1, column 0"
     },
     {
       "source": "IMF",
@@ -43,39 +48,14 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "The Indian Express",
-      "url": "https://indianexpress.com/section/india/feed/",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "NHK Japan",
+      "url": "https://www.nhk.or.jp/rss/news/cat0.xml",
       "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "UN Security Council",
-      "url": "https://www.un.org/securitycouncil/content/press-releases/rss.xml",
-      "error": "no element found: line 1, column 0"
-    },
-    {
-      "source": "Arab News Saudi Arabia",
-      "url": "https://www.arabnews.com/rss.xml",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Daily Maverick South Africa",
-      "url": "https://www.dailymaverick.co.za/feed/",
-      "error": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "The Independent UK",
-      "url": "https://www.independent.co.uk/rss",
-      "error": "not well-formed (invalid token): line 1, column 0"
-    },
-    {
-      "source": "China Daily",
-      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
-      "error": "HTTP Error 404: Not Found"
-    },
-    {
-      "source": "Kyodo News Japan",
-      "url": "https://english.kyodonews.net/rss/news.xml",
-      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "TRT World Turkey",
@@ -83,8 +63,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "Excelsior Mexico",
-      "url": "https://www.excelsior.com.mx/rss.xml",
+      "source": "The Independent UK",
+      "url": "https://www.independent.co.uk/rss",
+      "error": "not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "source": "Daily Maverick South Africa",
+      "url": "https://www.dailymaverick.co.za/feed/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "China Daily",
+      "url": "https://www.chinadaily.com.cn/rss/china_rss.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -93,8 +83,18 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "ANTARA Indonesia",
-      "url": "https://en.antaranews.com/rss/latest-news.xml",
+      "source": "Excelsior Mexico",
+      "url": "https://www.excelsior.com.mx/rss.xml",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "El Universal Mexico",
+      "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Kyodo News Japan",
+      "url": "https://english.kyodonews.net/rss/news.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -103,8 +103,8 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
-      "source": "El Universal Mexico",
-      "url": "https://www.eluniversal.com.mx/seccion/1671/rss.xml",
+      "source": "ANTARA Indonesia",
+      "url": "https://en.antaranews.com/rss/latest-news.xml",
       "error": "HTTP Error 404: Not Found"
     },
     {
@@ -118,9 +118,314 @@
       "error": "HTTP Error 410: Gone"
     },
     {
-      "source": "The Sydney Morning Herald (Google News)",
-      "url": "https://news.google.com/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en",
-      "error": "URL can't contain control characters. '/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en' (found at least ' ')"
+      "source": "PBS NewsHour (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apbs.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "USA Today (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ausatoday.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Axios (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aaxios.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "CBS News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acbsnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Boston Globe (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abostonglobe.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NBC News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anbcnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The New Yorker (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anewyorker.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Sky News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anews.sky.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Chicago Tribune (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Achicagotribune.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Verge (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheverge.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Telegraph (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atelegraph.co.uk&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Washington Post (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Awashingtonpost.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Fox News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Afoxnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "ABC News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aabcnews.go.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Engadget (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aengadget.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "CNBC (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acnbc.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NPR (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anpr.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "CNN (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acnn.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "MIT Technology Review (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atechnologyreview.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Los Angeles Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alatimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Economist (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aeconomist.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Science (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ascience.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "New Scientist (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anewscientist.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Wall Street Journal (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Awsj.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Space.com (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aspace.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Financial Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aft.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Guardian (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheguardian.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Smithsonian Magazine (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asmithsonianmag.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The New York Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anytimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Independent (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aindependent.co.uk&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Bloomberg (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Le Figaro (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alefigaro.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Vox (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Avox.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Time (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atime.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "La Croix (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ala-croix.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "L'Obs (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anouvelobs.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Mediapart (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amediapart.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Politico (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apolitico.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Wired (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Awired.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Atlantic (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheatlantic.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Deutsche Welle (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adw.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Nature News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anature.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "ZDNET (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Azdnet.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "National Geographic (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anationalgeographic.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "France 24 (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Afrance24.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Die Zeit (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Azeit.de&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Der Spiegel (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aspiegel.de&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Süddeutsche Zeitung (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asueddeutsche.de&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "La Vanguardia (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alavanguardia.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Ars Technica (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aarstechnica.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Live Science (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alivescience.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "CNET (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acnet.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "TechCrunch (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atechcrunch.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Newsweek (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anewsweek.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "ANSA (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aansa.it&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Il Sole 24 Ore (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ailsole24ore.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Register (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheregister.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Le Monde (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alemonde.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "RFI (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Arfi.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Al Jazeera (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aaljazeera.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Gizmodo (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Agizmodo.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Irish Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Airishtimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "CBC Canada",
@@ -128,69 +433,3129 @@
       "error": "The read operation timed out"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693608/jonalyn-saxer-jumps-into-melaka-river-to-save-puppy",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Mashable (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amashable.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://entertainment.inquirer.net/693616/lovi-poe-teams-up-with-tony-winner-alex-sharp-in-lav-diazs-delos-infinity",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "The Korea Herald (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Akoreaherald.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://sports.inquirer.net/710679/fiba-world-cup-to-go-ahead-in-qatar-in-2027-amid-middle-east-war",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Scientific American (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ascientificamerican.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/352158/nbi-nabs-recruiter-in-visa-to-america-scam-victimizing-200-teachers",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "El País (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aelpais.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/352155/maldives-readies-for-first-cyclone-in-nearly-150-years",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "Les Echos (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alesechos.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
-      "source": "Philippine Daily Inquirer",
-      "url": "https://globalnation.inquirer.net/352150/safety-remains-top-concern-of-new-korean-leaders-in-central-luzon",
-      "error": "HTTP Error 403: Forbidden"
+      "source": "China Daily (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Achinadaily.com.cn&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Global Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aglobaltimes.cn&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "ABC Spain (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aabc.es&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Libération (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aliberation.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Hindu (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athehindu.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Tagesschau (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atagesschau.de&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Indian Express (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aindianexpress.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Hindustan Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ahindustantimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "India Today (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aindiatoday.in&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "BFMTV (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abfmtv.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "RTVE (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Artve.es&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "RTBF (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Artbf.be&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "El Mundo (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aelmundo.es&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Sydney Morning Herald (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en",
+      "error": "URL can't contain control characters. '/rss/search?q=site%3Asm h.com.au&hl=en-US&gl=US&ceid=US:en' (found at least ' ')"
+    },
+    {
+      "source": "Euronews (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aeuronews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Daily Star Bangladesh (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athedailystar.net&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "La Repubblica (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Arepubblica.it&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NRC (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anrc.nl&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Franceinfo (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Afrancetvinfo.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NOS (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anos.nl&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "RNZ (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Arnz.co.nz&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Corriere della Sera (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acorriere.it&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "De Telegraaf (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atelegraaf.nl&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Frankfurter Allgemeine (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Afaz.net&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "RTE (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Arte.ie&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Global News Canada (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aglobalnews.ca&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Globe and Mail (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheglobeandmail.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Toronto Star (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athestar.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "La Presse (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alapresse.ca&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Le Soir (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alesoir.be&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NHK World (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anhk.or.jp&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Japan Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ajapantimes.co.jp&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Straits Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Astraitstimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "South China Morning Post (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ascmp.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Times of India (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atimesofindia.indiatimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The News International (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athenews.com.pk&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Dawn (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adawn.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Yonhap (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aen.yna.co.kr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Clarín (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aclarin.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "SBS News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asbs.com.au&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "El Tiempo Colombia (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aeltiempo.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "ABC Australia (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aabc.net.au&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "NDTV (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Andtv.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "La Tercera (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alatercera.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Africa Report (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheafricareport.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Xinhua (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Axinhuanet.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "CBC (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acbc.ca&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Daily Nation Kenya (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anation.africa&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The EastAfrican (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheeastafrican.co.ke&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "The Express Tribune (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GU2stQ25rZlZ2S05kbjhJRFlPamVtUTZXSTNpbjV1MG5RWkNEOENhUEdfSmQ4WkVucGk0ZDduRUxtdy1rSG9EMUpwZVA3U3Qtb2VPdklndWYyRENneGs2LQ?oc=5",
+      "url": "https://news.google.com/rss/search?q=site%3Atribune.com.pk&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "News24 (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anews24.com&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Mail & Guardian (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amg.co.za&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Radio-Canada (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aradio-canada.ca&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Stuff NZ (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU3E4NHhjRl9FV2k2XzZrM0RzdjdMMlVFNEVZNWRsWktmWk92TkhJSTF6dVA0amhtSjRZcWtBeWpPSXZEdVRiQWJiU1pod2xVYU50OFAxV01SY09tUU1Zd0pCdlBaT256LXhZelYyRVRuaUU2U053QmdxX0p1cGtld2s5eXFCU3hFbHAycjJhSWRuVUJZdTFlZjZDV0I1bFh6ZVVkbXhyRjRaUmdMM3BpNGt4TDhtUkhQc3JUVXVyVzYyS3dpbl8w?oc=5",
+      "url": "https://news.google.com/rss/search?q=site%3Astuff.co.nz&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Dhaka Tribune (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adhakatribune.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Australian (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheaustralian.com.au&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Age (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheage.com.au&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "CTV News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Actvnews.ca&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Canadian Press (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athecanadianpressnews.ca&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "GhanaWeb (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aghanaweb.com&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
+      "source": "NZ Herald (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anzherald.co.nz&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Mexico News Daily (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amexiconewsdaily.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Milenio (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amilenio.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Folha de S.Paulo (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Afolha.uol.com.br&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Times of Israel (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atimesofisrael.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "O Globo (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aoglobo.globo.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "El Universal Mexico (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aeluniversal.com.mx&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Jerusalem Post (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ajpost.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Semana (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asemana.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "El Comercio Peru (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aelcomercio.pe&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Ukrainska Pravda (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apravda.com.ua&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Infobae (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ainfobae.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "G1 (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ag1.globo.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Punch Nigeria (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apunchng.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Balkan Insight (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abalkaninsight.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "AllAfrica (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aallafrica.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Emol (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aemol.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Moscow Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athemoscowtimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Euractiv (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aeuractiv.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Local Germany (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.de&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Estadão (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aestadao.com.br&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Guardian Nigeria (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aguardian.ng&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "La Nación Argentina (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alanacion.com.ar&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Daily Maverick (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adailymaverick.co.za&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Intercept (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheintercept.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Citizen Tanzania (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athecitizen.co.tz&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Conversation (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atheconversation.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Common Dreams (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acommondreams.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Channels TV (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Achannelstv.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The New Arab (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anewarab.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Haaretz (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ahaaretz.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Hurriyet Daily News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ahurriyetdailynews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Premium Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apremiumtimesng.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Gulf News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Agulfnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Arab News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aarabnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Kyiv Independent (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Akyivindependent.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Middle East Eye (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amiddleeasteye.net&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Graphic Online (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Agraphic.com.gh&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "TASS (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atass.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "BBC Sport (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abbc.com%2Fsport&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The National UAE (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athenationalnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Local France (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.fr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Medical Xpress (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amedicalxpress.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Inside Climate News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ainsideclimatenews.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Anadolu Agency (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aaa.com.tr&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Daily Sabah (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adailysabah.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Semafor (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asemafor.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Local Spain (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.es&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "source": "The Local Sweden (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPNTY1VmdQZ0gybzlmbVVfSno0R25ncUtZbTlfbUZsVU1QSG5yS2NvbzJtdHQyX3d2QmdleGlYWGdTVWppNzU3ZUpONG41Z1VBUVF6a05PcTFDSzZ4ZDItTlNuU1RvZmdhVTBVSUsyYTVyU01laVlmXzduTEV2RXVuYTd4VFcyNExCWXpkM2NoQWxyUHh1U1k5b3hCeGJabUNSS3F6RDRMbFZKcG93TDR3YXBiVDQ3d2ZMdDhzSUg2RWMzR2k5S3NhbEw2M0xQQUoxd3F3cXEtUzNvY2N1aWJ3VlRkVlp5MkpPUEROdWdWbHpSdlVvR0oyVVF0M3FmbGIxMWJxQnk2RlRMbGNhYkx4Wm5xbi1paUlOWHRROEI0YVBjdFV0Vk53WVd4MjBIbG5jQmMtWWY3d0lIR0NSeFkya2RWUXI0aFF2UXVMS3prc2lnNkEycTAzcnpTVTVFbXg0RXdvVkF5LWxWZ09sV0podWl5UUM0dDFaU0ZvTXoyZjAzdUNQVE9kb1YtSHJFM2JhQ2ZGSmJzNmZxV3J0Sm42dHFUNi1iRzU5QmQ5aGdB?oc=5",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.se&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Local Italy (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.it&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Human Rights Watch (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ahrw.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Defense News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adefensenews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Daily Beast (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athedailybeast.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Foreign Affairs (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aforeignaffairs.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Politico Europe (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apolitico.eu&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Drive (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athedrive.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Automotive News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aautonews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Diplomat (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athediplomat.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Aviation Week (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aaviationweek.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "OpenDemocracy (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aopendemocracy.net&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "EUobserver (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aeuobserver.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Democracy Now (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ademocracynow.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "PCMag (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apcmag.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Sports Illustrated (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asi.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "9to5Google (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3A9to5google.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Medscape (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amedscape.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "ESPN (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aespn.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Military.com (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amilitary.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Breaking Defense (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abreakingdefense.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Frandroid (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Afrandroid.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Clubic (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aclubic.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Goal (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Agoal.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Healthline (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ahealthline.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "STAT News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Astatnews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Philippine Star (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aphilstar.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Rappler (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Arappler.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Wire India (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athewire.in&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Scroll.in (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ascroll.in&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "ReliefWeb (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRFlUY21RS3dTM3N1VU43eE0xNDE0S3VxT19XMnplR3Jycldod0J2N0xlLS00V3V1TkcyakY4Zmdra0tCMUR3Y2M0cUpCRlNqM3ZTZUk3Y1NqMGZmUlZSWGNHVVdnSXBkS0xFMUswVkZNUnZMTzd2RTZxRHpqM1dxUi1oc3E2bWhXc3RZUjM3MzlWQ3RNREgxTw?oc=5",
-      "error": "HTTP Error 429: Too Many Requests"
+      "url": "https://news.google.com/rss/search?q=site%3Areliefweb.int&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "The Print (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObFJlZllEUy1zU3ZxODhXckliaTdBRzZTNmlmU3d5Q0Fna2ZudDlaNE1fSFJXSVVBZWZaZjQ2Q09CWk5fZlVWSzhsSEEyel9mQUZ4dzNSSVU1S3dZR3NYTlM1dFZuT0pocXVHOVlnYl9QSHBwQlNEZkdRUWhoOFNxTWpzbDlFNjZReG1pbXJ6N19BaXFEZzJ5MDM0Zjg5WUVkYVdSeDJ0Mld2ZXlVaHhUWlhDbE1QMHRwTGfSAb8BQVVfeXFMUHFSTFJ3MVBOdFVUN2E3UDQ1eXZYdlpsWGlta1M5UXpqQjJYaXNraV9QdnVnaUd2ZUd1UjlxZUFTUEFtXy1QX3NXTkY5UHpwS3Nub09qX3l2OG9zYS05aWluMEFqc0FDRDRmc21HalE3Tkk4Q2tJYk9seHlPTENSUlRNLWlkZUNiS0N4ekZseHE4NGJpdTM2SVdTeDlxM3dFOTgzZmNxWjZDTnhSWWtJM0VWMmdhd0FBdTlialA3QWs?oc=5",
+      "url": "https://news.google.com/rss/search?q=site%3Atheprint.in&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "The Print (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWJMNnBPcmhkVk11MXNWdjRmMGVPQVU5NWExdl9hRjVZVUVFYm1wOW95T0pzemt6V0gxaFE3SWtIbmI3Y3UtRHZ2eUhXMG51NHFBVlVmMVNxaXRLU2lVeXk5VmhfTThjWE1HMDRlMUZsX1I3alNSbURyam45RUtNczdoZHgwTXFIMUlnQ1Jn0gGTAUFVX3lxTE1qbWYtUmJpQmp0eFZjMEF4S0pGVkJreGRzM2RBMFBOV0F5U2xvSkZzMkJwX2hiaElLTm1qLU1pVkVkSVBkRHRFQXlqX2hQWkQ2dERzeTRveURGNm5JakctMDVEUjJFcWY3SEFlT2NoT3IycVpwSlBHbjF0aVhwaEF0bGZSMnZwR0NGdm45LXlNZGZscw?oc=5",
+      "source": "Krebs on Security (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Akrebsonsecurity.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Narwhal (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athenarwhal.ca&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "source": "The Print (Google News)",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd0dOX2N3ZFU5WTlsU3lSSDRnNU9BUXl0el96V19seTMwMVFuWi1aUWVHZ2dQbnJxSkZwV3VVdXNZVldSaXlnOTJBZnJQWjZKQ3A1Q0VpMHJRU3hIVHJaQ296T3BISWVfZWdXNEhOdVZSV1JmSHk0Zzh6TE1YeU9IMklaMS11dmlKLWRQY081TUNLdlluVF9OQWpsSUgteXZOR1ZRdTBxYXJJZ3lkLUMxUm5HZDk5d083NjAteF9ueHFpbzM2NHdsbGhjY1VrekRKZ0k1RVdXRU9xalXSAeABQVVfeXFMT0hxRHg4cW1YeHZhckJjTUc2TDZ3OFpsdEJSbW5jZGlkTld4QmpJa04tcE90T2c2RkVuVzJ4ZWVDNDZiSXZ4QUNqNjVjNmFPcGEwNUVNdTk2M1VXQjNsNkVJM1RKMDZsTFJ0NVM2OWZyRWxlR1JobmNhZkw4c0ZNQ3h5TU0tQkpQT05DS01hakhpU0MxdEY4ZzdLbURhdm5tU2YteDZpcklTVFFrWGpDQVBIQWpTSmhYa0pMdVE0WG1TZEJ4SWV0bmxqLUs2UksyUTdVWVpmdlNfOW9qaU1qZHE?oc=5",
+      "source": "SecurityWeek (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Asecurityweek.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The New Humanitarian (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athenewhumanitarian.org&hl=en-US&gl=US&ceid=US:en",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Carbon Brief (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acarbonbrief.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Economic Times (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aeconomictimes.indiatimes.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Rest of World (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Arestofworld.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Foreign Policy (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aforeignpolicy.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Business Standard (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abusiness-standard.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "The Local Norway (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.no&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Climate Home News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aclimatechangenews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Dark Reading (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adarkreading.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "PCWorld (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Apcworld.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Amnesty International (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aamnesty.org&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "01net (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3A01net.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "TechRadar (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atechradar.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Android Authority (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Aandroidauthority.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Mongabay (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amongabay.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Tom's Hardware (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Atomshardware.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Bangkok Post (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Abangkokpost.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Numerama (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Anumerama.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "BleepingComputer (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Ableepingcomputer.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "MacRumors (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amacrumors.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Hacker News (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athehackernews.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Maddyness (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amaddyness.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Quint (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athequint.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Crikey (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Acrikey.com.au&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Tyee (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athetyee.ca&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Jakarta Post (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athejakartapost.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Local Denmark (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.dk&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Devdiscourse (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Adevdiscourse.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Moneycontrol (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Amoneycontrol.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "The Local Switzerland (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Athelocal.ch&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Mint (Google News)",
+      "url": "https://news.google.com/rss/search?q=site%3Alivemint.com&hl=en-US&gl=US&ceid=US:en",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/mls-final-müller-s-whitecaps-fight-for-more-than-a-title/a-80241141?maca=en-rss-en-all-1573-rdf",
+      "error": "'ascii' codec can't encode character '\\xfc' in position 19: ordinal not in range(128)"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04072-1",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04075-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04137-1",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04076-x",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11526-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04138-0",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04043-6",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03981-5",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03861-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03687-8",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04074-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03857-8",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03982-4",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03701-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04044-5",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04032-9",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03690-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04047-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04035-6",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04052-5",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04104-w",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03936-w",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03955-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11416-4",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03856-9",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11390-x",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11430-6",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11367-w",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04111-x",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11395-6",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11398-3",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11426-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11381-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11443-1",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11438-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11405-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11440-4",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11424-4",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11349-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11372-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11450-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11434-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11394-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11382-x",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11422-6",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11446-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11373-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11418-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11425-3",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11366-x",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11378-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11413-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04086-9",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11437-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11432-4",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11314-9",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04088-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04089-6",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11371-0",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04087-8",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04131-7",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03728-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11514-3",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11525-0",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04069-w",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04040-9",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04036-5",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04090-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11527-y",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03979-z",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11517-0",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-04039-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03984-2",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+      "error": "'ascii' codec can't encode character '\\xf1' in position 76: ordinal not in range(128)"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/our-favorite-online-news-stories-2026",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/cryptographers-sound-alarm-ai-firms-limit-access-frontier-models",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Science Magazine",
+      "url": "https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "France 24 English",
+      "url": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "France 24 English",
+      "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "France 24 English",
+      "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "France 24 French",
+      "url": "https://www.france24.com/fr/france/20261217-xenia-fedorova-vis%C3%A9e-par-une-enqu%C3%AAte-pour-non-d%C3%A9claration-d-activit%C3%A9s-d-influence-%C3%A9trang%C3%A8re",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "France 24 French",
+      "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261216-guerre-hybride-l-arme-de-moscou",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "France 24 French",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+      "error": "HTTP Error 401: HTTP Forbidden"
+    },
+    {
+      "source": "The Economist",
+      "url": "https://www.economist.com/the-world-this-week/2026/12/11/cover-story-newsletter-how-putins-war-is-wrecking-russia",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Economist",
+      "url": "https://www.economist.com/the-world-this-week/2026/12/10/business",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Economist",
+      "url": "https://www.economist.com/the-world-this-week/2026/12/10/politics",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Economist",
+      "url": "https://www.economist.com/the-world-this-week/2026/12/10/cartoon-donald-trumps-ballroom",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/espana/catalunya/2026-12-17/los-mossos-investigan-el-hallazgo-de-una-maleta-abandonada-frente-a-los-juzgados-del-caso-andic.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/television/2026-12-17/el-presentador-jimmy-kimmel-agradece-a-trump-su-renovacion-sin-usted-ahora-mismo-estaria-en-casa-disfrutando-de-la-vida.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/videos/2026-12-17/dune-y-vengadores-doomsday-comparten-estreno-por-casualidad-o-se-busca-replicar-el-fenomeno-barbenheimmer.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/espana/catalunya/2026-12-17/illa-y-collboni-encabezan-la-despedida-institucional-a-pasqual-maragall.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/espana/madrid/2026-12-17/lo-que-esconde-la-niebla.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/planeta-futuro/2026-12-17/de-las-calles-de-dakar-a-la-alta-competicion-la-inesperada-pirueta-de-mamadou-sow.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/eps/2026-12-17/charlotte-perriand-la-mujer-que-repenso-el-mundo-hasta-los-96-anos.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/economia/2026-12-17/la-justicia-tumba-la-reclamacion-de-1050-millones-de-trinitario-casanova-en-madrid-nuevo-norte.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/el-banco-tendra-que-probar-que-la-culpa-fue-del-cliente-las-claves-de-la-nueva-norma-europea-contra-el-fraude.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://cincodias.elpais.com/companias/2026-12-17/indra-logra-un-contrato-millonario-para-impulsar-su-negocio-de-control-de-trafico-aereo.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/deportes/2026-12-16/pon-un-campeon-del-mundo-a-la-mesa-y-hablaras-de-deporte-seguro.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/cultura/2026-12-17/50-anos-de-historias-de-la-editorial-pre-textos-del-gesto-inesperado-de-nick-cave-a-la-gran-idea-de-dos-nietos-de-valle-inclan.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/deportes/futbol/2026-12-16/el-madrid-vuela-ante-la-roma-pero-se-queda-fuera-del-top-4-de-la-champions.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/elviajero/2026-12-16/pirineo-de-lleida-un-invierno-de-altura.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/deportes/futbol/2026-12-17/el-getafe-es-una-bola-de-fuego.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/deportes/futbol/2026-12-16/arnau-ortiz-destroza-al-arosa-con-cuatro-goles-y-alivia-la-tension-en-el-atletico.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/deportes/baloncesto/2026-12-17/pedro-martinez-y-xavi-albert-el-reencuentro-entre-el-maestro-y-el-ultimo-de-sus-grandes-alumnos.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/gastronomia/el-comidista/2026-12-17/shortbread-la-receta-de-galletas-de-mantequilla-escocesas-perfectas-para-navidad.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/us/2026-12-16/asi-fue-el-g-20-de-trump-en-doral-insultos-desacuerdos-y-fotos-con-lavrov.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/tecnologia/2026-12-17/que-pasa-con-tus-archivos-en-la-nube-si-dejas-de-pagar-una-suscripcion.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/ciencia/2026-12-17/por-que-queremos-crear-embriones-humanos-de-30-dias-en-el-laboratorio.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/ciencia/2026-12-16/canibales-o-algo-mas-el-misterio-de-los-cazadores-neandertales-que-arrancaban-la-carne-y-el-cerebro-de-sus-semejantes.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/cultura/2026-12-16/david-ucles-denuncia-en-instagram-que-ha-recibido-una-nueva-amenaza-de-muerte.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/cultura/2026-12-16/el-seprona-recupera-una-estela-funeraria-excepcional-que-guardaba-un-agricultor-de-badajoz.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/gastronomia/el-comidista/2026-12-16/pollo-con-ciruelas-la-receta-de-navidad-para-hacer-con-antelacion.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-navidad-hogar-moulinex-rowenta-tefal.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/escaparate/belleza/kit-de-manicura-semipermanente.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/escaparate/estilo-de-vida/probamos-calleras-crossfit.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "El País Spain",
+      "url": "https://elpais.com/escaparate/tecnologia/probamos-tres-televisiones-tcl.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/poundland-bought-out-of-administration-13624151",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/trump-vetoes-legislation-that-would-force-more-epstein-files-to-be-released-13624663",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/nearly-half-of-uk-households-to-spend-a-tenth-of-income-on-energy-from-next-month-analysis-suggests-13624660",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/pm-speaks-to-manchester-city-chairman-for-first-time-since-financial-ruling-13624575",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/fifa-to-revamp-peace-prize-after-trump-controversy-13624644",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Sky News UK",
+      "url": "https://news.sky.com/story/former-labour-mp-conor-mcginn-found-guilty-of-sexual-assault-13623595",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/mitch-marsh-facing-lifetime-ipl-ban-liam-marsh-marco-jansen/107513986",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/albanese-confident-he-can-win-australian-public-back/107502364",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/lost-driver-stopped-within-metres-of-townsville-jetstar-flight/107513444",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria-inevitable-cybersecurity-experts/107509898",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/home-and-away-actor-daniel-ewing-refused-bail-rape-charges/107513284",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-armed-with-knife/107513324",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/sam-wood-pleads-guilty-to-strangling-and-assault/107510018",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/woman-attacked-by-crocodile-at-fitzroy-island-off-cairns/107513304",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/men-charged-over-alleged-schoolies-bashing-face-court/107509874",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/victoria-upper-house-results-labor-liberal/107510504",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/man-dies-after-car-collides-with-bus-canberra-roundabout/107513386",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/trump-vetoes-legislation-requiring-release-of-epstein-files/107513404",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/new-face-of-job-losses-unemployment-data/107496614",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/lambert-living-assisted-living-compliance-breaches/107190860",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-17/17-yo-boy-arrested-counterterrorism-operation-tasmania/107512768",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "La Vanguardia Spain",
+      "url": "https://www.lavanguardia.com/ciencia/20261217/11709274/estrella-belen-descrita-biblia-incompatible-leyes-fisica.html",
+      "error": "HTTP Error 410: Gone"
+    },
+    {
+      "source": "La Vanguardia Spain",
+      "url": "https://www.lavanguardia.com/comer/recetas/20261216/11709100/mejores-recetas-remolacha-faciles-originales-llenas-color.html",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/telangana-news/8-arrested-for-bike-thefts-in-telangana-they-stole-them-for-joyrides-12477287#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/spacex-says-elon-musk-can-gift-shares-to-children-after-lock-up-waiver-12477276#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/1-dead-6-rescued-in-major-fire-at-kolkata-building-housing-bengal-poll-body-office-12477166#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/business-news/uttar-pradesh-supplementary-budget-yogi-adityanath-focus-on-women-farmers-ahead-of-2027-polls-12477173#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/not-a-vacation-white-house-on-trumps-lengthy-holiday-stay-in-florida-12477256#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/opinion/why-china-is-hoarding-gold-and-what-it-knows-about-the-us-12477156#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/business-news/gta-vi-to-007-top-5-aaa-games-that-gamers-couldnt-ignore-in-2026-12477119#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/telangana-cracks-down-on-drug-traffickers-nigerian-man-handed-over-to-up-cops-12477053#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/artificial-intelligence/couldnt-tell-my-parents-i-was-proud-ex-anthropic-safety-lead-speaks-12477071#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/business-news/stock-market-this-stock-jumps-10-after-blackrock-raymond-buy-stake-do-you-own-12477072#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/anti-terror-mock-drill-held-at-jammu-railway-station-raghunath-temple-12476978#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/bangladeshi-politicians-unprovoked-akhand-bangla-threat-to-india-on-victory-day-12477165#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/ai-anxiety-moves-from-layoff-worries-to-existential-fears-12477014#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/kolkata-news/fire-at-building-housing-bengal-poll-body-chiefs-office-in-kolkata-many-feared-trapped-12476633#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/assam-plans-rs-40-local-liquor-in-tea-gardens-to-stop-toxic-alcohol-deaths-12476981#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-12475940#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/shooter-arrested-in-jaipur-for-firing-outside-ekta-kapoors-balaji-telefilms-12476640#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/world-news/in-an-experiment-an-ai-model-produced-52-citations-only-2-were-real-12475976#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/india-news/isro-conducts-key-parachute-tests-for-gaganyaan-mission-1st-flight-likely-in-2027-12476826#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "NDTV India",
+      "url": "https://www.ndtv.com/telangana-news/k-kavitha-calls-cousin-harish-rao-a-jackal-asks-brother-to-be-careful-12477202#publisher=newsstand",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/culture/16-young-women-from-zacatecas-dubai-acrobatic-rock-and-roll-world-championships/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/news/authorities-arrest-luz-del-mundo-official/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/news/mexico-holder-g20-presidency-host-world-leaders-summit-2029/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/news/sheinbaum-marriott-g20/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/news/price-tomatoes-mexico-400-pesos-per-kilo/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/politics/cfe-energy-halfway-electrification-mananera-recapped/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/news/mexico-city-approves-rental-law/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/mnd-intelligence/mnd-sheinbaum-index-october-2026-slowdowns-security-economy/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/el-jalapeno/el-jalapeno-trump-compliments-sheinbaum/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Mexico News Daily",
+      "url": "https://mexiconewsdaily.com/north-central-pacific-coast/mnd-local-puerto-vallarta-politics/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times World",
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/theater/buena-vista-social-club-broadway-recoup.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Business",
+      "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/15/science/mink-farm-bird-flu-outbreak.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Science",
+      "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "New York Times Technology",
+      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/house/6286604-richard-hudson-nrcc-loss/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/6286530-house-plans-ndaa-vote/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/policy/defense/6286515-mark-kelly-proposes-gop-replacements-hegseth/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/6286189-bread-recalled-over-possible-aluminum-contamination/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/16/poll-woman-president-2028-democrats-01213480",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/15/josh-hawley-fast-prayer-2028-future-01210892",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/14/progressive-democrats-2028-presidential-primary-01208305",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/video/2026/12/15/diplomacy-by-day-glitz-by-night-2254342",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/video/2026/12/16/could-texas-swing-purple-2256156",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/15/poll-2028-electability-voters-01210221",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/13/2028-democrats-digital-clip-social-media-01208173",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/gallery/2026/12/11/the-nations-cartoonists-on-the-week-in-politics-01206157",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/10/chris-deluzio-fetterman-senate-seat-01205164",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/video/2026/12/14/trump-takes-the-g20-stage-2253957",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/10/democrats-labour-presidential-2028-01202405",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Politico US",
+      "url": "https://www.politico.com/video/2026/12/10/dems-descend-on-downing-street-2252167",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/4-questions-that-will-shape-2028-republican-field/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/mitch-mcconnell-reflects-his-42-years-senate/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/trump-vetoes-epstein-files-disclosure-bill/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/17/read-trumps-message-vetoing-bill-release-more-epstein-files/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/16/house-votes-extend-divisive-warrantless-surveillance-tool/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/5-summit-takeaways-trump-denounced-ukraines-leader-basked-spotlight/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/alaska-ends-probe-spoiler-claims-senate-race-involving-two-dan-sullivans/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/house-ethics-subcommittee-recommends-censure-600000-fine-henry-cuellar/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-will-hear-challenge-ban-high-capacity-firearm-magazines/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/house-democrats-unveil-an-ai-bill-rights/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/world/2026/12/16/uk-investigating-leak-ambassadors-angry-bird-trump-memo/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/health/2026/12/16/majority-americans-support-government-run-health-care-first-time-poll-finds/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/familys-stock-trades-are-complicating-populists-path-presidency/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/netanyahu-is-gone-democrats-are-still-divided-over-israel/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/most-republicans-still-want-gop-follow-trumps-lead-even-after-midterm-defeat/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/stock-trading-hangs-over-democratic-populist-preparing-presidential-bid/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/trump-says-zelensky-doesnt-want-end-ukraine-war/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/supreme-court-declines-teenagers-request-upend-wash-rules-trans-athletes/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/15/russias-inclusion-g-20-forces-awkward-diplomatic-workarounds/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/education/2026/12/15/pennsylvania-will-take-part-federal-voucher-like-program/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/15/grand-jury-rejected-justice-dept-attempt-prosecute-james-comey-judge-says/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/witkoff-kushner-demur-when-asked-whether-russia-illegally-invaded-ukraine/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/mike-johnson-says-goodbye-house-speakership-farewell-speech/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/5-questions-that-will-shape-2028-democratic-field/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/ro-khanna-picks-former-biden-aide-ron-klain-chair-likely-2028-campaign/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/15/defense-bill-hits-roadblock-with-little-time-left-houses-calendar/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/business/2026/12/15/trump-sit-deposition-bbc-defamation-case-january/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/g-20-meeting-trump-has-final-years-his-presidency-mind/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/armenian-leader-documents-g20-social-media/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/federal-panel-expected-exempt-trumps-lincoln-promenade-project-review/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/warrantless-surveillance-programs-future-question-after-house-pulls-vote/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/nextgen-america-youth-voter-pac-founded-by-tom-steyer-close-lack-funding/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/incoming-progressive-house-freshmen-say-they-now-back-jeffries-speaker/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359507/watch-sara-duterte-convicted",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359510/sp-finds-vp-guilty-casts-15th-vote-for-conviction-evidence-is-clear",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359515/fight-for-acountability-not-over-amid-sara-duterte-conviction-prosec",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359492/look-sara-duterte-supporters-monitor-react-to-impeachment-case-verdict",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/interactive/2026/09/29/how-trumps-sweeping-changes-are-remaking-washington/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359483/villanueva-says-duterte-guilty-couples-agreement-doesnt-bind-ph",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359479/villar-siblings-split-votes-camille-acquits-mark-convicts-sara-duterte",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359476/fire-razes-10-houses-in-antipolo-city",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359482/watch-vicente-sotto-iii-votes-guilty-in-vp-duterte-trial",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359478/zubiri-14th-guilty-vote-in-duterte-trial-conviction-threshold-reached",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359445/watch-francis-pangilinan-votes-guilty-in-vp-duterte-trial",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359451/sen-robin-padilla-vp-sara-duterte-not-guilty",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359453/marcos-launches-digital-4ps-aid-for-zambales-students",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2359460/tulfos-render-guilty-votes-vs-vp-sara-duterte",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/gop-senate-margin-narrows-first-incoming-democrat-joins-chamber/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/republican-urges-caution-against-gop-attacks-aoc/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/talarico-faces-gop-criticism-saying-jesus-would-have-been-detained-by-ice/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/trump-tells-world-leaders-he-doesnt-like-or-respect-some-them/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/most-democratic-voters-say-kamala-harris-shouldnt-run-2028-poll-finds/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/democrats-look-inroads-with-maha-supporters/",
+      "error": "The read operation timed out"
+    },
+    {
+      "source": "Washington Post Politics",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/what-alexandria-ocasio-cortez-learned-about-decision-making-her-ex-life-coach/",
+      "error": "The read operation timed out"
     }
   ]
 }
